@@ -1,0 +1,33 @@
+-- CGBarberShop in Wow.exe 3.3.5a (build 12340, x86).
+return {
+  functions = {
+    { at = 0x0052E480, name = "CGBarberShop::GetMinCameraDistance", size = 0x7 },
+    { at = 0x0052E490, name = "CGBarberShop::GetCurrentStyle", size = 0x39 },
+    { at = 0x0052E4D0, name = "CGBarberShop::AppearanceApplied", size = 0x15 },
+    { at = 0x0052E520, name = "CGBarberShop::RegisterScriptFunctions", size = 0x23 },
+    { at = 0x0052E550, name = "CGBarberShop::UnregisterScriptFunctions", size = 0x1C },
+    { at = 0x0052E630, name = "CGBarberShop::ResetAppearance", size = 0x94 },
+    { at = 0x0052E790, name = "CGBarberShop::IsCurrentStyle", size = 0xB8 },
+    { at = 0x0052E9F0, name = "CGBarberShop::DisableBarberShop", size = 0x1A1 },
+    { at = 0x0052EBA0, name = "CGBarberShop::GetTotalCost", size = 0x1B8 },
+    { at = 0x0052EDA0, name = "CGBarberShop::ApplyAppearanceChange", size = 0x14E },
+    { at = 0x0052F060, name = "CGBarberShop::ShutdownGame", size = 0x2B },
+    { at = 0x0052F760, name = "CGBarberShop::GetStyle", size = 0x66 },
+    { at = 0x0052F7D0, name = "CGBarberShop::Reset", size = 0x12F },
+    { at = 0x0052FC80, name = "CGBarberShop::SetNextBarberShopStyle", size = 0x148 },
+    { at = 0x0052FE60, name = "CGBarberShop::InitializeGame", size = 0x2D },
+    { at = 0x0052FE90, name = "CGBarberShop::EnterWorld", size = 0x23B },
+  },
+  globals = {
+    { at = 0x00ACC784, name = "CGBarberShop::m_prevView" },
+    { at = 0x00ACC788, name = "CGBarberShop::m_minCameraDistance" },
+    { at = 0x00BD19AC, name = "CGBarberShop::m_currentHairStyle" },
+    { at = 0x00BD19B0, name = "CGBarberShop::m_currentFacialHair" },
+    { at = 0x00BD19B4, name = "CGBarberShop::m_currentSkinColor" },
+    { at = 0x00BD19B8, name = "CGBarberShop::m_barberShopEnabled" },
+    { at = 0x00BD19B9, name = "CGBarberShop::m_helmHidden" },
+    { at = 0x00BD19BA, name = "CGBarberShop::m_initialized" },
+    { at = 0x00BD19BB, name = "CGBarberShop::m_resetPortrait" },
+    { at = 0x00BD19C4, name = "CGBarberShop::m_useableStyles" },
+  },
+}

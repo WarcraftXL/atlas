@@ -1,0 +1,37 @@
+-- CMapObjDef in Wow.exe 3.3.5a (build 12340, x86).
+return {
+  functions = {
+    { at = 0x007B3990, name = "CMapObjDef::TestAABox", size = 0x1B },
+    { at = 0x007B39B0, name = "CMapObjDef::GetGroundType", size = 0x58 },
+    { at = 0x007B3A10, name = "CMapObjDef::CullMapObjDefGroupFromExterior", size = 0x10A },
+    { at = 0x007B3B20, name = "CMapObjDef::RenderWithCallback", size = 0x43 },
+    { at = 0x007B4350, name = "CMapObjDef::CMapObjDef", size = 0x1AE },
+    { at = 0x007B4500, name = "CMapObjDef::~CMapObjDef", size = 0xE6 },
+    { at = 0x007B45F0, name = "CMapObjDef::SetSequence", size = 0x4E },
+    { at = 0x007B4640, name = "CMapObjDef::SetSequenceFinishedCallback", size = 0x52 },
+    { at = 0x007B46A0, name = "CMapObjDef::SetEventCallback", size = 0x52 },
+    { at = 0x007B4700, name = "CMapObjDef::IsAllDrawable", size = 0x54 },
+    { at = 0x007B4760, name = "CMapObjDef::IsAllLoaded", size = 0x5A },
+    { at = 0x007B47C0, name = "CMapObjDef::~CMapObjDef", size = 0x2B },
+    { at = 0x007B64F0, name = "CMapObjDef::UpdateMoved", size = 0x1E9 },
+    { at = 0x007B66E0, name = "CMapObjDef::UpdatePos", size = 0xC2 },
+    { at = 0x007B67B0, name = "CMapObjDef::UpdateMatrix", size = 0x4F },
+    { at = 0x007B6800, name = "CMapObjDef::LinkDoodadDef", size = 0x92 },
+    { at = 0x007B68A0, name = "CMapObjDef::MoveDoodadDefs", size = 0x114 },
+    { at = 0x007B69C0, name = "CMapObjDef::SetDoodadEmittersIgnoresDistance", size = 0x139 },
+    { at = 0x007B6F60, name = "CMapObjDef::SetDoodadsEnabled", size = 0x148 },
+  },
+  structs = {
+    { name = "CMapObjDef", size = 0x158,
+      fields = {
+        { off = 0x24, name = "m_hashval" },
+        { off = 0x48, name = "m_bbox" },
+        { off = 0x70, name = "m_mat" },
+        { off = 0xB0, name = "m_invMat" },
+        { off = 0xF4, name = "m_owner" },
+        { off = 0x100, name = "m_doodadSet" },
+        { off = 0x150, name = "m_doodadSetOverrides" },
+      },
+    },
+  },
+}

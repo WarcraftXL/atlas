@@ -1,0 +1,28 @@
+-- CLCDBase in Wow.exe 3.3.5a (build 12340, x86).
+return {
+  functions = {
+    { at = 0x00431E70, name = "CLCDBase::IsVisible", size = 0x4, aka = { "CLCDGfxBase::GetHDC" } },
+    { at = 0x00959CD0, name = "CLCDBase::GetWidth", size = 0xA },
+    { at = 0x00959CE0, name = "CLCDBase::GetHeight", size = 0xB },
+    { at = 0x00959CF0, name = "CLCDBase::SetUserData", size = 0xD },
+    { at = 0x0095A490, name = "CLCDBase::GetBackgroundMode", size = 0x4, aka = { "CLCDConnection::GetConnectionId" } },
+    { at = 0x0095BC70, name = "CLCDBase::CLCDBase", size = 0x42 },
+    { at = 0x0095BCC0, name = "CLCDBase::~CLCDBase", size = 0x7 },
+    { at = 0x0095BCD0, name = "CLCDBase::SetOriginXY", size = 0x13 },
+    { at = 0x0095BCF0, name = "CLCDBase::SetOrigin", size = 0x18 },
+    { at = 0x0095BD10, name = "CLCDBase::SetSize", size = 0x21 },
+    { at = 0x0095BD40, name = "CLCDBase::SetSizeWH", size = 0x23 },
+    { at = 0x0095BD70, name = "CLCDBase::GetSize", size = 0x4 },
+    { at = 0x0095BD80, name = "CLCDBase::SetLogicalOrigin", size = 0x15 },
+    { at = 0x0095BDA0, name = "CLCDBase::SetLogicalOriginXY", size = 0x13 },
+    { at = 0x0095BDC0, name = "CLCDBase::GetLogicalOrigin", size = 0x4 },
+    { at = 0x0095BDD0, name = "CLCDBase::SetLogicalSize", size = 0x15 },
+    { at = 0x0095BDF0, name = "CLCDBase::SetLogicalSizeWH", size = 0x13 },
+    { at = 0x0095BE10, name = "CLCDBase::Show", size = 0xD },
+    { at = 0x0095BE20, name = "CLCDBase::Invert", size = 0xD },
+    { at = 0x0095BE30, name = "CLCDBase::SetBackgroundMode", size = 0xD },
+    { at = 0x0095BE40, name = "CLCDBase::SetObjectType", size = 0xD },
+    { at = 0x0095BE60, name = "CLCDBase::SetBackgroundColor", size = 0xD },
+    { at = 0x0095BE70, name = "CLCDBase::~CLCDBase", size = 0x28 },
+  },
+}

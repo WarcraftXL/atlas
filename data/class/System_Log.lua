@@ -1,0 +1,33 @@
+-- System_Log in Wow.exe 3.3.5a (build 12340, x86).
+return {
+  functions = {
+    { at = 0x004283F0, name = "System_Log::GetPreamble", size = 0x26 },
+    { at = 0x00428420, name = "System_Log::GetDayHeader", size = 0x26 },
+    { at = 0x0042E200, name = "System_Log::PrintTimestamp", size = 0x4D },
+    { at = 0x0042E250, name = "System_Log::FindBest", size = 0x137 },
+    { at = 0x00433220, name = "System_Log::Intern", size = 0x1F5 },
+    { at = 0x004383E0, name = "System_Log::DefaultPreamble", size = 0xCD },
+    { at = 0x004384B0, name = "System_Log::DefaultDayHeader", size = 0xA5 },
+    { at = 0x00438560, name = "System_Log::Reopen", size = 0x297 },
+    { at = 0x00438800, name = "System_Log::FlushLogs", size = 0xCF },
+    { at = 0x004388D0, name = "System_Log::LogThread", size = 0xE9 },
+    { at = 0x00439FE0, name = "System_Log::IVPrintf", size = 0x8A },
+    { at = 0x0043A070, name = "System_Log::Init", size = 0x1FF },
+    { at = 0x0044CC50, name = "System_Log::ShutdownProc", size = 0x90 },
+    { at = 0x004519B0, name = "System_Log::Acquire", size = 0x79 },
+  },
+  globals = {
+    { at = 0x00B33C59, name = "System_Log::s_threadRunning" },
+    { at = 0x00B33C5A, name = "System_Log::s_threadDone" },
+    { at = 0x00B33C5C, name = "System_Log::s_mutex" },
+    { at = 0x00B33C74, name = "System_Log::s_state" },
+    { at = 0x00B33C78, name = "System_Log::s_prefCount" },
+    { at = 0x00B33C7C, name = "System_Log::s_stringPoolSize" },
+    { at = 0x00B33C80, name = "System_Log::s_startTime" },
+    { at = 0x00B33C88, name = "System_Log::s_thread" },
+    { at = 0x00B33C8C, name = "System_Log::s_stringPoolUsed" },
+    { at = 0x00B33C90, name = "System_Log::s_Prefs" },
+    { at = 0x00B33C94, name = "System_Log::s_stringPool" },
+    { at = 0x00B33C98, name = "System_Log::s_logs" },
+  },
+}

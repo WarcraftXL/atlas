@@ -1,0 +1,26 @@
+-- Free functions and globals of Wow.exe 3.3.5a (build 12340, x86) whose names start with J.
+return {
+  functions = {
+    { at = 0x004ABF40, name = "jinit_read_mem", size = 0x59 },
+    { at = 0x004ACD00, name = "jinit_memory_mgr", size = 0x129 },
+    { at = 0x004ADCF0, name = "jinit_marker_writer", size = 0x56 },
+    { at = 0x004ADD50, name = "jinit_compress_master", size = 0x114 },
+    { at = 0x004ADE70, name = "jdiv_round_up", size = 0x12 },
+    { at = 0x004ADE90, name = "jround_up", size = 0x1A },
+    { at = 0x004ADEB0, name = "jcopy_sample_rows", size = 0x44 },
+    { at = 0x004ADF00, name = "jzero_far", size = 0x17 },
+    { at = 0x004AE030, name = "jinit_c_main_controller", size = 0x9C },
+    { at = 0x004AE820, name = "jinit_c_coef_controller", size = 0x106 },
+    { at = 0x004AF7B0, name = "jinit_huff_encoder", size = 0x57 },
+    { at = 0x004B0540, name = "jinit_phuff_encoder", size = 0x42 },
+    { at = 0x004B12E0, name = "jinit_forward_dct", size = 0x90 },
+    { at = 0x004B18C0, name = "jinit_c_prep_controller", size = 0xC4 },
+    { at = 0x004B2120, name = "jinit_downsampler", size = 0x17E },
+    { at = 0x004B2760, name = "jinit_color_converter", size = 0x1AC },
+    { at = 0x004B34F0, name = "jinit_c_master_control", size = 0xC4 },
+    { at = 0x0050D900, name = "JoinChannelFromScript", size = 0x199 },
+    { at = 0x005F9C80, name = "JoystickCallback", size = 0x96 },
+    { at = 0x008150D0, name = "JustifyToString", size = 0x31 },
+    { at = 0x00862E40, name = "jumponcond", size = 0x75 },
+  },
+}

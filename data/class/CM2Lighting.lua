@@ -1,0 +1,21 @@
+-- CM2Lighting in Wow.exe 3.3.5a (build 12340, x86).
+return {
+  functions = {
+    { at = 0x004E2730, name = "CM2Lighting::Reset", size = 0x57 },
+    { at = 0x00790440, name = "CM2Lighting::CM2Lighting", size = 0xD1 },
+    { at = 0x007B0F10, name = "CM2Lighting::CM2Lighting", size = 0xE8 },
+    { at = 0x008248C0, name = "CM2Lighting::CM2Lighting", size = 0xBE },
+    { at = 0x00834900, name = "CM2Lighting::Initialize", size = 0x3E },
+    { at = 0x00834940, name = "CM2Lighting::SetFog", size = 0x4C },
+    { at = 0x00834990, name = "CM2Lighting::SetFog", size = 0x4B },
+    { at = 0x008349E0, name = "CM2Lighting::GetPointLight", size = 0x60 },
+    { at = 0x00834D90, name = "CM2Lighting::AddAmbient", size = 0x24 },
+    { at = 0x00834DC0, name = "CM2Lighting::AddDiffuse", size = 0x198 },
+    { at = 0x00834F60, name = "CM2Lighting::AddLight", size = 0x136 },
+    { at = 0x008350A0, name = "CM2Lighting::CameraSpace", size = 0x1D5 },
+    { at = 0x00835280, name = "CM2Lighting::SetupSunlight", size = 0x143 },
+    { at = 0x008353D0, name = "CM2Lighting::SetupGxLights", size = 0x1FC },
+    { at = 0x008355D0, name = "CM2Lighting::GetSunLight", size = 0x68 },
+    { at = 0x00835750, name = "CM2Lighting::SetupGxFog", size = 0x1FE },
+  },
+}

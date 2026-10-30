@@ -1,0 +1,16 @@
+-- CTextureBlob in Wow.exe 3.3.5a (build 12340, x86).
+return {
+  functions = {
+    { at = 0x004BFF30, name = "CTextureBlob::~CTextureBlob", size = 0x88 },
+    { at = 0x004C0210, name = "CTextureBlob::FindBlob", size = 0x50 },
+    { at = 0x004C02F0, name = "CTextureBlob::GetTexture", size = 0x38 },
+    { at = 0x004C0330, name = "CTextureBlob::RemoveTextures", size = 0x83 },
+    { at = 0x004C06C0, name = "CTextureBlob::UnloadAll", size = 0x49 },
+    { at = 0x004C0710, name = "CTextureBlob::CreateTexture", size = 0x174 },
+    { at = 0x004C0E60, name = "CTextureBlob::HashTexture", size = 0xBD },
+    { at = 0x004C0F20, name = "CTextureBlob::HashTextures", size = 0x2F },
+    { at = 0x004C0F50, name = "CTextureBlob::Load", size = 0xD7 },
+    { at = 0x004C1030, name = "CTextureBlob::RebuildHashTable", size = 0x86 },
+    { at = 0x004C10C0, name = "CTextureBlob::Unload", size = 0x79 },
+  },
+}

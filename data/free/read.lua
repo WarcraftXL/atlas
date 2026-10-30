@@ -1,0 +1,27 @@
+-- The read functions and globals of Wow.exe 3.3.5a (build 12340, x86).
+return {
+  functions = {
+    { at = 0x004ABE60, name = "read_pixel", size = 0x2C },
+    { at = 0x0085DCB0, name = "read_numeral", size = 0x111 },
+    { at = 0x0085DE70, name = "read_long_string", size = 0x2EF },
+    { at = 0x0085E160, name = "read_string", size = 0x498 },
+    { at = 0x009521D0, name = "read_metadata_streaminfo_", size = 0x1EB },
+    { at = 0x009523C0, name = "read_metadata_seektable_", size = 0x195 },
+    { at = 0x00952560, name = "read_metadata_vorbiscomment_", size = 0x17E },
+    { at = 0x009526E0, name = "read_metadata_cuesheet_", size = 0x316 },
+    { at = 0x00952A00, name = "read_metadata_picture_", size = 0x1C9 },
+    { at = 0x00952C50, name = "read_subframe_constant_", size = 0x7F },
+    { at = 0x00952CD0, name = "read_subframe_verbatim_", size = 0xAF },
+    { at = 0x00952D80, name = "read_callback_proxy_", size = 0x3D },
+    { at = 0x00953530, name = "read_metadata_", size = 0x54C },
+    { at = 0x00953BF0, name = "read_frame_header_", size = 0x794 },
+    { at = 0x00954390, name = "read_residual_partitioned_rice_", size = 0x1D3 },
+    { at = 0x00954570, name = "read_zero_padding_", size = 0x76 },
+    { at = 0x009545F0, name = "read_callback_ogg_aspect_", size = 0x64 },
+    { at = 0x00954750, name = "read_subframe_fixed_", size = 0x1D2 },
+    { at = 0x00954930, name = "read_subframe_lpc_", size = 0x37C },
+    { at = 0x00954CB0, name = "read_callback_", size = 0xE7 },
+    { at = 0x00954FC0, name = "read_subframe_", size = 0x23A },
+    { at = 0x00955200, name = "read_frame_", size = 0x328 },
+  },
+}

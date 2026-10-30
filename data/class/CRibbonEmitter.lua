@@ -1,0 +1,38 @@
+-- CRibbonEmitter in Wow.exe 3.3.5a (build 12340, x86).
+return {
+  functions = {
+    { at = 0x0097F510, name = "CRibbonEmitter::ConvertTexSlotToTexCoords", size = 0x60 },
+    { at = 0x0097F570, name = "CRibbonEmitter::SetDataEnabled", size = 0x33 },
+    { at = 0x0097F5B0, name = "CRibbonEmitter::SetUserEnabled", size = 0x33 },
+    { at = 0x0097F5F0, name = "CRibbonEmitter::SetTexSlot", size = 0x1D },
+    { at = 0x0097F610, name = "CRibbonEmitter::SetAbove", size = 0x10 },
+    { at = 0x0097F620, name = "CRibbonEmitter::SetBelow", size = 0x10 },
+    { at = 0x0097F630, name = "CRibbonEmitter::SetGravity", size = 0x10 },
+    { at = 0x0097F640, name = "CRibbonEmitter::IsDead", size = 0xE },
+    { at = 0x0097F700, name = "CRibbonEmitter::InitInterpDeltas", size = 0x1F3 },
+    { at = 0x0097F900, name = "CRibbonEmitter::CloseTextureHandles", size = 0x36 },
+    { at = 0x0097F940, name = "CRibbonEmitter::SetPos", size = 0x188 },
+    { at = 0x0097FAD0, name = "CRibbonEmitter::ReplaceTexture", size = 0x84 },
+    { at = 0x0097FB60, name = "CRibbonEmitter::SetColor", size = 0x40 },
+    { at = 0x0097FBA0, name = "CRibbonEmitter::SetAlpha", size = 0x3A },
+    { at = 0x0097FBE0, name = "CRibbonEmitter::ChangeFrameOfReference", size = 0x259 },
+    { at = 0x0097FE40, name = "CRibbonEmitter::GetNumBatches", size = 0x7 },
+    { at = 0x0097FE50, name = "CRibbonEmitter::GetNumPrimitives", size = 0x23 },
+    { at = 0x0097FEF0, name = "CRibbonEmitter::InterpEdge", size = 0x195 },
+    { at = 0x00980090, name = "CRibbonEmitter::Update", size = 0x47D },
+    { at = 0x00980590, name = "CRibbonEmitter::~CRibbonEmitter", size = 0x9E },
+    { at = 0x00980630, name = "CRibbonEmitter::CRibbonEmitter", size = 0x1DC },
+    { at = 0x009808A0, name = "CRibbonEmitter::Initialize", size = 0x2AA },
+    { at = 0x00980B50, name = "CRibbonEmitter::DecRef", size = 0x1E },
+    { at = 0x00980B70, name = "CRibbonEmitter::Render", size = 0x353 },
+  },
+  structs = {
+    { name = "CRibbonEmitter", size = 0x180,
+      fields = {
+        { off = 0x118, name = "m_materials.m_count" },
+        { off = 0x12C, name = "m_textures.m_data" },
+        { off = 0x160, name = "m_flags" },
+      },
+    },
+  },
+}

@@ -1,0 +1,31 @@
+-- CGLootInfo in Wow.exe 3.3.5a (build 12340, x86).
+return {
+  functions = {
+    { at = 0x00588170, name = "CGLootInfo::InitializeGame", size = 0xD },
+    { at = 0x00588180, name = "CGLootInfo::LeaveWorld", size = 0xF },
+    { at = 0x00588210, name = "CGLootInfo::GetLootItem", size = 0x37 },
+    { at = 0x00588250, name = "CGLootInfo::GetLootItemCount", size = 0x37 },
+    { at = 0x00588290, name = "CGLootInfo::GetLootItemRandomSuffix", size = 0x37 },
+    { at = 0x005882D0, name = "CGLootInfo::GetLootItemRandomPropertyId", size = 0x37 },
+    { at = 0x00588380, name = "CGLootInfo::GetLootSlotTexture", size = 0xAC },
+    { at = 0x00588430, name = "CGLootInfo::GetLootSlotText", size = 0x6C },
+    { at = 0x005884A0, name = "CGLootInfo::GetLootSlotLink", size = 0x8D },
+    { at = 0x00588EB0, name = "CGLootInfo::HasLoot", size = 0x4C },
+    { at = 0x00588F90, name = "CGLootInfo::DoAutoLoot", size = 0x163 },
+    { at = 0x00589140, name = "CGLootInfo::LootSlot", size = 0x1BB },
+    { at = 0x00589300, name = "CGLootInfo::ConfirmLootSlot", size = 0x91 },
+    { at = 0x005893A0, name = "CGLootInfo::GiveMasterLoot", size = 0xBD },
+    { at = 0x00589460, name = "CGLootInfo::LootButtonItemStatsCallback", size = 0xBB },
+    { at = 0x005896B0, name = "CGLootInfo::SetObject", size = 0x268, conv = "cdecl", ret = "void", params = { "void* object", "int32_t coins", "uint32_t loot_acquire" } },
+    { at = 0x00589920, name = "CGLootInfo::ClearSlot", size = 0x104, conv = "cdecl", ret = "void", params = { "uint8_t slot" } },
+    { at = 0x00589A30, name = "CGLootInfo::OnLootSlotChanged", size = 0x117 },
+  },
+  globals = {
+    { at = 0x00BFA688, name = "CGLootInfo::m_itemsPending" },
+    { at = 0x00BFA68C, name = "CGLootInfo::m_lootAcquire" },
+    { at = 0x00BFA690, name = "CGLootInfo::m_slots" },
+    { at = 0x00BFA8D0, name = "CGLootInfo::m_coins" },
+    { at = 0x00BFA8D8, name = "CGLootInfo::m_lootObj" },
+    { at = 0x00BFA8E0, name = "CGLootInfo::m_autolooted" },
+  },
+}

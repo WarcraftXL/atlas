@@ -1,0 +1,26 @@
+-- Free functions and globals of Wow.exe 3.3.5a (build 12340, x86) whose names start with N.
+return {
+  functions = {
+    { at = 0x0044C460, name = "NewZerofill", size = 0x64 },
+    { at = 0x00469060, name = "NetworkThreadProc", size = 0x1D },
+    { at = 0x0047BFF0, name = "NDCToDDC", size = 0x29 },
+    { at = 0x0047C070, name = "NDCToDDCWidth", size = 0xE },
+    { at = 0x0047C080, name = "NDCToDDCHeight", size = 0xE },
+    { at = 0x004B26E0, name = "null_convert", size = 0x80 },
+    { at = 0x004B9F40, name = "NetQueuePromoteLocalFiles", size = 0x116 },
+    { at = 0x005B78D0, name = "NameCacheCallback", size = 0x3E },
+    { at = 0x00715760, name = "NamePlateScreenCenterDistanceSquared", size = 0x78 },
+    { at = 0x0071C9D0, name = "NPCFlagsHandler", size = 0x37 },
+    { at = 0x00725530, name = "NamePlateSort", size = 0x182 },
+    { at = 0x00728CA0, name = "NameQueryCallback", size = 0x7B },
+    { at = 0x0076DD20, name = "NameNeedsDeclensions", size = 0x1B },
+    { at = 0x007DB4A0, name = "NameQueryCallback", size = 0x21 },
+    { at = 0x00856BC0, name = "newlstr", size = 0xBE },
+    { at = 0x0085C050, name = "numusearray", size = 0x7D },
+    { at = 0x0085C0D0, name = "numusehash", size = 0xB9 },
+    { at = 0x0085CAB0, name = "newkey", size = 0x104 },
+    { at = 0x00861C30, name = "need_value", size = 0x5D },
+    { at = 0x00862120, name = "nilK", size = 0x3A },
+    { at = 0x0094D6C0, name = "newDrvStruct", size = 0x1BF },
+  },
+}

@@ -1,0 +1,28 @@
+-- Storm in Wow.exe 3.3.5a (build 12340, x86).
+return {
+  functions = {
+    { at = 0x006B9DD0, name = "Storm::IORefcount::Release", size = 0x1C },
+    { at = 0x00779C30, name = "Storm::OpenFileHandle", size = 0x93 },
+    { at = 0x00779CD0, name = "Storm::IOWin32FileUnit::Seek", size = 0x5A },
+    { at = 0x00779D30, name = "Storm::IOWin32FileUnit::Read", size = 0xEA },
+    { at = 0x00779E20, name = "Storm::IOWin32FileUnit::Write", size = 0x70 },
+    { at = 0x00779E90, name = "Storm::IOWin32FileUnit::Flush", size = 0x11 },
+    { at = 0x00779EB0, name = "Storm::IOWin32FileUnit::GetFileSize", size = 0x59 },
+    { at = 0x00779F10, name = "Storm::IOWin32FileUnit::SetFileSize", size = 0x33 },
+    { at = 0x00779F50, name = "Storm::OsPathGetRootChars", size = 0x5D },
+    { at = 0x00779FB0, name = "Storm::IOUnbufferedFileUnit::Read", size = 0x107 },
+    { at = 0x0077A0C0, name = "Storm::IOUnbufferedFileUnit::Write", size = 0xC6 },
+    { at = 0x0077A190, name = "Storm::IOUnbufferedFileUnit::Flush", size = 0xA },
+    { at = 0x0077A1A0, name = "Storm::IOUnbufferedFileUnit::SetFileSize", size = 0x38 },
+    { at = 0x0077A1E0, name = "Storm::IOUnbufferedFileUnit::GetFileSize", size = 0x17 },
+    { at = 0x0077A200, name = "Storm::IOUnit::~IOUnit", size = 0x28, aka = { "BSN::BSNPrimitiveWalker::~BSNPrimitiveWalker", "BSN::SizeEncoder::~SizeEncoder" } },
+    { at = 0x0077A230, name = "Storm::IOWin32FileUnit::~IOWin32FileUnit", size = 0x3F },
+    { at = 0x0077A270, name = "Storm::IOUnbufferedFileUnit::IOUnbufferedFileUnit", size = 0x110 },
+    { at = 0x0077A380, name = "Storm::IOUnbufferedFileUnit::Win32Handle", size = 0xA },
+    { at = 0x0077A390, name = "Storm::IOUnbufferedFileUnit::Open", size = 0x41 },
+    { at = 0x0077A3E0, name = "Storm::IOWin32FileUnit::Open", size = 0x62 },
+    { at = 0x0077A450, name = "Storm::IOFileUnit::Create", size = 0x2E },
+    { at = 0x0077A480, name = "Storm::IOUnbufferedFileUnit::~IOUnbufferedFileUnit", size = 0xAD },
+    { at = 0x0077A530, name = "Storm::IOUnbufferedFileUnit::~IOUnbufferedFileUnit", size = 0x2B },
+  },
+}

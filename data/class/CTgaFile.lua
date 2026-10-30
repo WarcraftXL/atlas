@@ -1,0 +1,28 @@
+-- CTgaFile in Wow.exe 3.3.5a (build 12340, x86).
+return {
+  functions = {
+    { at = 0x006AA350, name = "CTgaFile::ColorMapEntryBytes", size = 0x29 },
+    { at = 0x006AA380, name = "CTgaFile::ColorMapBytes", size = 0x30 },
+    { at = 0x006AA3B0, name = "CTgaFile::ValidateColorDepth", size = 0x30 },
+    { at = 0x006AA3E0, name = "CTgaFile::PreImageBytes", size = 0x3B },
+    { at = 0x006AA420, name = "CTgaFile::AddAlphaChannel", size = 0xFE },
+    { at = 0x006AA520, name = "CTgaFile::ReadRawImage", size = 0x10F },
+    { at = 0x006AA630, name = "CTgaFile::RLEDecompressImage", size = 0xC2 },
+    { at = 0x006AA700, name = "CTgaFile::SetTopDown", size = 0x11D },
+    { at = 0x006AA820, name = "CTgaFile::Image", size = 0x14 },
+    { at = 0x006AA840, name = "CTgaFile::ImageTGA32Pixel", size = 0x27 },
+    { at = 0x006AA870, name = "CTgaFile::RemoveAlphaChannels", size = 0xD8 },
+    { at = 0x006AA950, name = "CTgaFile::SetImage", size = 0x117 },
+    { at = 0x006AAA70, name = "CTgaFile::CountRun", size = 0xFF },
+    { at = 0x006AAB70, name = "CTgaFile::RleCompressLine", size = 0x164 },
+    { at = 0x006AACE0, name = "CTgaFile::Compress", size = 0xF2 },
+    { at = 0x006AADE0, name = "CTgaFile::Write", size = 0x154 },
+    { at = 0x006AAF40, name = "CTgaFile::Close", size = 0x65 },
+    { at = 0x006AAFB0, name = "CTgaFile::Open", size = 0x124 },
+    { at = 0x006AB0E0, name = "CTgaFile::ConvertColorMapped", size = 0x132 },
+    { at = 0x006AB220, name = "CTgaFile::ReadRleImage", size = 0x161 },
+    { at = 0x006AB390, name = "CTgaFile::AddAlphaChannel", size = 0xB7 },
+    { at = 0x006AB450, name = "CTgaFile::ReadColorMappedImage", size = 0x51 },
+    { at = 0x006AB4B0, name = "CTgaFile::LoadImageData", size = 0x108 },
+  },
+}

@@ -1,0 +1,33 @@
+-- CDetailDoodad in Wow.exe 3.3.5a (build 12340, x86).
+return {
+  functions = {
+    { at = 0x007B10E0, name = "CDetailDoodad::SetupVertexShader", size = 0xC5 },
+    { at = 0x007B11B0, name = "CDetailDoodad::CreateAlphaRampTexture", size = 0xB4 },
+    { at = 0x007B1270, name = "CDetailDoodad::UpdateAlphaRampTexture", size = 0x40 },
+    { at = 0x007B1380, name = "CDetailDoodad::DestroyModels", size = 0x6A },
+    { at = 0x007B15D0, name = "CDetailDoodad::InitializeShaderConstants", size = 0x535 },
+    { at = 0x007B2760, name = "CDetailDoodad::Initialize", size = 0x24A },
+    { at = 0x007B29B0, name = "CDetailDoodad::FreeGxBufMat", size = 0xCE },
+    { at = 0x007B2A80, name = "CDetailDoodad::UpdatePools", size = 0x212 },
+    { at = 0x007B2D30, name = "CDetailDoodad::InitializeRenderState", size = 0x31E },
+    { at = 0x007B3480, name = "CDetailDoodad::Destroy", size = 0xA1 },
+    { at = 0x007B3530, name = "CDetailDoodad::LoadModel", size = 0x30 },
+    { at = 0x007B3910, name = "CDetailDoodad::AllocInst", size = 0x49 },
+    { at = 0x007B3960, name = "CDetailDoodad::FreeInst", size = 0x27, conv = "cdecl", ret = "void", params = { "void* inst" } },
+  },
+  globals = {
+    { at = 0x00D1C488, name = "CDetailDoodad::s_pixelShader" },
+    { at = 0x00D1C4A8, name = "CDetailDoodad::s_vertexShader" },
+    { at = 0x00D1C4C0, name = "CDetailDoodad::s_bPoolsDirty" },
+    { at = 0x00D1C4CC, name = "CDetailDoodad::s_idxBufItems" },
+    { at = 0x00D1C4D0, name = "CDetailDoodad::s_vtxBufItems" },
+    { at = 0x00D1C4D4, name = "CDetailDoodad::s_gxIndexPool" },
+    { at = 0x00D1C4D8, name = "CDetailDoodad::s_gxVertexPool" },
+    { at = 0x00D1C4E0, name = "CDetailDoodad::s_alphaRampTexture" },
+    { at = 0x00D1C4E4, name = "CDetailDoodad::s_instHeap" },
+    { at = 0x00D1C4F0, name = "CDetailDoodad::s_bUseShaders" },
+    { at = 0x00D1C4F4, name = "CDetailDoodad::s_doodadList" },
+    { at = 0x00D1C504, name = "CDetailDoodad::s_freeGxBufs" },
+    { at = 0x00D1C518, name = "CDetailDoodad::s_shaderConstants" },
+  },
+}

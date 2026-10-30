@@ -1,0 +1,25 @@
+-- The CSimpleFont functions and globals of Wow.exe 3.3.5a (build 12340, x86).
+return {
+  functions = {
+    { at = 0x004A3790, name = "CSimpleFont_SetFontObject", size = 0x152 },
+    { at = 0x004A38F0, name = "CSimpleFont_GetFontObject", size = 0x4E },
+    { at = 0x004A3940, name = "CSimpleFont_CopyFontObject", size = 0x10B },
+    { at = 0x004A3A50, name = "CSimpleFont_SetFont", size = 0x102 },
+    { at = 0x004A3B60, name = "CSimpleFont_GetFont", size = 0x5A },
+    { at = 0x004A3BC0, name = "CSimpleFont_SetAlpha", size = 0x8B },
+    { at = 0x004A3C50, name = "CSimpleFont_SetTextColor", size = 0x50 },
+    { at = 0x004A3CA0, name = "CSimpleFont_GetTextColor", size = 0xA0 },
+    { at = 0x004A3D40, name = "CSimpleFont_SetShadowColor", size = 0x76 },
+    { at = 0x004A3DC0, name = "CSimpleFont_GetShadowColor", size = 0xA0 },
+    { at = 0x004A3E60, name = "CSimpleFont_SetShadowOffset", size = 0xB6 },
+    { at = 0x004A3F20, name = "CSimpleFont_GetShadowOffset", size = 0x6A },
+    { at = 0x004A3F90, name = "CSimpleFont_SetSpacing", size = 0xA7 },
+    { at = 0x004A4040, name = "CSimpleFont_GetSpacing", size = 0x3A },
+    { at = 0x004A4080, name = "CSimpleFont_GetJustifyH", size = 0x26 },
+    { at = 0x004A40B0, name = "CSimpleFont_GetJustifyV", size = 0x26 },
+    { at = 0x004A40E0, name = "CSimpleFont_GetIndentedWordWrap", size = 0x3D },
+    { at = 0x004A4930, name = "CSimpleFont_SetJustifyH", size = 0x87 },
+    { at = 0x004A49C0, name = "CSimpleFont_SetJustifyV", size = 0x87 },
+    { at = 0x004A4A50, name = "CSimpleFont_SetIndentedWordWrap", size = 0x55 },
+  },
+}

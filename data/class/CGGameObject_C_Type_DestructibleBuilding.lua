@@ -1,0 +1,27 @@
+-- CGGameObject_C_Type_DestructibleBuilding in Wow.exe 3.3.5a (build 12340, x86).
+return {
+  functions = {
+    { at = 0x0070B6A0, name = "CGGameObject_C_Type_DestructibleBuilding::PostReenable", size = 0x3A },
+    { at = 0x0070B6E0, name = "CGGameObject_C_Type_DestructibleBuilding::Disable", size = 0x3A },
+    { at = 0x0070B720, name = "CGGameObject_C_Type_DestructibleBuilding::GetImpactEffectDoodadSet", size = 0x40 },
+    { at = 0x0070B760, name = "CGGameObject_C_Type_DestructibleBuilding::GetDestructionDoodadSet", size = 0x40 },
+    { at = 0x0070B7A0, name = "CGGameObject_C_Type_DestructibleBuilding::GetAmbientDoodadSet", size = 0x58 },
+    { at = 0x0070B800, name = "CGGameObject_C_Type_DestructibleBuilding::DestructSequenceFinishedHandler", size = 0x2B },
+    { at = 0x0070B830, name = "CGGameObject_C_Type_DestructibleBuilding::ImpactEffectSequenceFinishedHandler", size = 0x3C },
+    { at = 0x0070B870, name = "CGGameObject_C_Type_DestructibleBuilding::AmbientSequenceFinishedHandler", size = 0x31 },
+    { at = 0x0070B8B0, name = "CGGameObject_C_Type_DestructibleBuilding::MovedDoodadSequenceHandler", size = 0x5C },
+    { at = 0x0070CA40, name = "CGGameObject_C_Type_DestructibleBuilding::AnimEventCallback", size = 0x42 },
+    { at = 0x0070CA90, name = "CGGameObject_C_Type_DestructibleBuilding::IsHighlightSuppressed", size = 0x29 },
+    { at = 0x0070DDD0, name = "CGGameObject_C_Type_DestructibleBuilding::PostInit", size = 0x157 },
+    { at = 0x0070DF30, name = "CGGameObject_C_Type_DestructibleBuilding::CanHighlight", size = 0x69 },
+    { at = 0x0070DFA0, name = "CGGameObject_C_Type_DestructibleBuilding::UpdateDestructibleState", size = 0x700 },
+    { at = 0x0070E6A0, name = "CGGameObject_C_Type_DestructibleBuilding::OnUpdateFlags", size = 0xA9 },
+    { at = 0x0070E750, name = "CGGameObject_C_Type_DestructibleBuilding::UpdateDisplay", size = 0x4B7 },
+    { at = 0x0070EC10, name = "CGGameObject_C_Type_DestructibleBuilding::GetNamePosition", size = 0x69 },
+    { at = 0x0070EC80, name = "CGGameObject_C_Type_DestructibleBuilding::HandleAnimEvent", size = 0x2A },
+    { at = 0x00710BE0, name = "CGGameObject_C_Type_DestructibleBuilding::PostInitWithStats", size = 0x468 },
+    { at = 0x007128D0, name = "CGGameObject_C_Type_DestructibleBuilding::CGGameObject_C_Type_DestructibleBuilding", size = 0xAA },
+    { at = 0x00712980, name = "CGGameObject_C_Type_DestructibleBuilding::~CGGameObject_C_Type_DestructibleBuilding", size = 0x140 },
+    { at = 0x00713D70, name = "CGGameObject_C_Type_DestructibleBuilding::~CGGameObject_C_Type_DestructibleBuilding", size = 0x2B },
+  },
+}

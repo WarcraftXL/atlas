@@ -1,0 +1,30 @@
+-- CSimpleCheckbox in Wow.exe 3.3.5a (build 12340, x86).
+return {
+  functions = {
+    { at = 0x009620E0, name = "CSimpleCheckbox::CSimpleCheckbox", size = 0x37 },
+    { at = 0x00962180, name = "CSimpleCheckbox::GetObjectTypeName", size = 0x6 },
+    { at = 0x00962190, name = "CSimpleCheckbox::GetScriptMetaTable", size = 0x6 },
+    { at = 0x009621A0, name = "CSimpleCheckbox::UnregisterRegion", size = 0x2E },
+    { at = 0x009621D0, name = "CSimpleCheckbox::~CSimpleCheckbox", size = 0x8 },
+    { at = 0x00962260, name = "CSimpleCheckbox::IsA", size = 0x3D },
+    { at = 0x009622A0, name = "CSimpleCheckbox::IsA", size = 0x54 },
+    { at = 0x00962300, name = "CSimpleCheckbox::~CSimpleCheckbox", size = 0x34 },
+    { at = 0x00962340, name = "CSimpleCheckbox::SetChecked", size = 0x80 },
+    { at = 0x009623C0, name = "CSimpleCheckbox::OnClick", size = 0x2D },
+    { at = 0x009623F0, name = "CSimpleCheckbox::SetCheckedTexture", size = 0x4C },
+    { at = 0x00962440, name = "CSimpleCheckbox::SetDisabledCheckedTexture", size = 0x4C },
+    { at = 0x00962490, name = "CSimpleCheckbox::Enable", size = 0x24 },
+    { at = 0x009624C0, name = "CSimpleCheckbox::LoadXML", size = 0x19C },
+    { at = 0x00962660, name = "CSimpleCheckbox::SetCheckedTexture", size = 0xB8 },
+    { at = 0x00962720, name = "CSimpleCheckbox::SetDisabledCheckedTexture", size = 0xB8 },
+    { at = 0x00976AF0, name = "CSimpleCheckbox::RegisterScriptMethods", size = 0x20 },
+    { at = 0x00976B10, name = "CSimpleCheckbox::DestroyScriptMetaTable", size = 0x25 },
+    { at = 0x00976FB0, name = "CSimpleCheckbox::CreateScriptMetaTable", size = 0x19 },
+  },
+  globals = {
+    { at = 0x00B2CBD8, name = "CSimpleCheckbox::s_objectTypeName" },
+    { at = 0x00B2D414, name = "CSimpleCheckbox::s_metatable" },
+    { at = 0x00DCE458, name = "CSimpleCheckbox::s_objectType" },
+    { at = 0x00DCE45C, name = "CSimpleCheckbox::s_allocator" },
+  },
+}

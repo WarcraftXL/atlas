@@ -1,0 +1,26 @@
+-- CLCDText in Wow.exe 3.3.5a (build 12340, x86).
+return {
+  functions = {
+    { at = 0x0095C060, name = "CLCDText::CLCDText", size = 0x9C },
+    { at = 0x0095C100, name = "CLCDText::Initialize", size = 0x32 },
+    { at = 0x0095C140, name = "CLCDText::SetFont", size = 0x40 },
+    { at = 0x0095C180, name = "CLCDText::GetFont", size = 0x7 },
+    { at = 0x0095C190, name = "CLCDText::SetFontFaceName", size = 0x200 },
+    { at = 0x0095C390, name = "CLCDText::SetFontPointSize", size = 0x56 },
+    { at = 0x0095C3F0, name = "CLCDText::SetFontWeight", size = 0x49 },
+    { at = 0x0095C440, name = "CLCDText::SetFontColor", size = 0xB },
+    { at = 0x0095C450, name = "CLCDText::SetText", size = 0x8A },
+    { at = 0x0095C4E0, name = "CLCDText::SetWordWrap", size = 0x29 },
+    { at = 0x0095C510, name = "CLCDText::SetLeftMargin", size = 0x10 },
+    { at = 0x0095C520, name = "CLCDText::SetRightMargin", size = 0x10 },
+    { at = 0x0095C530, name = "CLCDText::GetLeftMargin", size = 0x7 },
+    { at = 0x0095C540, name = "CLCDText::GetRightMargin", size = 0x7 },
+    { at = 0x0095C550, name = "CLCDText::GetVExtent", size = 0x7 },
+    { at = 0x0095C560, name = "CLCDText::GetHExtent", size = 0x7 },
+    { at = 0x0095C570, name = "CLCDText::CalculateExtent", size = 0xF2 },
+    { at = 0x0095C670, name = "CLCDText::SetAlignment", size = 0x26 },
+    { at = 0x0095C6A0, name = "CLCDText::DrawControlText", size = 0x85 },
+    { at = 0x0095C730, name = "CLCDText::OnDraw", size = 0x271 },
+    { at = 0x0095C9B0, name = "CLCDText::~CLCDText", size = 0x4A },
+  },
+}

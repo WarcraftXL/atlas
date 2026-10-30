@@ -1,0 +1,27 @@
+-- CGItemStatsSummary in Wow.exe 3.3.5a (build 12340, x86).
+return {
+  functions = {
+    { at = 0x006081D0, name = "CGItemStatsSummary::CGItemStatsSummary", size = 0xC },
+    { at = 0x0061B5B0, name = "CGItemStatsSummary::Create", size = 0x26 },
+    { at = 0x0061B5E0, name = "CGItemStatsSummary::AddSpellEffects", size = 0x2F1 },
+    { at = 0x0061B8E0, name = "CGItemStatsSummary::AddResistances", size = 0x50 },
+    { at = 0x0061B930, name = "CGItemStatsSummary::GetSocketFlags", size = 0x57 },
+    { at = 0x0061B990, name = "CGItemStatsSummary::AddStatMods", size = 0x4D },
+    { at = 0x0061B9E0, name = "CGItemStatsSummary::MakeStatNamesPretty", size = 0xA5 },
+    { at = 0x0061BA90, name = "CGItemStatsSummary::CleanStatNames", size = 0x90 },
+    { at = 0x0061DBC0, name = "CGItemStatsSummary::operator-", size = 0x6B },
+    { at = 0x0061F2B0, name = "CGItemStatsSummary::AddEnchantEffect", size = 0x9E },
+    { at = 0x0061F350, name = "CGItemStatsSummary::ScanEnchantSpells", size = 0xC0 },
+    { at = 0x0061F410, name = "CGItemStatsSummary::AccumulateDpsStat", size = 0xA5 },
+    { at = 0x0061F4C0, name = "CGItemStatsSummary::AccumulateStats", size = 0x85 },
+    { at = 0x0061F550, name = "CGItemStatsSummary::FillOutScalingItem", size = 0x29E },
+    { at = 0x0061F940, name = "CGItemStatsSummary::AddEnchantment", size = 0x3C },
+    { at = 0x0061F980, name = "CGItemStatsSummary::AddEnchantment", size = 0x34 },
+    { at = 0x0061FA20, name = "CGItemStatsSummary::FillOutRandomProperties", size = 0x110 },
+    { at = 0x006206D0, name = "CGItemStatsSummary::Create", size = 0xC2 },
+    { at = 0x006207A0, name = "CGItemStatsSummary::Fill", size = 0x1AF },
+    { at = 0x006265C0, name = "CGItemStatsSummary::Create", size = 0x85 },
+    { at = 0x00630C70, name = "CGItemStatsSummary::CreateFromTooltip", size = 0xA9 },
+    { at = 0x00631590, name = "CGItemStatsSummary::GetItemComparison", size = 0x2BD },
+  },
+}

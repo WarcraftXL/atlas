@@ -1,0 +1,14 @@
+-- CM2Light in Wow.exe 3.3.5a (build 12340, x86).
+return {
+  functions = {
+    { at = 0x008348D0, name = "CM2Light::Initialize", size = 0x22 },
+    { at = 0x00834A40, name = "CM2Light::CM2Light", size = 0x67 },
+    { at = 0x00834AB0, name = "CM2Light::Unlink", size = 0x24 },
+    { at = 0x00834AE0, name = "CM2Light::SetDirection", size = 0x63 },
+    { at = 0x00834B50, name = "CM2Light::GxLightSet", size = 0x114 },
+    { at = 0x00834C70, name = "CM2Light::Link", size = 0x114 },
+    { at = 0x00835640, name = "CM2Light::SetLightType", size = 0x43 },
+    { at = 0x00835690, name = "CM2Light::SetPosition", size = 0x52 },
+    { at = 0x008356F0, name = "CM2Light::SetVisible", size = 0x5C },
+  },
+}
