@@ -98,8 +98,8 @@ return {
   structs = {
     { name = "CGObject_C", size = 0xD0,
       fields = {
-        { off = 0x8, name = "m_obj" },
-        { off = 0x14, name = "m_typeId" },
+        { off = 0x8, name = "m_obj", type = "ptr", size = 0x4, witness = 0x004D4090 },
+        { off = 0x14, name = "m_typeId", type = "u32", size = 0x4, witness = 0x004D3FF0 },
         { off = 0x38, name = "m_link", type = "tmpl:TSLink<void>", size = 0x8 },
         { off = 0x40, name = "m_disableTime", type = "u32", size = 0x4 },
         { off = 0x44, name = "m_objMirrorLists", type = "tmpl:TSList<void>[6]", size = 0x48 },

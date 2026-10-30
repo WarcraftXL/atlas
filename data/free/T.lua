@@ -99,7 +99,7 @@ return {
     { at = 0x004F31A0, name = "TextureCacheDestroyTexture", size = 0x4A },
     { at = 0x004F3930, name = "TextureCacheCreateTexture", size = 0x69 },
     { at = 0x004FB410, name = "TranslateMessageCase", size = 0x11B },
-    { at = 0x00517BE0, name = "ToggleInteractModelIcon", size = 0x38 },
+    { at = 0x00517BE0, name = "ToggleInteractModelIcon", size = 0x38, conv = "cdecl", ret = "int32_t", params = { "uint64_t guid", "void* param" }, witness = { 0x004D4B76 } },
     { at = 0x00518F40, name = "TargetDirectionProc", size = 0x273 },
     { at = 0x00524440, name = "TargetUpdateProc", size = 0x1B1 },
     { at = 0x00524FC0, name = "TargetNearestEnemy", size = 0x304 },

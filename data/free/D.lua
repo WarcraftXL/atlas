@@ -3,7 +3,7 @@ return {
   functions = {
     { at = 0x004016A0, name = "DisplayErrorLevelStatus", size = 0x114 },
     { at = 0x00401A80, name = "DesktopGammaCallback", size = 0x80 },
-    { at = 0x004066D0, name = "DestroyEngineCallback", size = 0x6F },
+    { at = 0x004066D0, name = "DestroyEngineCallback", size = 0x6F, conv = "cdecl", ret = "int32_t", params = {} },
     { at = 0x0041DDA0, name = "DecompressOgg", size = 0x3C8 },
     { at = 0x004462D0, name = "Div", size = 0x150 },
     { at = 0x004494A0, name = "Div", size = 0x372 },

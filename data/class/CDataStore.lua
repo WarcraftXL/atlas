@@ -45,9 +45,11 @@ return {
   structs = {
     { name = "CDataStore", size = 0x18,
       fields = {
-        { off = 0x4, name = "m_data" },
-        { off = 0x10, name = "m_size" },
-        { off = 0x14, name = "m_read" },
+        { off = 0x4, name = "m_data", type = "ptr", size = 0x4, witness = 0x0047B400 },
+        { off = 0x8, name = "m_base", type = "u32", size = 0x4, witness = 0x0047B400 },
+        { off = 0xC, name = "m_alloc", type = "u32", size = 0x4, witness = 0x0047B290 },
+        { off = 0x10, name = "m_size", type = "u32", size = 0x4, witness = 0x0047B290 },
+        { off = 0x14, name = "m_read", type = "u32", size = 0x4, witness = 0x0047B290 },
       },
     },
   },
