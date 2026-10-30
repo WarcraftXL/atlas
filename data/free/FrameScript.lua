@@ -27,7 +27,7 @@ return {
     { at = 0x00819300, name = "FrameScript_PackVariable", size = 0x39C },
     { at = 0x00819730, name = "FrameScript_HandleError", size = 0xDC, conv = "cdecl", ret = "int32_t", params = { "void* state" } },
     { at = 0x00819BB0, name = "FrameScript_Initialize", size = 0x188, conv = "cdecl", ret = "int32_t", params = { "int32_t profile" } },
-    { at = 0x00819D40, name = "FrameScript_GetText", size = 0x10F },
+    { at = 0x00819D40, name = "FrameScript_GetText", size = 0x10F, conv = "cdecl", ret = "const char*", params = { "const char* name", "int32_t count", "int32_t gender" } },
     { at = 0x00819EA0, name = "FrameScript_Execute", size = 0x415 },
     { at = 0x0081A450, name = "FrameScript_GetEventCPUUsage", size = 0x75 },
     { at = 0x0081A4D0, name = "FrameScript_ResetCPUUsage", size = 0x52 },

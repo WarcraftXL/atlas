@@ -17,7 +17,7 @@ return {
     { at = 0x00512A60, name = "CGGameUI::GetPartyMember", size = 0x9 },
     { at = 0x00512A70, name = "CGGameUI::GetPartyMemberPet", size = 0x9 },
     { at = 0x00512AB0, name = "CGGameUI::UnitTooltipUpdate", size = 0x4B },
-    { at = 0x00512B00, name = "CGGameUI::UnitNameUpdate", size = 0x4B },
+    { at = 0x00512B00, name = "CGGameUI::UnitNameUpdate", size = 0x4B, conv = "cdecl", ret = "void", params = { "const uint64_t* guid" } },
     { at = 0x00512B50, name = "CGGameUI::UnitModelUpdate", size = 0x9 },
     { at = 0x00512BD0, name = "CGGameUI::SetCorpseMapPosition", size = 0x47 },
     { at = 0x00512C20, name = "CGGameUI::SetActiveCorpse", size = 0x16 },
