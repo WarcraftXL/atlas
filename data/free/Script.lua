@@ -809,7 +809,7 @@ return {
     { at = 0x00523370, name = "Script_EndRefund", size = 0x55 },
     { at = 0x005233D0, name = "Script_EndBoundTradeable", size = 0xCD },
     { at = 0x00524980, name = "Script_StopCinematic", size = 0x37 },
-    { at = 0x00525A30, name = "Script_TargetUnit", size = 0x5B },
+    { at = 0x00525A30, name = "Script_TargetUnit", size = 0x5B, conv = "cdecl", ret = "int", params = { "void* script_state" } },
     { at = 0x00525A90, name = "Script_TargetNearest", size = 0x3B },
     { at = 0x00525AD0, name = "Script_TargetNearestEnemy", size = 0x3B },
     { at = 0x00525B10, name = "Script_TargetNearestEnemyPlayer", size = 0x3B },
