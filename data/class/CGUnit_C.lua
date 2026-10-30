@@ -446,7 +446,7 @@ return {
     { at = 0x00729BD0, name = "CGUnit_C::IsValidFollowTarget", size = 0x9A },
     { at = 0x00729C70, name = "CGUnit_C::ShouldRenderObjectName", size = 0x2CC },
     { at = 0x00729F40, name = "CGUnit_C::RefreshInteractIcon", size = 0xBD },
-    { at = 0x0072A000, name = "CGUnit_C::GetUnitName", size = 0x28B },
+    { at = 0x0072A000, name = "CGUnit_C::GetUnitName", size = 0x28B, conv = "thiscall", ret = "const char*", params = { "void* self", "const char** realm", "int32_t follow_override" } },
     { at = 0x0072A290, name = "CGUnit_C::GetUnitChosenTitle", size = 0x1EB },
     { at = 0x0072A480, name = "CGUnit_C::DisplayInfoNeedsUpdate", size = 0xD7 },
     { at = 0x0072A560, name = "CGUnit_C::HandleScaleUpdate", size = 0x11E },
