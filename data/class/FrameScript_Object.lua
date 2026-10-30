@@ -2,9 +2,9 @@
 return {
   functions = {
     { at = 0x00482AA0, name = "FrameScript_Object::GetDisplayName", size = 0x11 },
-    { at = 0x00488380, name = "FrameScript_Object::GetLuaObjectRef", size = 0x15 },
+    { at = 0x00488380, name = "FrameScript_Object::GetLuaObjectRef", size = 0x15, conv = "thiscall", ret = "int", params = { "void* object" } },
     { at = 0x00816790, name = "FrameScript_Object::CreateScriptMetaTable", size = 0x43 },
-    { at = 0x008167E0, name = "FrameScript_Object::FillScriptMethodTable", size = 0x42 },
+    { at = 0x008167E0, name = "FrameScript_Object::FillScriptMethodTable", size = 0x42, conv = "cdecl", ret = "void", params = { "void* target", "const ScriptMethod* methods", "int count" } },
     { at = 0x00816830, name = "FrameScript_Object::GetScriptByName", size = 0x35 },
     { at = 0x00816870, name = "FrameScript_Object::GetScriptTime", size = 0x55 },
     { at = 0x00819810, name = "FrameScript_Object::ScriptIx::~ScriptIx", size = 0x1B },

@@ -394,7 +394,7 @@ return {
     { at = 0x00724EA0, name = "CGUnit_C::PostShutdown", size = 0xA4 },
     { at = 0x00724F50, name = "CGUnit_C::SaveChainSpellTargets", size = 0xB9 },
     { at = 0x00725010, name = "CGUnit_C::OnVirtualItemChanged", size = 0x1A1 },
-    { at = 0x007251C0, name = "CGUnit_C::UnitReaction", size = 0x31E },
+    { at = 0x007251C0, name = "CGUnit_C::UnitReaction", size = 0x31E, conv = "thiscall", ret = "uint32_t", params = { "void* self", "void* other" } },
     { at = 0x007256C0, name = "CGUnit_C::NamePlateAddOrUpdate", size = 0x174 },
     { at = 0x00725840, name = "CGUnit_C::DestroyNamePlate", size = 0x4E },
     { at = 0x00725890, name = "CGUnit_C::UnitNameplatesReposition", size = 0xE8 },

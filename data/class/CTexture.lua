@@ -6,6 +6,9 @@ return {
     { at = 0x004B8830, name = "CTexture::~CTexture", size = 0xD9 },
     { at = 0x004B91D0, name = "CTexture::~CTexture", size = 0x2B },
   },
+  globals = {
+    { at = 0x009F13B4, name = "CTexture::vftable" },
+  },
   structs = {
     { name = "CTexture", size = 0x170,
       fields = {

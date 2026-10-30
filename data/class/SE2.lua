@@ -46,7 +46,7 @@ return {
     { at = 0x008792B0, name = "SE2::GetOutputDriverName_Cached", size = 0x6F },
     { at = 0x00879320, name = "SE2::SetListenerAttributes", size = 0x2C },
     { at = 0x00879350, name = "SE2::GetListenerPosition", size = 0x32 },
-    { at = 0x00879460, name = "SE2::SetMasterVolume", size = 0x3F },
+    { at = 0x00879460, name = "SE2::SetMasterVolume", size = 0x3F, conv = "cdecl", ret = "void", params = { "float volume" } },
     { at = 0x008794A0, name = "SE2::MuteAllSound", size = 0x3E },
     { at = 0x008794E0, name = "SE2::SetReverb", size = 0x1E },
     { at = 0x00879500, name = "SE2::StartCapture", size = 0x77 },

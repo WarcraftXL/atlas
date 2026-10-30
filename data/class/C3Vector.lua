@@ -7,7 +7,7 @@ return {
     { at = 0x004C3420, name = "C3Vector::Normalize", size = 0x35 },
     { at = 0x004C35A0, name = "C3Vector::operator*=", size = 0x22 },
     { at = 0x004C35D0, name = "C3Vector::operator/=", size = 0x22 },
-    { at = 0x004C3600, name = "C3Vector::NormalizeSafe", size = 0x43 },
+    { at = 0x004C3600, name = "C3Vector::NormalizeSafe", size = 0x43, conv = "thiscall", ret = "void", params = { "float* vec3" } },
     { at = 0x00568680, name = "C3Vector::operator-=", size = 0x24 },
     { at = 0x005FEC70, name = "C3Vector::Cross", size = 0x3C },
     { at = 0x005FECF0, name = "C3Vector::Distance", size = 0x29 },

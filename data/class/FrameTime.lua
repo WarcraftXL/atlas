@@ -1,7 +1,7 @@
 -- FrameTime in Wow.exe 3.3.5a (build 12340, x86).
 return {
   functions = {
-    { at = 0x0077ECB0, name = "FrameTime::Update", size = 0x81 },
+    { at = 0x0077ECB0, name = "FrameTime::Update", size = 0x81, conv = "cdecl", ret = "void", params = { "float delta_seconds", "uint32_t frame_time_ms" } },
   },
   globals = {
     { at = 0x00CD7698, name = "FrameTime::s_tickTimeFixed" },

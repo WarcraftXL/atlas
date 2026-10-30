@@ -13,7 +13,7 @@ return {
     { at = 0x004B22A0, name = "rgb_ycc_start", size = 0xCE },
     { at = 0x004B2370, name = "rgb_ycc_convert", size = 0x111 },
     { at = 0x004B2490, name = "rgb_gray_convert", size = 0x92 },
-    { at = 0x004B5930, name = "ResolveMipLevel", size = 0xC7 },
+    { at = 0x004B5930, name = "ResolveMipLevel", size = 0xC7, conv = "cdecl", ret = "void", params = { "uint32_t cmd", "uint32_t width", "uint32_t height", "uint32_t depth", "uint32_t mip_level", "void* user_arg", "uint32_t* texel_stride", "const void** texels" } },
     { at = 0x004B5BB0, name = "RequestImageDimensions", size = 0x71 },
     { at = 0x004C5F00, name = "RandomListenerOffset", size = 0xAD },
     { at = 0x004C9D90, name = "RandomBetween", size = 0x23 },

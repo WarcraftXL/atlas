@@ -51,7 +51,7 @@ return {
     { at = 0x0048FE60, name = "CSimpleFrame::OnDragStop", size = 0x1C },
     { at = 0x0048FE80, name = "CSimpleFrame::OnReceiveDrag", size = 0x1C },
     { at = 0x0048FEA0, name = "CSimpleFrame::NotifyScrollParent", size = 0x4E },
-    { at = 0x0048FEF0, name = "CSimpleFrame::LoadXML_Scripts", size = 0x380 },
+    { at = 0x0048FEF0, name = "CSimpleFrame::LoadXML_Scripts", size = 0x380, conv = "thiscall", ret = "void", params = { "void* self", "uint32_t arg1", "uint32_t arg2" } },
     { at = 0x00490270, name = "CSimpleFrame::NotifyDrawLayerChanged", size = 0x57 },
     { at = 0x004902D0, name = "CSimpleFrame::OnLayerShow", size = 0x2D },
     { at = 0x00490300, name = "CSimpleFrame::OnLayerHide", size = 0x2D },

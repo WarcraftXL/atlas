@@ -18,7 +18,7 @@ return {
     { at = 0x00421A80, name = "SFile::SetBasePath", size = 0x65 },
     { at = 0x00421AF0, name = "SFile::SetDataPath", size = 0x5A },
     { at = 0x00421B50, name = "SFile::SetDataPathAlternate", size = 0x5A },
-    { at = 0x00421BB0, name = "SFile::SetFilePointer", size = 0xE8 },
+    { at = 0x00421BB0, name = "SFile::SetFilePointer", size = 0xE8, conv = "stdcall", ret = "uint32_t", params = { "void* handle", "int32_t dist_low", "uint32_t* dist_high", "uint32_t method" } },
     { at = 0x00421CA0, name = "SFile::Unload", size = 0x18 },
     { at = 0x00421FC0, name = "SFile::FileExistsInArchives", size = 0x2A },
     { at = 0x004220B0, name = "SFile::SetStreamingStatus", size = 0x41 },

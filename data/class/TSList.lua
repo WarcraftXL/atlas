@@ -134,7 +134,7 @@ return {
     { at = 0x007982A0, name = "TSList<T, TGetLink>::Clear", size = 0x6D },
     { at = 0x0079F100, name = "TSList<T, TGetLink>::DeleteNode", size = 0x78 },
     { at = 0x0079F2B0, name = "TSList<T, TGetLink>::Clear", size = 0x67 },
-    { at = 0x007B5020, name = "TSList<CMapChunkBufBlock, TSGetExplicitLink<CMapChunkBufBlock>>::LinkToHead", size = 0x8B },
+    { at = 0x007B5020, name = "TSList<CMapChunkBufBlock, TSGetExplicitLink<CMapChunkBufBlock>>::LinkToHead", size = 0x8B, conv = "thiscall", ret = "void", params = { "void* list_head", "void* node" } },
     { at = 0x007C3330, name = "TSList<T, TGetLink>::DeleteNode", size = 0x40 },
     { at = 0x007C37C0, name = "TSList<T, TGetLink>::Clear", size = 0x67 },
     { at = 0x007CB600, name = "TSList<VBBList_Block, TSGetExplicitLink<VBBList_Block>>::DeleteNode", size = 0x71 },

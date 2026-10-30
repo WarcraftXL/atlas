@@ -121,7 +121,7 @@ return {
     { at = 0x00813D20, name = "FrameXML_RegisterFactory", size = 0xCF },
     { at = 0x00813DF0, name = "FrameXML_RegisterDefault", size = 0xEC },
     { at = 0x00813EE0, name = "FrameXML_ProcessFile", size = 0x453 },
-    { at = 0x00814340, name = "FrameXML_CreateFrames", size = 0x263 },
+    { at = 0x00814340, name = "FrameXML_CreateFrames", size = 0x263, conv = "cdecl", ret = "int", params = { "const char* toc_path", "const char* add_on_name", "void* md5_context", "void* status" } },
     { at = 0x00814E90, name = "FrameStrataToString", size = 0x31 },
     { at = 0x00814F20, name = "FramePointToString", size = 0x31 },
     { at = 0x008151E0, name = "FontFlagsToString", size = 0x57 },
@@ -158,6 +158,7 @@ return {
     { at = 0x009827B0, name = "FromRotationMatrixImpl", size = 0xF8 },
   },
   globals = {
+    { at = 0x009E8CFC, name = "flt_groundEffectDistMax" },
     { at = 0x009E9EC8, name = "firstByteMark" },
     { at = 0x00A3A358, name = "firstByteMark" },
   },

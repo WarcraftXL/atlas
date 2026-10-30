@@ -2,6 +2,6 @@
 return {
   functions = {
     { at = 0x007B1B10, name = "CDetailDoodadData::ModelLoadedCallback", size = 0x39 },
-    { at = 0x007B3050, name = "CDetailDoodadData::Load", size = 0x77 },
+    { at = 0x007B3050, name = "CDetailDoodadData::Load", size = 0x77, conv = "thiscall", ret = "void", params = { "void* self" } },
   },
 }

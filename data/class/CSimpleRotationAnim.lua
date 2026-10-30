@@ -1,7 +1,7 @@
 -- CSimpleRotationAnim in Wow.exe 3.3.5a (build 12340, x86).
 return {
   functions = {
-    { at = 0x00498090, name = "CSimpleRotationAnim::Apply", size = 0x3F },
+    { at = 0x00498090, name = "CSimpleRotationAnim::Apply", size = 0x3F, conv = "thiscall", ret = "void", params = { "void* self", "uint32_t arg1" } },
     { at = 0x00498EC0, name = "CSimpleRotationAnim::IsA", size = 0x2D },
     { at = 0x00498EF0, name = "CSimpleRotationAnim::IsA", size = 0x59 },
     { at = 0x00498F50, name = "CSimpleRotationAnim::GetObjectTypeName", size = 0x6 },

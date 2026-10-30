@@ -9,6 +9,7 @@ return {
     { at = 0x00408E10, name = "PaintDynamicLoadingBar", size = 0x1F3 },
     { at = 0x00409010, name = "PaintBackgroundImage", size = 0xA2 },
     { at = 0x004090C0, name = "PaintLoadingBar", size = 0x1B4 },
+    { at = 0x0040BAA5, name = "_purecall", size = 0x2A, conv = "cdecl", ret = "void", params = {} },
     { at = 0x00425850, name = "Process", size = 0x54A },
     { at = 0x00449820, name = "PowMod", size = 0x2CE },
     { at = 0x00468F60, name = "ProcessMatrixRC4", size = 0x88 },

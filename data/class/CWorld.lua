@@ -1,7 +1,7 @@
 -- CWorld in Wow.exe 3.3.5a (build 12340, x86).
 return {
   functions = {
-    { at = 0x0077EFF0, name = "CWorld::Render", size = 0x1C },
+    { at = 0x0077EFF0, name = "CWorld::Render", size = 0x1C, conv = "cdecl", ret = "void", params = { "const float* viewer_pos", "uint32_t flags" } },
     { at = 0x0077F5B0, name = "CWorld::ConsoleCommand_ShowDetailDoodads", size = 0x48 },
     { at = 0x0077F600, name = "CWorld::ConsoleCommand_MaxLOD", size = 0x4C },
     { at = 0x0077F650, name = "CWorld::ConsoleCommand_ShowCull", size = 0x3F },
@@ -15,12 +15,12 @@ return {
     { at = 0x0077F900, name = "CWorld::UpdateTextureCacheBudget", size = 0x7B },
     { at = 0x00780660, name = "CWorld::SetShadowColor", size = 0xAD },
     { at = 0x00780E20, name = "CWorld::ConsoleCommand_SetShadow", size = 0x121 },
-    { at = 0x00780F50, name = "CWorld::Initialize", size = 0x4DF },
-    { at = 0x00781430, name = "CWorld::LoadMap", size = 0xC2 },
-    { at = 0x00782680, name = "CWorld::ObjectDestroy", size = 0x5D },
-    { at = 0x007831A0, name = "CWorld::Update", size = 0x35E },
+    { at = 0x00780F50, name = "CWorld::Initialize", size = 0x4DF, conv = "cdecl", ret = "void", params = {} },
+    { at = 0x00781430, name = "CWorld::LoadMap", size = 0xC2, conv = "cdecl", ret = "void", params = { "uint32_t arg1", "uint32_t arg2", "uint32_t arg3" } },
+    { at = 0x00782680, name = "CWorld::ObjectDestroy", size = 0x5D, conv = "cdecl", ret = "void", params = { "uint32_t arg1" } },
+    { at = 0x007831A0, name = "CWorld::Update", size = 0x35E, conv = "cdecl", ret = "void", params = { "const float* eye", "const float* target", "const float* stream_focus" } },
     { at = 0x00783500, name = "CWorld::ObjectCreate", size = 0x129 },
-    { at = 0x007837F0, name = "CWorld::Destroy", size = 0x112 },
+    { at = 0x007837F0, name = "CWorld::Destroy", size = 0x112, conv = "cdecl", ret = "void", params = {} },
   },
   globals = {
     { at = 0x00ADEEB8, name = "CWorld::detailDoodadDist" },

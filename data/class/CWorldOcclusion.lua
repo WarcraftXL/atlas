@@ -2,9 +2,9 @@
 return {
   functions = {
     { at = 0x0078F6A0, name = "CWorldOcclusion::UpdateBufferChunk", size = 0x259 },
-    { at = 0x0078F900, name = "CWorldOcclusion::UpdateBuffer", size = 0x1DD },
+    { at = 0x0078F900, name = "CWorldOcclusion::UpdateBuffer", size = 0x1DD, conv = "cdecl", ret = "void", params = { "const float* points", "int count", "uint8_t mode" } },
     { at = 0x0078FC40, name = "CWorldOcclusion::QueryBuffer", size = 0x171 },
-    { at = 0x0078FDC0, name = "CWorldOcclusion::QueryBuffer", size = 0x1D9 },
+    { at = 0x0078FDC0, name = "CWorldOcclusion::QueryBuffer", size = 0x1D9, conv = "cdecl", ret = "uint32_t", params = { "void* bbox", "uint32_t mode" } },
     { at = 0x007CCDF0, name = "CWorldOcclusion::GetClipVolumeCount", size = 0x6 },
     { at = 0x007CCE00, name = "CWorldOcclusion::QueryVolumes", size = 0x193 },
     { at = 0x007CCFA0, name = "CWorldOcclusion::QueryVolumes", size = 0x194 },

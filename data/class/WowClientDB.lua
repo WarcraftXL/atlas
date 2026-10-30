@@ -133,7 +133,7 @@ return {
     { at = 0x0065DCF0, name = "WowClientDB<LockRec>::LoadRecords", size = 0xF6 },
     { at = 0x0065DE00, name = "WowClientDB<LockTypeRec>::LoadRecords", size = 0xF3 },
     { at = 0x0065DF10, name = "WowClientDB<MailTemplateRec>::LoadRecords", size = 0xF3 },
-    { at = 0x0065E020, name = "WowClientDB<MapRec>::LoadRecords", size = 0xF3 },
+    { at = 0x0065E020, name = "WowClientDB<MapRec>::LoadRecords", size = 0xF3, conv = "thiscall", ret = "void", params = { "void* self", "uint32_t arg1", "uint32_t arg2", "uint32_t arg3" } },
     { at = 0x0065E130, name = "WowClientDB<MapDifficultyRec>::LoadRecords", size = 0xF3 },
     { at = 0x0065E240, name = "WowClientDB<T>::LoadRecords", size = 0xF3 },
     { at = 0x0065E370, name = "WowClientDB<T>::GetRecordByIndex", size = 0x3B },

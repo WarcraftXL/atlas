@@ -12,8 +12,8 @@ return {
     { at = 0x007FF3C0, name = "SpellRec::IsMinimumRange", size = 0x3B },
     { at = 0x007FF400, name = "SpellRec::GetMinRange", size = 0x77 },
     { at = 0x00800770, name = "SpellRec::HasModifier", size = 0x27 },
-    { at = 0x008A65D0, name = "SpellRec::GetFilename", size = 0x6 },
-    { at = 0x008A65E0, name = "SpellRec::Read", size = 0x19DD },
+    { at = 0x008A65D0, name = "SpellRec::GetFilename", size = 0x6, conv = "cdecl", ret = "uint32_t", params = {} },
+    { at = 0x008A65E0, name = "SpellRec::Read", size = 0x19DD, conv = "thiscall", ret = "int", params = { "void* record", "void* file", "char* string_table" } },
   },
   structs = {
     { name = "SpellRec", size = 0x2A8,

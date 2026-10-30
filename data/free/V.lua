@@ -49,7 +49,7 @@ return {
     { at = 0x007F3A10, name = "ViolenceLevelsRegisterCVars", size = 0x4C },
     { at = 0x007F3A60, name = "ViolenceGetLevel", size = 0x6 },
     { at = 0x00803500, name = "ValidateSpellTarget", size = 0x344 },
-    { at = 0x00816550, name = "VerifySignature", size = 0x83 },
+    { at = 0x00816550, name = "VerifySignature", size = 0x83, conv = "regparm", regs = { "eax", "ebx" }, ret = "uint32_t", params = { "uint32_t eax", "uint32_t ebx", "uint32_t arg1", "uint32_t arg2" } },
     { at = 0x0081AC90, name = "vFrameScript_SignalEvent", size = 0x1EC, conv = "cdecl", ret = "void", params = { "uint32_t index", "const char* format", "void* args" } },
     { at = 0x0096DEC0, name = "ValueTextureUpdate", size = 0x69 },
   },

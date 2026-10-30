@@ -3,7 +3,7 @@ return {
   functions = {
     { at = 0x00402910, name = "WowClientDestroy", size = 0x9E, conv = "cdecl", ret = "void", params = {} },
     { at = 0x00404B80, name = "WowLogHeader", size = 0x356 },
-    { at = 0x0040B7F0, name = "WinMain", size = 0x35D },
+    { at = 0x0040B7F0, name = "WinMain", size = 0x2B5 },
     { at = 0x00469300, name = "WorkerThreadProc", size = 0x17 },
     { at = 0x0047D950, name = "WaitPumpingNetwork", size = 0x32 },
     { at = 0x004A9D30, name = "WriteJpegFile", size = 0x49F },
@@ -28,7 +28,7 @@ return {
     { at = 0x005FE3C0, name = "WrapAngle0To2Pi", size = 0x32 },
     { at = 0x0068DA10, name = "WindowClassCreate", size = 0x88 },
     { at = 0x0068DB40, name = "WglAdapterFormats", size = 0x28E },
-    { at = 0x0068EB20, name = "WindowClassCreate", size = 0x88 },
+    { at = 0x0068EB20, name = "WindowClassCreate", size = 0x88, conv = "cdecl", ret = "uint16_t", params = {} },
     { at = 0x006A0840, name = "WindowClassCreate", size = 0x88 },
     { at = 0x006A2660, name = "WglDestroyContext", size = 0x19 },
     { at = 0x006FB700, name = "WonStatsAndName", size = 0x2AF },

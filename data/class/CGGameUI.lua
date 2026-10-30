@@ -182,7 +182,7 @@ return {
     { at = 0x00528F00, name = "CGGameUI::Shutdown", size = 0x25A },
     { at = 0x00529160, name = "CGGameUI::ShutdownGame", size = 0x3E1 },
     { at = 0x0052A160, name = "CGGameUI::ThreatMapRemove", size = 0x38 },
-    { at = 0x0052A980, name = "CGGameUI::InitializeFrameXML", size = 0x544 },
+    { at = 0x0052A980, name = "CGGameUI::InitializeFrameXML", size = 0x544, conv = "cdecl", ret = "void", params = {} },
     { at = 0x0052AED0, name = "CGGameUI::RegisterSavedVariable", size = 0x6F },
     { at = 0x0052AF40, name = "CGGameUI::Idle", size = 0x42A },
     { at = 0x0052B370, name = "CGGameUI::ThreatMapAdd", size = 0xFF },

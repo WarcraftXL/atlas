@@ -6,7 +6,7 @@ return {
     { at = 0x00498280, name = "CSimplePathAnim::FindControlPoint", size = 0x54 },
     { at = 0x004989B0, name = "CSimplePathAnim::UpdateControlPointPositions", size = 0x83 },
     { at = 0x00499090, name = "CSimplePathAnim::NotifyOrderChanged", size = 0xA5 },
-    { at = 0x00499140, name = "CSimplePathAnim::Apply", size = 0x40B },
+    { at = 0x00499140, name = "CSimplePathAnim::Apply", size = 0x40B, conv = "thiscall", ret = "void", params = { "void* anim", "float value" } },
     { at = 0x00499550, name = "CSimplePathAnim::RegisterSplineControlPoint", size = 0x11E },
     { at = 0x004998A0, name = "CSimplePathAnim::~CSimplePathAnim", size = 0x9D },
     { at = 0x00499940, name = "CSimplePathAnim::IsA", size = 0x2D },

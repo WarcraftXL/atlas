@@ -340,7 +340,7 @@ return {
     { at = 0x0045B150, name = "Blizzard::Streaming::DownloadThread", size = 0x2E7 },
     { at = 0x0045B5A0, name = "Blizzard::Mopaq::SFileLoadFile", size = 0xFE },
     { at = 0x0045C3D0, name = "Blizzard::Mopaq::SFileOpenArchive", size = 0xA9 },
-    { at = 0x0045C480, name = "Blizzard::Mopaq::SFileOpenArchive", size = 0x13A },
+    { at = 0x0045C480, name = "Blizzard::Mopaq::SFileOpenArchive", size = 0x13A, conv = "cdecl", ret = "char", params = { "const char* name", "int priority", "uint32_t flags", "void** out" } },
     { at = 0x0045C5C0, name = "Blizzard::Mopaq::SFileOpenArchiveView", size = 0x2C0 },
     { at = 0x0045D1E0, name = "Blizzard::Streaming::FileManifest::ReadDirectFileFromBuffer", size = 0x67E },
     { at = 0x0045F700, name = "Blizzard::Mopaq::SFileCreateArchive", size = 0xC5 },

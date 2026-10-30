@@ -3,7 +3,7 @@ return {
   functions = {
     { at = 0x00497720, name = "CSimpleScaleAnim::SetScale", size = 0x46 },
     { at = 0x004980D0, name = "CSimpleScaleAnim::GetScale", size = 0x1F },
-    { at = 0x004980F0, name = "CSimpleScaleAnim::Apply", size = 0x54 },
+    { at = 0x004980F0, name = "CSimpleScaleAnim::Apply", size = 0x54, conv = "thiscall", ret = "void", params = { "void* self", "uint32_t arg1" } },
     { at = 0x00498150, name = "CSimpleScaleAnim::ApplyInverse", size = 0x98 },
     { at = 0x00498F70, name = "CSimpleScaleAnim::IsA", size = 0x2D },
     { at = 0x00498FA0, name = "CSimpleScaleAnim::IsA", size = 0x59 },

@@ -1,7 +1,7 @@
 -- CMapAreaLow in Wow.exe 3.3.5a (build 12340, x86).
 return {
   functions = {
-    { at = 0x007C06E0, name = "CMapAreaLow::CMapAreaLow", size = 0x64 },
+    { at = 0x007C06E0, name = "CMapAreaLow::CMapAreaLow", size = 0x64, conv = "thiscall", ret = "void", params = { "void* self" } },
   },
   structs = {
     { name = "CMapAreaLow", size = 0x5C,

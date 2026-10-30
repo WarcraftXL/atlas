@@ -6,7 +6,7 @@ return {
     { at = 0x00834AB0, name = "CM2Light::Unlink", size = 0x24 },
     { at = 0x00834AE0, name = "CM2Light::SetDirection", size = 0x63 },
     { at = 0x00834B50, name = "CM2Light::GxLightSet", size = 0x114 },
-    { at = 0x00834C70, name = "CM2Light::Link", size = 0x114 },
+    { at = 0x00834C70, name = "CM2Light::Link", size = 0x114, conv = "thiscall", ret = "void", params = { "void* self" } },
     { at = 0x00835640, name = "CM2Light::SetLightType", size = 0x43 },
     { at = 0x00835690, name = "CM2Light::SetPosition", size = 0x52 },
     { at = 0x008356F0, name = "CM2Light::SetVisible", size = 0x5C },

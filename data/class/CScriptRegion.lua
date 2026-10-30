@@ -14,7 +14,7 @@ return {
     { at = 0x004884D0, name = "CScriptRegion::GetLayoutFrameByName", size = 0x61 },
     { at = 0x00488540, name = "CScriptRegion::ProtectedFunctionsAllowed", size = 0x2A },
     { at = 0x00488570, name = "CScriptRegion::IsMouseOver", size = 0xFD },
-    { at = 0x00488670, name = "CScriptRegion::LoadXML", size = 0xC9 },
+    { at = 0x00488670, name = "CScriptRegion::LoadXML", size = 0xC9, conv = "thiscall", ret = "void", params = { "void* region", "void* node", "void* status" } },
     { at = 0x00488740, name = "CScriptRegion::HasActiveAnimGroup", size = 0x2C },
     { at = 0x00488770, name = "CScriptRegion::HasActiveAnimOfType", size = 0x75 },
     { at = 0x004887F0, name = "CScriptRegion::GetActiveAnimInfo", size = 0x96 },

@@ -7,7 +7,7 @@ return {
     { at = 0x004E5F70, name = "CSimpleModelFFX::CSimpleModelFFX", size = 0x133 },
     { at = 0x004E6160, name = "CSimpleModelFFX::SetGlow", size = 0x10 },
     { at = 0x004E6170, name = "CSimpleModelFFX::GetScriptMetaTable", size = 0x6 },
-    { at = 0x004E6190, name = "CSimpleModelFFX::Render", size = 0x99 },
+    { at = 0x004E6190, name = "CSimpleModelFFX::Render", size = 0x99, conv = "cdecl", ret = "void", params = { "void* frame" } },
     { at = 0x004E6230, name = "CSimpleModelFFX::~CSimpleModelFFX", size = 0x94 },
     { at = 0x004E62D0, name = "CSimpleModelFFX::~CSimpleModelFFX", size = 0x2B },
     { at = 0x004E6300, name = "CSimpleModelFFX::Create", size = 0x2B },

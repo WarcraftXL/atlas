@@ -12,7 +12,7 @@ return {
     { at = 0x007C2350, name = "CMapDoodadDef::~CMapDoodadDef", size = 0x91 },
     { at = 0x007C23F0, name = "CMapDoodadDef::SelectUnderwater", size = 0x1D5 },
     { at = 0x007C2E40, name = "CMapDoodadDef::~CMapDoodadDef", size = 0x2B },
-    { at = 0x007C3020, name = "CMapDoodadDef::Purge", size = 0x86 },
+    { at = 0x007C3020, name = "CMapDoodadDef::Purge", size = 0x86, conv = "cdecl", ret = "void", params = { "void* doodad" } },
   },
   structs = {
     { name = "CMapDoodadDef", size = 0x170,

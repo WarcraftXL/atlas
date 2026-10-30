@@ -36,7 +36,7 @@ return {
     { at = 0x00489C30, name = "CLayoutFrame::RegisterResize", size = 0x132 },
     { at = 0x00489D70, name = "CLayoutFrame::UnregisterResize", size = 0x66 },
     { at = 0x00489DE0, name = "CLayoutFrame::Resize", size = 0xAD },
-    { at = 0x00489E90, name = "CLayoutFrame::SetLayoutScale", size = 0x84 },
+    { at = 0x00489E90, name = "CLayoutFrame::SetLayoutScale", size = 0x84, conv = "thiscall", ret = "char", params = { "void* layout_frame", "float scale", "int force" } },
     { at = 0x00489F20, name = "CLayoutFrame::SetLayoutDepth", size = 0x54 },
     { at = 0x00489F80, name = "CLayoutFrame::SetWidth", size = 0x1B },
     { at = 0x00489FA0, name = "CLayoutFrame::SetHeight", size = 0x1B },

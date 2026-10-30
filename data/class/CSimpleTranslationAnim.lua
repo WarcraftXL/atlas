@@ -2,7 +2,7 @@
 return {
   functions = {
     { at = 0x00497FF0, name = "CSimpleTranslationAnim::SetOffset", size = 0x47 },
-    { at = 0x00498040, name = "CSimpleTranslationAnim::Apply", size = 0x44 },
+    { at = 0x00498040, name = "CSimpleTranslationAnim::Apply", size = 0x44, conv = "thiscall", ret = "void", params = { "void* self", "uint32_t arg1" } },
     { at = 0x00498E10, name = "CSimpleTranslationAnim::IsA", size = 0x2D },
     { at = 0x00498E40, name = "CSimpleTranslationAnim::IsA", size = 0x59 },
     { at = 0x00498EA0, name = "CSimpleTranslationAnim::GetObjectTypeName", size = 0x6 },

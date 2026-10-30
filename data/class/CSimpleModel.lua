@@ -35,7 +35,7 @@ return {
     { at = 0x00960240, name = "CSimpleModel::OnFrameRender", size = 0x37 },
     { at = 0x00960280, name = "CSimpleModel::OnLayerUpdate", size = 0x9D },
     { at = 0x00960320, name = "CSimpleModel::ReplaceTexture", size = 0xA1 },
-    { at = 0x009603D0, name = "CSimpleModel::RegisterScriptMethods", size = 0x20 },
+    { at = 0x009603D0, name = "CSimpleModel::RegisterScriptMethods", size = 0x20, conv = "cdecl", ret = "void", params = { "void* target" } },
     { at = 0x009603F0, name = "CSimpleModel::DestroyScriptMetaTable", size = 0x25 },
     { at = 0x00960A10, name = "CSimpleModel::SetLightHelper", size = 0x309 },
     { at = 0x00961540, name = "CSimpleModel::CreateScriptMetaTable", size = 0x19 },

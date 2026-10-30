@@ -16,7 +16,7 @@ return {
     { at = 0x0047B750, name = "BaseDestroyGlobal", size = 0xF },
     { at = 0x0047B760, name = "BaseInitializeContext", size = 0x5 },
     { at = 0x0047C600, name = "BaseFileDestroy", size = 0x2C },
-    { at = 0x004F3DD0, name = "BuildComponentArray", size = 0x3D9 },
+    { at = 0x004F3DD0, name = "BuildComponentArray", size = 0x3D9, conv = "cdecl", ret = "void", params = { "uint32_t arg1", "uint32_t arg2" } },
     { at = 0x005045C0, name = "BuildPartyDisplayList", size = 0x15B },
     { at = 0x00504720, name = "BuildRaidDisplayList", size = 0x11A },
     { at = 0x005219E0, name = "BroadcastUIError", size = 0x11C },

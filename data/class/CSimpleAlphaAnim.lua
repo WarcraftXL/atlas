@@ -3,7 +3,7 @@ return {
   functions = {
     { at = 0x00497700, name = "CSimpleAlphaAnim::ApplyInverse", size = 0x17, aka = { "CSimplePathAnim::ApplyInverse", "CSimpleRotationAnim::ApplyInverse", "CSimpleTranslationAnim::ApplyInverse" } },
     { at = 0x004982E0, name = "CSimpleAlphaAnim::SetChange", size = 0x42 },
-    { at = 0x00498330, name = "CSimpleAlphaAnim::Apply", size = 0x3F },
+    { at = 0x00498330, name = "CSimpleAlphaAnim::Apply", size = 0x3F, conv = "thiscall", ret = "void", params = { "void* self", "uint32_t arg1" } },
     { at = 0x00499670, name = "CSimpleAlphaAnim::IsA", size = 0x2D },
     { at = 0x004996A0, name = "CSimpleAlphaAnim::IsA", size = 0x59 },
     { at = 0x00499700, name = "CSimpleAlphaAnim::GetObjectTypeName", size = 0x6 },

@@ -9,7 +9,7 @@ return {
     { at = 0x00403DE0, name = "Packet_SMSG_LOGIN_VERIFY_WORLD", size = 0xD4 },
     { at = 0x004D73A0, name = "Packet_SMSG_UPDATE_OBJECT", size = 0x12A, conv = "cdecl", ret = "int32_t", params = { "void* param", "uint32_t msg_id", "uint32_t time", "void* msg" } },
     { at = 0x004D74D0, name = "Packet_SMSG_COMPRESSED_UPDATE_OBJECT", size = 0x13E },
-    { at = 0x004D7610, name = "Packet_SMSG_DESTROY_OBJECT", size = 0xC1 },
+    { at = 0x004D7610, name = "Packet_SMSG_DESTROY_OBJECT", size = 0xC1, conv = "cdecl", ret = "int", params = { "void* ctx", "int opcode", "int msg", "void* packet" } },
     { at = 0x0050C720, name = "Packet_SMSG_LOG_XPGAIN", size = 0xE3, conv = "cdecl", ret = "int32_t", params = { "void* param", "uint32_t msg_id", "uint32_t time", "void* msg" } },
     { at = 0x0052BB10, name = "Packet_SMSG_INSTANCE_SAVE_CREATED", size = 0xAF },
     { at = 0x0052C460, name = "Packet_SMSG_PLAYER_DIFFICULTY_CHANGE", size = 0x21C },

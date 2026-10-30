@@ -58,7 +58,7 @@ return {
     { at = 0x004DA240, name = "CGlueMgr::AcceptChangedOptionWarnings", size = 0x34 },
     { at = 0x004DA3D0, name = "CGlueMgr::LogConnectionStatus", size = 0xD8 },
     { at = 0x004DA4B0, name = "CGlueMgr::SetLoginStateAndResult", size = 0x5D },
-    { at = 0x004DA5F0, name = "CGlueMgr::Resume", size = 0x3D4 },
+    { at = 0x004DA5F0, name = "CGlueMgr::Resume", size = 0x3D4, conv = "cdecl", ret = "void", params = {} },
     { at = 0x004DA9D0, name = "CGlueMgr::NetDisconnectHandler", size = 0x16D },
     { at = 0x004DAB40, name = "CGlueMgr::Idle", size = 0xEA4 },
     { at = 0x004DB9F0, name = "CGlueMgr::Initialize", size = 0x1CF },
