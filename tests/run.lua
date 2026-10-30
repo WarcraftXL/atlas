@@ -219,11 +219,20 @@ for _, item in ipairs {
   { "`imul r, m, imm` reads only its source", "imul\tecx, dword ptr [edx + 0x8], 0x1c", { "edx" } },
   { "`or r, 1` reads", "or\tedi, 0x1", { "edi" } },
   { "`and r, 0xff` reads", "and\tesi, 0xff", { "esi" } },
+  { "`fnstsw ax` writes without reading", "fnstsw\tax\n  401002: 90\ttest\tah, 0x5", {} },
 } do
   local listing = "  401000: 90 90 90\t" .. item[2] .. "\n  401003: c3\tret\n"
   local facts = conventions.read_callee(x86.parse_objdump(listing))
   local got = table.concat(facts.reg_args, ",")
   report(item[1], got == table.concat(item[3], ","), table.concat(item[3], ","), got)
+end
+
+do
+  -- A double read from the stack fills two slots.
+  local listing = "  401000: 55\tpush\tebp\n  401001: 8b ec\tmov\tebp, esp\n"
+    .. "  401003: dd 45 0c\tfld\tqword ptr [ebp + 0xc]\n  401006: 5d\tpop\tebp\n  401007: c3\tret\n"
+  local facts = conventions.read_callee(x86.parse_objdump(listing))
+  report("a qword read at [ebp + 0xc] reaches three stack dwords", facts.stack_dwords == 3, 3, facts.stack_dwords)
 end
 
 -- --- the objdump parser -------------------------------------------------------------------------

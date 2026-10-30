@@ -32,7 +32,7 @@ local function set(list)
 end
 
 -- The mnemonics whose first operand is written and not read.
-local WRITE_FIRST = set { "mov", "movzx", "movsx", "movabs", "lea", "pop", "xchg" }
+local WRITE_FIRST = set { "mov", "movzx", "movsx", "movabs", "lea", "pop", "xchg", "fnstsw", "fstsw" }
 -- The mnemonics whose first operand is read and written both.
 local READ_WRITE_FIRST = set { "add", "adc", "sub", "sbb", "and", "or", "xor", "shl", "shr", "sar", "rol",
   "ror", "rcl", "rcr", "inc", "dec", "neg", "not", "imul", "mul", "idiv", "div", "xadd", "bts", "btr", "btc",
@@ -250,6 +250,11 @@ function M.read_callee(insns)
             if entry and entry >= 4 and entry <= 4 * 64 then
               local index = math.floor((entry - 4) / 4)
               if not facts.slots[index] then facts.slots[index] = insn.addr end
+              -- A double or a 64-bit integer read from the stack takes the next slot too.
+              local wide = (insn.ops:find("qword ptr", 1, true) and 1) or (insn.ops:find("tbyte ptr", 1, true) and 2) or 0
+              for k = 1, wide do
+                if not facts.slots[index + k] then facts.slots[index + k] = insn.addr end
+              end
             end
           end
         end
