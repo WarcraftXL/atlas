@@ -15,6 +15,8 @@
 --                struct's size is its own entry's; a field's witness function addresses it
 --   inlined      the functions it is inlined into are entries
 --   call_sites   a five-byte call to the callee, inside the caller
+--   sites        a place inside a function (an instruction, or an operand inside one) whose
+--                bytes are the ones the entry declares
 --   client_dbs   the global is the store StaticDBLoadAll loads, the file name is the one its
 --                record's GetFilename answers, and the record's Load compares the row size
 --   update_fields every descriptor record, the dword counts, and the mirror lists the watch
@@ -501,6 +503,33 @@ function Verifier:check_call_sites()
   end
 end
 
+function Verifier:check_sites()
+  local seen = {}
+  for _, e in ipairs(self.model.sites) do
+    local problems = {}
+    local function problem(...) problems[#problems + 1] = fmt(...) end
+    if seen[e.at] then problem("0x%08X is also %s", e.at, seen[e.at]) end
+    seen[e.at] = e._where
+    local f = self:function_named(e.fn)
+    if not f then problem("its function 0x%08X is not a function entry", e.fn)
+    elseif not f.size or e.at <= f.at or e.at >= f.at + f.size then
+      problem("0x%08X is not inside its function 0x%08X", e.at, e.fn)
+    end
+    local want = {}
+    for hex in tostring(e.bytes):gmatch("%x%x") do want[#want + 1] = tonumber(hex, 16) end
+    if #want == 0 then problem("`bytes` names no byte") end
+    local got = {}
+    for i = 1, #want do got[i] = string.format("%02X", self.image:u8(e.at + i - 1) or 0) end
+    for i, b in ipairs(want) do
+      if self.image:u8(e.at + i - 1) ~= b then
+        problem("the bytes at 0x%08X are %s, not %s", e.at, table.concat(got, " "), e.bytes)
+        break
+      end
+    end
+    self:record("sites", e._where, problems)
+  end
+end
+
 local function le32(v)
   return string.char(v % 256, math.floor(v / 256) % 256, math.floor(v / 65536) % 256, math.floor(v / 16777216) % 256)
 end
@@ -642,6 +671,7 @@ function Verifier:run()
   local steps = {
     { "functions", self.check_functions }, { "globals", self.check_globals }, { "vtables", self.check_vtables },
     { "structs", self.check_structs }, { "inlined", self.check_inlined }, { "call_sites", self.check_call_sites },
+    { "sites", self.check_sites },
     { "client_dbs", self.check_client_dbs }, { "update_fields", self.check_update_fields },
   }
   for _, step in ipairs(steps) do

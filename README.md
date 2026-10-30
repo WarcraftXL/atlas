@@ -16,6 +16,7 @@ holds no code of the game and no part of `Wow.exe`; you bring your own copy of t
 | client_dbs | each client database: its global, its record, the `.dbc` it loads and the record's row size |
 | update_fields | each object descriptor field: kind, dword index, size, type and visibility flags; the mirror lists |
 | call_sites | single `call` instructions that are facts on their own |
+| sites | places inside a function a mod patches or reads: an instruction, or an operand inside one |
 | inlined | functions the compiler inlined, and the functions holding their copies |
 
 ## Using it
@@ -47,6 +48,7 @@ data/free/S.lua                the other free ones, by first letter
 data/tables/client_dbs.lua     the client databases
 data/tables/update_fields.lua  the object descriptor fields
 data/tables/call_sites.lua     call instructions
+data/tables/sites.lua          places inside functions
 ```
 
 A data file is a Lua table constructor, one entry per line:
@@ -114,6 +116,9 @@ object), and `slots`: `{ index, name, address }`, with `ret` and `params` for a 
 is `u8`...`u64`, `i8`...`i64`, `f32`, `ptr`, `rec:<Struct>` for an embedded struct, `tmpl:<Template>`, `bytes`, or
 an array of one (`u32[4]`), and `witness` a function whose code addresses the field.
 
+**sites**: `at`, `name` (`Function@what`), `fn` (the function holding it) and `bytes`, the bytes found there, in
+hex: an instruction, or the operand inside one a patch rewrites.
+
 ### Names
 
 Names are the C++ names of the client's own classes and functions, `Class::Method` for a member, with a template's
@@ -149,6 +154,7 @@ the linker folded together) carries one as `name` and the others in `aka`.
   dword counts match each kind's range; the watch ranges are the ones the mirror lists name.
 - **call_sites**, **inlined**: the call is a five-byte `call` to the callee inside the caller; the functions an
   inlined one sits in are entries.
+- **sites**: the place lies inside its function's extent and holds the declared bytes.
 
 It exits 0 when every entry agrees, 1 when one does not (each failure is printed with the addresses it was read
 from), 2 when the executable cannot be used. `-v` prints what the binary says about every function with a

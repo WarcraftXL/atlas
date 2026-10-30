@@ -9,7 +9,7 @@ local M = {}
 
 M.CONVENTIONS = { cdecl = true, stdcall = true, thiscall = true, fastcall = true, regparm = true }
 M.REGISTERS = { eax = true, ebx = true, ecx = true, edx = true, esi = true, edi = true }
-M.SECTIONS = { "functions", "globals", "vtables", "structs", "inlined", "call_sites", "client_dbs", "update_fields" }
+M.SECTIONS = { "functions", "globals", "vtables", "structs", "inlined", "call_sites", "sites", "client_dbs", "update_fields" }
 
 -- The keys each kind of entry may carry, and which are required.
 local SHAPES = {
@@ -20,6 +20,7 @@ local SHAPES = {
   structs = { required = { "name", "size" }, optional = { "fields", "aka" } },
   inlined = { required = { "name", "into" }, optional = { "ret", "params" } },
   call_sites = { required = { "at", "caller", "callee" }, optional = {} },
+  sites = { required = { "at", "name", "fn", "bytes" }, optional = {} },
   client_dbs = { required = { "global", "rec", "store", "file", "row_size" }, optional = {} },
 }
 

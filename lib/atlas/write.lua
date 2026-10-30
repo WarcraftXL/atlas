@@ -13,9 +13,10 @@ local ORDER = {
   globals = { "at", "name", "size", "aka" },
   inlined = { "name", "ret", "params", "into" },
   call_sites = { "at", "caller", "callee" },
+  sites = { "at", "name", "fn", "bytes" },
   client_dbs = { "global", "rec", "store", "file", "row_size" },
 }
-local ADDRESS_KEYS = { at = true, caller = true, callee = true, factory = true, witness = true, into = true }
+local ADDRESS_KEYS = { at = true, fn = true, caller = true, callee = true, factory = true, witness = true, into = true }
 
 local function quote(s)
   return '"' .. s:gsub('[\\"]', "\\%0"):gsub("\n", "\\n") .. '"'
@@ -135,6 +136,7 @@ function M.file(head, t)
   end
   list("inlined", t.inlined, function(a, b) return a.name < b.name end, function(e) return entry_line(ORDER.inlined, e) end)
   list("call_sites", t.call_sites, by_at, function(e) return entry_line(ORDER.call_sites, e) end)
+  list("sites", t.sites, by_at, function(e) return entry_line(ORDER.sites, e) end)
   list("client_dbs", t.client_dbs, function(a, b) return a.global < b.global end,
     function(e) return entry_line(ORDER.client_dbs, e) end)
   if t.update_fields then M.update_fields(out, t.update_fields) end

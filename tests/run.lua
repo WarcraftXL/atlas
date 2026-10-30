@@ -340,6 +340,14 @@ if binary and binary ~= "" and io.open(binary, "rb") then
     "{ at = 0x0071EE70,", "{ at = 0x0071EE73,", "not a function's start")
   mutated("the real atlas: a vtable slot pointing elsewhere", "class/CGxDeviceD3d.lua",
     '{ 1, "IRsSendToHw", 0x006A4C30 }', '{ 1, "IRsSendToHw", 0x006A4C40 }', "slot 1 (IRsSendToHw) holds 0x006A4C30")
+  mutated("the real atlas: a site's bytes changed", "tables/sites.lua",
+    'name = "OpenArchives@requiredArchiveGateJnz", fn = 0x00405DD0, bytes = "0F 85 11 01 00 00"',
+    'name = "OpenArchives@requiredArchiveGateJnz", fn = 0x00405DD0, bytes = "0F 84 11 01 00 00"',
+    "the bytes at 0x004060BD are 0F 85 11 01 00 00")
+  mutated("the real atlas: a site outside its function", "tables/sites.lua",
+    'name = "OpenArchives@requiredArchiveGateJnz", fn = 0x00405DD0,',
+    'name = "OpenArchives@requiredArchiveGateJnz", fn = 0x00405D50,',
+    "is not a function entry")
   mutated("the real atlas: a row size changed", "tables/client_dbs.lua",
     'row_size = 248 }', 'row_size = 244 }', "compares a row size of 244")
   mutated("the real atlas: a field flag changed", "tables/update_fields.lua",
