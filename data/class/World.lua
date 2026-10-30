@@ -20,7 +20,7 @@ return {
     { at = 0x0077F1E0, name = "World::QueryObjectLiquid", size = 0x3B },
     { at = 0x0077F220, name = "World::QueryObjectLiquidFlags", size = 0x37 },
     { at = 0x0077F260, name = "World::QueryGroundType", size = 0x25 },
-    { at = 0x0077F290, name = "World::FindOrCreateDestructibleProxy", size = 0x9 },
+    { at = 0x0077F290, name = "World::FindOrCreateDestructibleProxy", size = 0x9, conv = "cdecl", ret = "void", params = { "void* proxy" } },
     { at = 0x0077F2A0, name = "World::FreeDestructibleProxy", size = 0x9 },
     { at = 0x0077F2B0, name = "World::SetObjectCollisionCallback", size = 0xD },
     { at = 0x0077F2C0, name = "World::ObjectSetUpdateCallback", size = 0x1A },

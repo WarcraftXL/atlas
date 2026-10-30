@@ -16,7 +16,7 @@ return {
     { at = 0x004C23D0, name = "C44Matrix::Transpose", size = 0x68 },
     { at = 0x004C2440, name = "C44Matrix::Adjoint", size = 0xB4C },
     { at = 0x004C2F90, name = "C44Matrix::Inverse", size = 0x2D },
-    { at = 0x004C2FC0, name = "C44Matrix::AffineInverse", size = 0xD4 },
+    { at = 0x004C2FC0, name = "C44Matrix::AffineInverse", size = 0xD4, conv = "thiscall", ret = "void*", params = { "void* self", "void* out" } },
     { at = 0x004C30A0, name = "C44Matrix::AffineInverse", size = 0x109 },
     { at = 0x004C31B0, name = "C44Matrix::RotationAroundX", size = 0x67 },
     { at = 0x004C3220, name = "C44Matrix::RotationAroundY", size = 0x67 },

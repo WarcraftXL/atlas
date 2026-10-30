@@ -3,7 +3,7 @@ return {
   functions = {
     { at = 0x0079E470, name = "CMapRenderChunk::GetVertexShader", size = 0x34 },
     { at = 0x007B7320, name = "CMapRenderChunk::SetDirty", size = 0xB },
-    { at = 0x007B7330, name = "CMapRenderChunk::SetVertexFormat", size = 0x17 },
+    { at = 0x007B7330, name = "CMapRenderChunk::SetVertexFormat", size = 0x17, conv = "cdecl", ret = "void", params = { "uint32_t format" } },
     { at = 0x007B7350, name = "CMapRenderChunk::FreeLayers", size = 0x85, conv = "thiscall", ret = "void", params = { "void* self" } },
     { at = 0x007B73E0, name = "CMapRenderChunk::UpdateLoaded", size = 0x39, conv = "thiscall", ret = "void", params = { "void* self" } },
     { at = 0x007B7420, name = "CMapRenderChunk::DecodeAlphaRLE", size = 0x72 },

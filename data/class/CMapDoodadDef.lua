@@ -1,7 +1,7 @@
 -- CMapDoodadDef in Wow.exe 3.3.5a (build 12340, x86).
 return {
   functions = {
-    { at = 0x007B4FA0, name = "CMapDoodadDef::ExtendBounds", size = 0x73 },
+    { at = 0x007B4FA0, name = "CMapDoodadDef::ExtendBounds", size = 0x73, conv = "cdecl", ret = "void", params = { "void* doodad_def", "void* parent" } },
     { at = 0x007B55E0, name = "CMapDoodadDef::ExtendChunkBounds", size = 0x42 },
     { at = 0x007BDA70, name = "CMapDoodadDef::CreateModel", size = 0x9D },
     { at = 0x007BDB10, name = "CMapDoodadDef::UpdateBounds", size = 0x25F },

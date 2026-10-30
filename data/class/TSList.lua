@@ -108,7 +108,7 @@ return {
     { at = 0x006BDE40, name = "TSList<CGxString, TSGetLink<CGxString>>::Clear", size = 0x36 },
     { at = 0x006BF210, name = "TSList<CGxStringBatch, TSGetLink<CGxStringBatch>>::Clear", size = 0xC0 },
     { at = 0x006D7BA0, name = "TSList<T, TGetLink>::Head", size = 0xE },
-    { at = 0x006DED60, name = "TSList<DBCache<GuildStats_C, int, HASHKEY_INT>::DBCACHEHASH, TSGetExplicitLink<DBCache<GuildStats_C, int, HASHKEY_INT>::DBCACHEHASH>>::LinkToTail", size = 0x63 },
+    { at = 0x006DED60, name = "TSList<DBCache<GuildStats_C, int, HASHKEY_INT>::DBCACHEHASH, TSGetExplicitLink<DBCache<GuildStats_C, int, HASHKEY_INT>::DBCACHEHASH>>::LinkToTail", size = 0x63, conv = "thiscall", ret = "void", params = { "void* self", "void* node" } },
     { at = 0x006E4B80, name = "TSList<PlayerPendingItemExpiration, TSGetExplicitLink<PlayerPendingItemExpiration>>::Clear", size = 0x62 },
     { at = 0x006EBF90, name = "TSList<CPlayerMoveEvent, TSGetExplicitLink<CPlayerMoveEvent>>::Clear", size = 0x62 },
     { at = 0x006F20A0, name = "TSList<CObjectEffectRef, TSGetLink<CObjectEffectRef>>::DeleteNode", size = 0x71 },

@@ -21,7 +21,7 @@ return {
     { at = 0x004ACA50, name = "access_virt_barray", size = 0x155 },
     { at = 0x004B5130, name = "AsyncTextureDestroyedCallback", size = 0x31 },
     { at = 0x004B5300, name = "AsyncTextureFailureCallback", size = 0x34 },
-    { at = 0x004B64E0, name = "AsyncTextureProcess", size = 0x6D },
+    { at = 0x004B64E0, name = "AsyncTextureProcess", size = 0x6D, conv = "regparm", regs = { "edi" }, ret = "void", params = { "void* object", "int32_t immediate" } },
     { at = 0x004B6550, name = "AsyncTextureWait", size = 0x26 },
     { at = 0x004B69E0, name = "AsyncTextureHandler", size = 0xFC },
     { at = 0x004B7E80, name = "AsyncTextureSuccessCallback", size = 0x8E, conv = "cdecl", ret = "void", params = { "void* texture" }, witness = { 0x004B9B9E } },

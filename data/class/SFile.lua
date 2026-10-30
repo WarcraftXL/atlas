@@ -23,7 +23,7 @@ return {
     { at = 0x00421FC0, name = "SFile::FileExistsInArchives", size = 0x2A },
     { at = 0x004220B0, name = "SFile::SetStreamingStatus", size = 0x41 },
     { at = 0x00422100, name = "SFile::InitializeStreaming", size = 0x25 },
-    { at = 0x00422130, name = "SFile::IsStreamingMode", size = 0x9 },
+    { at = 0x00422130, name = "SFile::IsStreamingMode", size = 0x9, conv = "cdecl", ret = "int32_t", params = {} },
     { at = 0x00422140, name = "SFile::IsTrial", size = 0x9 },
     { at = 0x00422150, name = "SFile::GetErrorDetails", size = 0xF },
     { at = 0x00422500, name = "SFile::SetReadFatal", size = 0x25 },
