@@ -287,7 +287,7 @@ return {
     { at = 0x00765700, name = "ConsoleCommand_BackGroundColor", size = 0xB6 },
     { at = 0x007657C0, name = "ConsoleCommand_HighLightColor", size = 0xB6 },
     { at = 0x00765880, name = "ConsoleCommand_AppendLogToFile", size = 0x12 },
-    { at = 0x007658A0, name = "ConsoleCommandExecute", size = 0x11F },
+    { at = 0x007658A0, name = "ConsoleCommandExecute", size = 0x11F, conv = "cdecl", ret = "void", params = { "const char* command", "int32_t remember" } },
     { at = 0x00766140, name = "ConsoleScreenInitialize", size = 0x155 },
     { at = 0x007662A0, name = "ConsoleScreenDestroy", size = 0x7B },
     { at = 0x00767220, name = "CvarListCommandHandler", size = 0x12A },

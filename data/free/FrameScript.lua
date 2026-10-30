@@ -21,7 +21,7 @@ return {
     { at = 0x00818F60, name = "FrameScript_ExecuteFile", size = 0x15E },
     { at = 0x008190C0, name = "FrameScript_CompileFunction", size = 0x126 },
     { at = 0x008191F0, name = "FrameScript_ReleaseFunction", size = 0x1D },
-    { at = 0x00819210, name = "FrameScript_Execute", size = 0xCD },
+    { at = 0x00819210, name = "FrameScript_Execute", size = 0xCD, conv = "cdecl", ret = "void", params = { "const char* code", "const char* source", "void* taint" } },
     { at = 0x008192E0, name = "FrameScript_GetScriptCPUUsage", size = 0xD },
     { at = 0x008192F0, name = "FrameScript_GetErrorHandlerReference", size = 0x6 },
     { at = 0x00819300, name = "FrameScript_PackVariable", size = 0x39C },
