@@ -4,6 +4,7 @@ return {
     { at = 0x004024D0, name = "ForceAdditiveParticleSortCallback", size = 0x55 },
     { at = 0x00407930, name = "FloatToInt64", size = 0x54 },
     { at = 0x00408BB0, name = "FindTaxiSpline", size = 0x39 },
+    { at = 0x00412FC7, name = "free", size = 0x8E, conv = "cdecl", ret = "void", params = { "void* block" } },
     { at = 0x00446E30, name = "FromBinary", size = 0x75 },
     { at = 0x0045F7D0, name = "FindFileInOneArchive", size = 0x23D },
     { at = 0x0046A170, name = "_fetch_headers", size = 0x23A },

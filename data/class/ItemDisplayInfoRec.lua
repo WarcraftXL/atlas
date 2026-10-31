@@ -3,7 +3,7 @@ return {
   functions = {
     { at = 0x008A7FC0, name = "ItemDisplayInfoRec::GetFilename", size = 0x6 },
     { at = 0x008A7FD0, name = "ItemDisplayInfoRec::Read", size = 0x37F },
-    { at = 0x008B7DA0, name = "ItemDisplayInfoRec::ItemDisplayInfoRec", size = 0x3 },
+    { at = 0x008B7DA0, name = "ItemDisplayInfoRec::ItemDisplayInfoRec", size = 0x3, aka = { "LiquidTypeRec::LiquidTypeRec", "LiquidMaterialRec::LiquidMaterialRec" }, conv = "thiscall", ret = "void*", params = { "void* self" } },
   },
   structs = {
     { name = "ItemDisplayInfoRec", size = 0x64,

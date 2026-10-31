@@ -1,6 +1,8 @@
 -- Free functions and globals of Wow.exe 3.3.5a (build 12340, x86) whose names start with R.
 return {
   functions = {
+    { at = 0x0041125D, name = "_realloc_crt", size = 0x4B },
+    { at = 0x00416A95, name = "realloc", size = 0x21B, conv = "cdecl", ret = "void*", params = { "void* block", "size_t size" } },
     { at = 0x0041EBB0, name = "RaceIdToName", size = 0x108 },
     { at = 0x0042CA00, name = "ReadResponseData", size = 0x379 },
     { at = 0x004718C0, name = "render_line", size = 0x16B },
