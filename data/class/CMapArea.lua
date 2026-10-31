@@ -3,7 +3,7 @@ return {
   functions = {
     { at = 0x0079C360, name = "CMapArea::QueryLiquidSounds", size = 0x703, conv = "thiscall", ret = "void", params = { "void* self", "uint32_t arg1", "uint32_t arg2", "uint32_t arg3" } },
     { at = 0x007BFE40, name = "CMapArea::AllocAsyncLoadBuffer", size = 0x1A, conv = "cdecl", ret = "void*", params = { "uint32_t size" } },
-    { at = 0x007BFE60, name = "CMapArea::FreeAsyncLoadBuffer", size = 0x1A, conv = "cdecl", ret = "void", params = { "uint32_t arg1" } },
+    { at = 0x007BFE60, name = "CMapArea::FreeAsyncLoadBuffer", size = 0x1A, conv = "cdecl", ret = "void", params = { "void* buffer", "uint32_t size" }, witness = { 0x007D6E4F } },
     { at = 0x007C2FF0, name = "CMapArea::FreeAsyncObject", size = 0x22 },
     { at = 0x007C35D0, name = "CMapArea::PurgeChunk", size = 0x1A },
     { at = 0x007C35F0, name = "CMapArea::Purge", size = 0x102, conv = "thiscall", ret = "void", params = { "void* self" } },
