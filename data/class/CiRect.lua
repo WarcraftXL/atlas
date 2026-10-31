@@ -1,7 +1,7 @@
 -- CiRect in Wow.exe 3.3.5a (build 12340, x86).
 return {
   functions = {
-    { at = 0x00683A80, name = "CiRect::operator&=", size = 0x52 },
+    { at = 0x00683A80, name = "CiRect::operator&=", size = 0x52, conv = "thiscall", ret = "void*", params = { "void* self", "void* out", "void* arg1" } },
   },
   structs = {
     { name = "CiRect", size = 0x10,

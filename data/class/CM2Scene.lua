@@ -5,7 +5,7 @@ return {
     { at = 0x0081C9C0, name = "CM2Scene::AdvanceTime", size = 0x49, conv = "thiscall", ret = "void", params = { "void* scene", "uint32_t delta_ms" } },
     { at = 0x0081CA10, name = "CM2Scene::SetFloat18", size = 0xD },
     { at = 0x0081CAB0, name = "CM2Scene::PurgeModelCache", size = 0xF },
-    { at = 0x0081CAC0, name = "CM2Scene::BeginHitTest", size = 0x5 },
+    { at = 0x0081CAC0, name = "CM2Scene::BeginHitTest", size = 0x5, conv = "thiscall", ret = "void", params = { "void* self" } },
     { at = 0x0081CAD0, name = "CM2Scene::AllocateSpaceForHitList", size = 0xED, conv = "thiscall", ret = "void", params = { "void* self" } },
     { at = 0x0081CBC0, name = "CM2Scene::SortHitNear", size = 0x6E },
     { at = 0x0081CC30, name = "CM2Scene::SetProjectTextureCallback", size = 0x19 },

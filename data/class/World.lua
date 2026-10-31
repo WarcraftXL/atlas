@@ -84,7 +84,7 @@ return {
     { at = 0x00791380, name = "World::NDCClip", size = 0x2B4, conv = "cdecl", ret = "uint32_t", params = { "uint32_t arg1", "uint32_t arg2", "uint32_t arg3", "uint32_t arg4" } },
     { at = 0x00791640, name = "World::NDCXform", size = 0x167 },
     { at = 0x007A25A0, name = "World::ObjectCollisionData::ObjectCollisionData", size = 0x49 },
-    { at = 0x007A3E40, name = "World::AddAaBoxFacets", size = 0x42F },
+    { at = 0x007A3E40, name = "World::AddAaBoxFacets", size = 0x42F, conv = "regparm", regs = { "ecx", "edi" }, ret = "void", params = { "void* box", "void* facets" } },
     { at = 0x007A6140, name = "World::TriData::AllocBatch", size = 0x4A },
     { at = 0x007A6190, name = "World::TriData::AllocIndices", size = 0x32 },
     { at = 0x007C7710, name = "World::TriData::AllocBatch", size = 0x7C },

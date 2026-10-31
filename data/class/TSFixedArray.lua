@@ -106,7 +106,7 @@ return {
     { at = 0x005053E0, name = "TSFixedArray<T>::~TSFixedArray", size = 0x95 },
     { at = 0x00514100, name = "TSFixedArray<NearestUnitData>::ReallocData", size = 0x92 },
     { at = 0x005141A0, name = "TSFixedArray<T>::ReallocData", size = 0x8F },
-    { at = 0x0051A2E0, name = "TSFixedArray<unsigned __int64>::ReallocData", size = 0x9A },
+    { at = 0x0051A2E0, name = "TSFixedArray<unsigned __int64>::ReallocData", size = 0x9A, conv = "thiscall", ret = "void", params = { "void* self", "uint32_t arg1" } },
     { at = 0x00525720, name = "TSFixedArray<T>::ReallocData", size = 0x157 },
     { at = 0x00525880, name = "TSFixedArray<T>::ReallocData", size = 0x157 },
     { at = 0x00527BF0, name = "TSFixedArray<T>::~TSFixedArray", size = 0x85 },
