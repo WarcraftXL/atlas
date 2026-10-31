@@ -2,7 +2,7 @@
 return {
   functions = {
     { at = 0x005FEE40, name = "C4Plane::C4Plane", size = 0x2B },
-    { at = 0x007912C0, name = "C4Plane::From3Pos", size = 0xB8 },
+    { at = 0x007912C0, name = "C4Plane::From3Pos", size = 0xB8, conv = "thiscall", ret = "void", params = { "void* self", "void* arg1", "void* arg2", "void* arg3" } },
   },
   structs = {
     { name = "C4Plane", size = 0x10,

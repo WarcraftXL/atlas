@@ -2,7 +2,7 @@
 return {
   functions = {
     { at = 0x00409670, name = "CGxDevice::RsPush", size = 0x5C },
-    { at = 0x00532AF0, name = "CGxDevice::Caps", size = 0x7, aka = { "BSN::BSNEncodedObject<Battlenet::Presence::FieldVal, Protocol>::GetEncoder" } },
+    { at = 0x00532AF0, name = "CGxDevice::Caps", size = 0x7, aka = { "BSN::BSNEncodedObject<Battlenet::Presence::FieldVal, Protocol>::GetEncoder" }, conv = "thiscall", ret = "void*", params = { "void* self" } },
     { at = 0x0057C3A0, name = "CGxDevice::XformPush", size = 0x54 },
     { at = 0x00616A30, name = "CGxDevice::XformPushAndSet", size = 0x76 },
     { at = 0x00681890, name = "CGxDevice::XformSetViewport", size = 0xB7 },

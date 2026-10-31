@@ -2,7 +2,7 @@
 return {
   functions = {
     { at = 0x00407F40, name = "C44Matrix::C44Matrix", size = 0x36 },
-    { at = 0x00407F80, name = "C44Matrix::operator=", size = 0x6A },
+    { at = 0x00407F80, name = "C44Matrix::operator=", size = 0x6A, conv = "thiscall", ret = "void*", params = { "void* self", "void* arg1" } },
     { at = 0x004C1930, name = "C44Matrix::Determinant", size = 0x1F8 },
     { at = 0x004C1B30, name = "C44Matrix::Translate", size = 0x5A, conv = "thiscall", ret = "void", params = { "void* mat", "const float* vec3" } },
     { at = 0x004C1B90, name = "C44Matrix::Scale", size = 0x56, conv = "thiscall", ret = "void", params = { "void* mat", "const float* vec3" } },
@@ -24,7 +24,7 @@ return {
     { at = 0x004C3300, name = "C44Matrix::RotateAroundX", size = 0x3C, conv = "thiscall", ret = "void", params = { "void* self", "float angle" } },
     { at = 0x004C3340, name = "C44Matrix::RotateAroundY", size = 0x3C, conv = "thiscall", ret = "void", params = { "void* self", "float angle" } },
     { at = 0x004C3380, name = "C44Matrix::RotateAroundZ", size = 0x3C, conv = "thiscall", ret = "void", params = { "void* self", "float angle" } },
-    { at = 0x004C33C0, name = "C44Matrix::Rotate", size = 0x52 },
+    { at = 0x004C33C0, name = "C44Matrix::Rotate", size = 0x52, conv = "thiscall", ret = "void", params = { "void* self", "void* arg1" } },
     { at = 0x004C3460, name = "C44Matrix::Rotation", size = 0x133 },
     { at = 0x004C3680, name = "C44Matrix::C44Matrix", size = 0x62 },
     { at = 0x004E26F0, name = "C44Matrix::C44Matrix", size = 0x3F },

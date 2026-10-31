@@ -12,7 +12,7 @@ return {
     { at = 0x007B2D30, name = "CDetailDoodad::InitializeRenderState", size = 0x31E, conv = "cdecl", ret = "uint32_t", params = {} },
     { at = 0x007B3480, name = "CDetailDoodad::Destroy", size = 0xA1 },
     { at = 0x007B3530, name = "CDetailDoodad::LoadModel", size = 0x30, conv = "cdecl", ret = "uint32_t", params = { "uint32_t arg1" } },
-    { at = 0x007B3910, name = "CDetailDoodad::AllocInst", size = 0x49 },
+    { at = 0x007B3910, name = "CDetailDoodad::AllocInst", size = 0x49, conv = "cdecl", ret = "void*", params = {} },
     { at = 0x007B3960, name = "CDetailDoodad::FreeInst", size = 0x27, conv = "cdecl", ret = "void", params = { "void* inst" } },
   },
   globals = {

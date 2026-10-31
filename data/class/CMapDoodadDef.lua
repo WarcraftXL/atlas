@@ -3,7 +3,7 @@ return {
   functions = {
     { at = 0x007B4FA0, name = "CMapDoodadDef::ExtendBounds", size = 0x73, conv = "cdecl", ret = "void", params = { "void* doodad_def", "void* parent" } },
     { at = 0x007B55E0, name = "CMapDoodadDef::ExtendChunkBounds", size = 0x42 },
-    { at = 0x007BDA70, name = "CMapDoodadDef::CreateModel", size = 0x9D },
+    { at = 0x007BDA70, name = "CMapDoodadDef::CreateModel", size = 0x9D, conv = "cdecl", ret = "void", params = { "const char* arg1", "void* arg2", "int32_t arg3", "int32_t arg4" } },
     { at = 0x007BDB10, name = "CMapDoodadDef::UpdateBounds", size = 0x25F },
     { at = 0x007C1150, name = "CMapDoodadDef::SelectLights", size = 0x221 },
     { at = 0x007C1380, name = "CMapDoodadDef::UpdateMatrixOnly", size = 0x26D },

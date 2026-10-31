@@ -104,7 +104,7 @@ return {
     { at = 0x0065BFA0, name = "WowClientDB<GameTablesRec>::LoadRecords", size = 0xF9 },
     { at = 0x0065C0D0, name = "WowClientDB<T>::GetRecordByIndex", size = 0x3D },
     { at = 0x0065C180, name = "WowClientDB<T>::LoadRecords", size = 0xF3 },
-    { at = 0x0065C290, name = "WowClientDB<LiquidTypeRec>::GetRecord", size = 0x24 },
+    { at = 0x0065C290, name = "WowClientDB<LiquidTypeRec>::GetRecord", size = 0x24, conv = "thiscall", ret = "void*", params = { "void* self", "int32_t arg1" } },
     { at = 0x0065C2C0, name = "WowClientDB<T>::GetRecordByIndex", size = 0x33 },
     { at = 0x0065C330, name = "WowClientDB<T>::LoadRecords", size = 0x102 },
     { at = 0x0065C4E0, name = "WowClientDB<HelmetGeosetVisDataRec>::LoadRecords", size = 0xF3 },

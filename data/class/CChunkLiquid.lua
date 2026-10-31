@@ -1,7 +1,7 @@
 -- CChunkLiquid in Wow.exe 3.3.5a (build 12340, x86).
 return {
   functions = {
-    { at = 0x007CDE10, name = "CChunkLiquid::Purge", size = 0x18 },
+    { at = 0x007CDE10, name = "CChunkLiquid::Purge", size = 0x18, conv = "thiscall", ret = "void", params = { "void* self" } },
     { at = 0x007CDE30, name = "CChunkLiquid::UpdateResourcePurging", size = 0x42, conv = "thiscall", ret = "uint32_t", params = { "void* self" } },
     { at = 0x007CDE80, name = "CChunkLiquid::GetAaBox", size = 0x40, conv = "thiscall", ret = "void", params = { "void* self", "uint32_t arg1" } },
     { at = 0x007CDF80, name = "CChunkLiquid::CreateVertXY", size = 0x129, conv = "thiscall", ret = "void", params = { "void* self" } },

@@ -8,7 +8,7 @@ return {
     { at = 0x007BD5A0, name = "CMapStaticEntity::ModelEventCallback", size = 0x300 },
     { at = 0x007C10C0, name = "CMapStaticEntity::SelectUnderwater", size = 0x81 },
     { at = 0x007C1730, name = "CMapStaticEntity::SelectLights", size = 0x39A },
-    { at = 0x007C1AD0, name = "CMapStaticEntity::AdjustLightmap", size = 0x16A },
+    { at = 0x007C1AD0, name = "CMapStaticEntity::AdjustLightmap", size = 0x16A, conv = "thiscall", ret = "void", params = { "void* self", "void* arg1", "void* arg2", "uint32_t arg3", "void* arg4", "uint8_t arg5" } },
   },
   globals = {
     { at = 0x00ADEEBC, name = "CMapStaticEntity::s_characterAmbient" },

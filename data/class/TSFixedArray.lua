@@ -247,7 +247,7 @@ return {
     { at = 0x005F5BF0, name = "TSFixedArray<T>::~TSFixedArray", size = 0x85 },
     { at = 0x005FC9C0, name = "TSFixedArray<T>::ReallocData", size = 0x157 },
     { at = 0x005FCB80, name = "TSFixedArray<TSExplicitList<MOUSELOOKBINDING, -572662307>>::~TSFixedArray", size = 0x85 },
-    { at = 0x005FEF70, name = "TSFixedArray<CFacet>::ReallocData", size = 0x8F },
+    { at = 0x005FEF70, name = "TSFixedArray<CFacet>::ReallocData", size = 0x8F, conv = "thiscall", ret = "void", params = { "void* self", "uint32_t arg1" } },
     { at = 0x0060A1C0, name = "TSFixedArray<UniqueSignal>::ReallocData", size = 0x92 },
     { at = 0x0060A260, name = "TSFixedArray<VehicleUIIndSeatRec*>::ReallocData", size = 0x90 },
     { at = 0x006152E0, name = "TSFixedArray<CRect>::ReallocData", size = 0x92 },

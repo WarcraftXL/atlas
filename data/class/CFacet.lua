@@ -2,7 +2,7 @@
 return {
   functions = {
     { at = 0x005FED80, name = "CFacet::CFacet", size = 0x5C },
-    { at = 0x009838D0, name = "CFacet::Set", size = 0x6E },
+    { at = 0x009838D0, name = "CFacet::Set", size = 0x6E, conv = "thiscall", ret = "void", params = { "void* self", "float arg1" } },
     { at = 0x00983940, name = "CFacet::CFacet", size = 0x4F },
   },
 }

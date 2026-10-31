@@ -53,7 +53,7 @@ return {
     { at = 0x007AE3B0, name = "CMapObj::Clear", size = 0x101, conv = "thiscall", ret = "void", params = { "void* self" } },
     { at = 0x007AE4C0, name = "CMapObj::IsGroupLoaded", size = 0x2A, conv = "thiscall", ret = "uint32_t", params = { "void* self", "uint32_t arg1" } },
     { at = 0x007AE4F0, name = "CMapObj::IsGroupLoading", size = 0x2B, conv = "thiscall", ret = "uint32_t", params = { "void* self", "uint32_t arg1" } },
-    { at = 0x007AE520, name = "CMapObj::GetBounds", size = 0xB8 },
+    { at = 0x007AE520, name = "CMapObj::GetBounds", size = 0xB8, conv = "thiscall", ret = "void", params = { "void* self", "void* arg1" } },
     { at = 0x007AE5E0, name = "CMapObj::GetBounds", size = 0x8A, conv = "thiscall", ret = "void", params = { "void* self", "uint32_t arg1" } },
     { at = 0x007AE670, name = "CMapObj::GetGroupBounds", size = 0xAC },
     { at = 0x007AE720, name = "CMapObj::GetGroupBounds", size = 0x87, conv = "thiscall", ret = "uint32_t", params = { "void* self", "uint32_t arg1", "uint32_t arg2" } },

@@ -11,7 +11,7 @@ return {
     { at = 0x00982FB0, name = "NTempest::Intersect", size = 0x11B },
     { at = 0x009830D0, name = "NTempest::Intersect", size = 0x3BD },
     { at = 0x00983490, name = "NTempest::Intersect", size = 0x219 },
-    { at = 0x009836B0, name = "NTempest::Intersect", size = 0x217 },
+    { at = 0x009836B0, name = "NTempest::Intersect", size = 0x217, conv = "cdecl", ret = "bool", params = { "void* arg1", "void* arg2", "void* arg3", "void* arg4", "void* arg5", "float arg6" } },
     { at = 0x00984CE0, name = "NTempest::DistanceSquared", size = 0xC9 },
     { at = 0x00984DB0, name = "NTempest::DistanceFromPolygonEdge", size = 0x91 },
     { at = 0x00984E50, name = "NTempest::DistanceFromPolygon", size = 0x106 },

@@ -140,7 +140,7 @@ return {
     { at = 0x007CB600, name = "TSList<VBBList_Block, TSGetExplicitLink<VBBList_Block>>::DeleteNode", size = 0x71 },
     { at = 0x007CB680, name = "TSList<T, TGetLink>::Clear", size = 0x79 },
     { at = 0x007CCAE0, name = "TSList<T, TGetLink>::Clear", size = 0x67 },
-    { at = 0x007CECD0, name = "TSList<Grunt::Timer::Event, TSGetExplicitLink<Grunt::Timer::Event>>::UnlinkAll", size = 0x54 },
+    { at = 0x007CECD0, name = "TSList<Grunt::Timer::Event, TSGetExplicitLink<Grunt::Timer::Event>>::UnlinkAll", size = 0x54, conv = "thiscall", ret = "void", params = { "void* self" } },
     { at = 0x007D5CD0, name = "TSList<FVBBList::Block, TSGetExplicitLink<FVBBList::Block>>::DeleteNode", size = 0x71 },
     { at = 0x007FBC20, name = "TSList<T, TGetLink>::Clear", size = 0x36 },
     { at = 0x007FBC60, name = "TSList<LightningObject, TSGetLink<LightningObject>>::NewNode", size = 0x7E },

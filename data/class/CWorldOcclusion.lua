@@ -1,7 +1,7 @@
 -- CWorldOcclusion in Wow.exe 3.3.5a (build 12340, x86).
 return {
   functions = {
-    { at = 0x0078F6A0, name = "CWorldOcclusion::UpdateBufferChunk", size = 0x259 },
+    { at = 0x0078F6A0, name = "CWorldOcclusion::UpdateBufferChunk", size = 0x259, conv = "cdecl", ret = "void", params = { "void* arg1", "void* arg2", "void* arg3", "int32_t arg4", "void* arg5", "int32_t arg6" } },
     { at = 0x0078F900, name = "CWorldOcclusion::UpdateBuffer", size = 0x1DD, conv = "cdecl", ret = "void", params = { "const float* points", "int count", "uint8_t mode" } },
     { at = 0x0078FC40, name = "CWorldOcclusion::QueryBuffer", size = 0x171 },
     { at = 0x0078FDC0, name = "CWorldOcclusion::QueryBuffer", size = 0x1D9, conv = "cdecl", ret = "uint32_t", params = { "void* bbox", "uint32_t mode" } },

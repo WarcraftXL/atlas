@@ -10,7 +10,7 @@ return {
     { at = 0x00983A60, name = "CFrustum::CullInv", size = 0x7C },
     { at = 0x00983AE0, name = "CFrustum::Translate", size = 0x233 },
     { at = 0x00983D20, name = "CFrustum::Cull", size = 0x4F },
-    { at = 0x00983D70, name = "CFrustum::Cull", size = 0xF1 },
+    { at = 0x00983D70, name = "CFrustum::Cull", size = 0xF1, conv = "thiscall", ret = "void", params = { "void* self", "void* arg1", "void* arg2" } },
     { at = 0x00983E70, name = "CFrustum::CalcPlanesFromCorners", size = 0xC9 },
     { at = 0x00983F40, name = "CFrustum::Transform", size = 0x65 },
     { at = 0x00983FB0, name = "CFrustum::Cull", size = 0x2F },
