@@ -235,6 +235,18 @@ do
   report("a qword read at [ebp + 0xc] reaches three stack dwords", facts.stack_dwords == 3, 3, facts.stack_dwords)
 end
 
+do
+  -- An SEH frame entry: the prolog leaves EBP as `push ebp; mov ebp, esp` would.
+  local listing = "  401000: 6a 0c\tpush\t0xc\n  401002: 68 78 f4 aa 00\tpush\t0xaaf478\n"
+    .. "  401007: e8 5c d3 00 00\tcall\t0x40e368\n  40100c: 8b 75 08\tmov\tesi, dword ptr [ebp + 0x8]\n"
+    .. "  40100f: 8b 45 0c\tmov\teax, dword ptr [ebp + 0xc]\n  401012: c3\tret\n"
+  local insns = x86.parse_objdump(listing)
+  local framed = conventions.read_callee(insns, function(target) return target == 0x40e368 end)
+  report("an SEH frame entry reads [ebp + 0x8] and [ebp + 0xc] as two stack dwords", framed.stack_dwords == 2, 2, framed.stack_dwords)
+  local plain = conventions.read_callee(insns)
+  report("without the prolog test the same code reads no stack dword", plain.stack_dwords == 0, 0, plain.stack_dwords)
+end
+
 -- --- the objdump parser -------------------------------------------------------------------------
 
 local LISTING = table.concat({

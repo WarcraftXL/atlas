@@ -188,12 +188,28 @@ local function path_reads(insns, start, saved)
   return found
 end
 
+-- MSVC's SEH frame entry: two pushed immediates and a call to a prolog that leaves EBP where
+-- `push ebp; mov ebp, esp` would. `frame_prolog(target)` says whether a call target is such a prolog.
+local function seh_entry(insns, frame_prolog)
+  if not frame_prolog or #insns < 3 then return false end
+  local a, b, c = insns[1], insns[2], insns[3]
+  if a.mn ~= "push" or b.mn ~= "push" or c.mn ~= "call" then return false end
+  if not int(a.ops) or not int(b.ops) then return false end
+  local target = branch_target(c)
+  return target ~= nil and frame_prolog(target)
+end
+
 -- What the function's own instructions say about how it was called.
-function M.read_callee(insns)
+function M.read_callee(insns, frame_prolog)
   local facts = { frame = false, reg_args = {}, reg_at = {}, slots = {}, rets = {}, notes = {} }
   if #insns == 0 then
     facts.notes[#facts.notes + 1] = "nothing decoded at the function's address"
     return M.finish(facts)
+  end
+  local entry_run = 0
+  if seh_entry(insns, frame_prolog) then
+    facts.frame, entry_run = true, 3
+    facts.notes[#facts.notes + 1] = string.format("an SEH frame entry: the prolog at 0x%08X sets up EBP", branch_target(insns[3]))
   end
   -- A register this function pushes and later pops is one it is saving, not one it was handed.
   local saved = {}
@@ -206,8 +222,8 @@ function M.read_callee(insns)
   for position, insn in ipairs(insns) do
     local ops = operands(insn)
     local first = ops[1] or ""
-    local skip = false
-    if prologue then
+    local skip = position <= entry_run
+    if prologue and not skip then
       -- The entry run: the frame, the saves, and MSVC's `push ecx` for four bytes of frame.
       if insn.mn == "push" and first == "ebp" and not facts.frame then esp = esp + 4; skip = true
       elseif insn.mn == "mov" and first == "ebp" and ops[2] == "esp" then facts.frame = true; skip = true
@@ -371,9 +387,25 @@ end
 function Reader:callee_at(address)
   if self.callee_cache[address] ~= nil then return self.callee_cache[address] or nil end
   local extent = self.functions.extent_at(address)
-  local facts = extent and M.read_callee(self:body(address, extent)) or false
+  local facts = extent and M.read_callee(self:body(address, extent), self:frame_prolog()) or false
   self.callee_cache[address] = facts
   return facts or nil
+end
+
+-- A predicate for SEH frame prologs: code that pushes an immediate, then the thread's fs:[0] chain.
+function Reader:frame_prolog()
+  if self.prolog_test then return self.prolog_test end
+  local known = {}
+  self.prolog_test = function(target)
+    if known[target] == nil then
+      local ok, insns = pcall(self.decoder.disasm, self.decoder, target, target + 16)
+      local a, b = ok and insns[1], ok and insns[2]
+      known[target] = (a and b and a.mn == "push" and int(a.ops) ~= nil and b.mn == "push"
+                       and b.ops:find("fs:", 1, true) ~= nil) and true or false
+    end
+    return known[target]
+  end
+  return self.prolog_test
 end
 
 function Reader:passes_registers_only(insn)
@@ -495,7 +527,7 @@ function Reader:check(decl, max_callers)
   local function note(fmt, ...) finding.notes[#finding.notes + 1] = string.format(fmt, ...) end
   local address = decl.address
   local insns = self:body(address, decl.extent)
-  local callee = M.read_callee(insns)
+  local callee = M.read_callee(insns, self:frame_prolog())
   -- A member whose body ends in a jump to another member (a base class's, a shared one) without
   -- a `ret` of its own is read through to it: `this` and the stack pass on untouched.
   local last = insns[#insns]
@@ -503,7 +535,7 @@ function Reader:check(decl, max_callers)
     local through = branch_target(last)
     local extent = through and self.functions.extent_at(through)
     if extent then
-      callee = M.read_callee(self:body(through, extent))
+      callee = M.read_callee(self:body(through, extent), self:frame_prolog())
       note("it jumps to 0x%08X, read in its place", through)
     end
   end
