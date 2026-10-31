@@ -6,7 +6,7 @@ return {
     { at = 0x0078FC40, name = "CWorldOcclusion::QueryBuffer", size = 0x171 },
     { at = 0x0078FDC0, name = "CWorldOcclusion::QueryBuffer", size = 0x1D9, conv = "cdecl", ret = "uint32_t", params = { "void* bbox", "uint32_t mode" } },
     { at = 0x007CCDF0, name = "CWorldOcclusion::GetClipVolumeCount", size = 0x6 },
-    { at = 0x007CCE00, name = "CWorldOcclusion::QueryVolumes", size = 0x193 },
+    { at = 0x007CCE00, name = "CWorldOcclusion::QueryVolumes", size = 0x193, conv = "cdecl", ret = "uint32_t", params = { "void* arg1" } },
     { at = 0x007CCFA0, name = "CWorldOcclusion::QueryVolumes", size = 0x194 },
     { at = 0x007CD4E0, name = "CWorldOcclusion::AddVolume", size = 0x361 },
     { at = 0x007CD910, name = "CWorldOcclusion::ClearVolumes", size = 0x19 },

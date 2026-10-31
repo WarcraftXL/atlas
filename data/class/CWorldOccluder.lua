@@ -3,6 +3,6 @@ return {
   functions = {
     { at = 0x007CC880, name = "CWorldOccluder::ClipBufferUpdate", size = 0xE, conv = "thiscall", ret = "void", params = { "void* vertices" } },
     { at = 0x007CC9A0, name = "CWorldOccluder::Alloc", size = 0xE2 },
-    { at = 0x007CCA90, name = "CWorldOccluder::Recycle", size = 0x48 },
+    { at = 0x007CCA90, name = "CWorldOccluder::Recycle", size = 0x48, conv = "thiscall", ret = "void", params = { "void* self" } },
   },
 }

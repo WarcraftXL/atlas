@@ -1,7 +1,7 @@
 -- CMapChunk in Wow.exe 3.3.5a (build 12340, x86).
 return {
   functions = {
-    { at = 0x00790520, name = "CMapChunk::GetVertexPosition", size = 0x43 },
+    { at = 0x00790520, name = "CMapChunk::GetVertexPosition", size = 0x43, conv = "thiscall", ret = "void", params = { "void* self", "int32_t arg1", "void* arg2" } },
     { at = 0x007C3370, name = "CMapChunk::Purge", size = 0x25F, conv = "thiscall", ret = "void", params = { "void* self" } },
     { at = 0x007C3A00, name = "CMapChunk::Destroy", size = 0x5 },
     { at = 0x007C3A10, name = "CMapChunk::ProcessIffChunks", size = 0x12C, conv = "thiscall", ret = "void", params = { "void* self", "bool a3" } },
