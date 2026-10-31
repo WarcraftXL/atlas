@@ -248,7 +248,7 @@ return {
     { at = 0x00681A20, name = "GxBufData", size = 0x38 },
     { at = 0x00681A60, name = "GxDrawLockedElements", size = 0x4B },
     { at = 0x00681AB0, name = "GxPrimIndexPtr", size = 0x4B },
-    { at = 0x00681B00, name = "GxPrimVertexPtr", size = 0x4B },
+    { at = 0x00681B00, name = "GxPrimVertexPtr", size = 0x4B, conv = "cdecl", ret = "void", params = { "void* arg1", "uint32_t arg2" } },
     { at = 0x00681B50, name = "GxuPreprocessDrawList", size = 0x4F },
     { at = 0x00681BA0, name = "GxuSortDrawList", size = 0x3D },
     { at = 0x00681CB0, name = "GxTexCreate", size = 0xD7, conv = "cdecl", ret = "int", params = { "uint32_t width", "uint32_t height", "uint32_t format", "uint32_t flags", "void* user_arg", "TexFillFn fill", "void** out" } },

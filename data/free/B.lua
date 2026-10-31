@@ -51,7 +51,7 @@ return {
     { at = 0x007B1000, name = "BuildInstanceMatrix", size = 0xD9 },
     { at = 0x00814B50, name = "begin_element", size = 0xE5 },
     { at = 0x00815040, name = "BlendModeToString", size = 0x31 },
-    { at = 0x00823F90, name = "BatchesMatch", size = 0x50 },
+    { at = 0x00823F90, name = "BatchesMatch", size = 0x50, conv = "regparm", regs = { "ecx", "eax" }, ret = "int32_t", params = { "const void* a", "const void* b", "const void* section_a", "const void* section_b" } },
     { at = 0x00850CC0, name = "bit_bnot", size = 0x3D },
     { at = 0x00850D00, name = "bit_band", size = 0x74 },
     { at = 0x00850D80, name = "bit_bor", size = 0x74 },

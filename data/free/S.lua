@@ -310,7 +310,7 @@ return {
     { at = 0x0076F340, name = "SStrHash", size = 0xD8 },
     { at = 0x0076F640, name = "SStrHashHT", size = 0x79 },
     { at = 0x0076F6C0, name = "SStrUpper", size = 0x13 },
-    { at = 0x0076F6E0, name = "SStrLower", size = 0x13 },
+    { at = 0x0076F6E0, name = "SStrLower", size = 0x13, conv = "stdcall", ret = "void", params = { "char* arg1" } },
     { at = 0x0076F700, name = "SStrStr", size = 0x62 },
     { at = 0x0076F770, name = "SStrStrI", size = 0x62 },
     { at = 0x0076F7E0, name = "SStrStrUTF8I", size = 0x72 },

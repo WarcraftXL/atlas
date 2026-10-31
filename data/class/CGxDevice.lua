@@ -83,7 +83,7 @@ return {
     { at = 0x00684590, name = "CGxDevice::PrimColor", size = 0x1C, conv = "thiscall", ret = "void", params = { "void* self", "const void* a0" } },
     { at = 0x006845B0, name = "CGxDevice::PrimDrawElements", size = 0x6D, conv = "thiscall", ret = "void", params = { "void* self" } },
     { at = 0x006847D0, name = "CGxDevice::LightSet", size = 0x73 },
-    { at = 0x00684850, name = "CGxDevice::BufStream", size = 0x4F },
+    { at = 0x00684850, name = "CGxDevice::BufStream", size = 0x4F, conv = "thiscall", ret = "void*", params = { "void* self", "uint32_t arg1", "uint32_t arg2", "uint32_t arg3" } },
     { at = 0x006848A0, name = "CGxDevice::TexMarkForUpdate", size = 0x60, conv = "thiscall", ret = "void", params = { "void* self", "void* texture", "const void* rect", "int32_t immediate" } },
     { at = 0x00684900, name = "CGxDevice::ITexMarkAsUpdated", size = 0x2D, conv = "stdcall", ret = "void", params = { "void* texture" } },
     { at = 0x00684930, name = "CGxDevice::TexSetUserData", size = 0x33 },

@@ -3,7 +3,7 @@ return {
   functions = {
     { at = 0x00407F40, name = "C44Matrix::C44Matrix", size = 0x36 },
     { at = 0x00407F80, name = "C44Matrix::operator=", size = 0x6A, conv = "thiscall", ret = "void*", params = { "void* self", "void* arg1" } },
-    { at = 0x004C1930, name = "C44Matrix::Determinant", size = 0x1F8 },
+    { at = 0x004C1930, name = "C44Matrix::Determinant", size = 0x1F8, conv = "thiscall", ret = "float", params = { "void* self" } },
     { at = 0x004C1B30, name = "C44Matrix::Translate", size = 0x5A, conv = "thiscall", ret = "void", params = { "void* mat", "const float* vec3" } },
     { at = 0x004C1B90, name = "C44Matrix::Scale", size = 0x56, conv = "thiscall", ret = "void", params = { "void* mat", "const float* vec3" } },
     { at = 0x004C1BF0, name = "C44Matrix::Scale", size = 0x50, conv = "thiscall", ret = "void", params = { "void* self", "float scale" } },
@@ -15,7 +15,7 @@ return {
     { at = 0x004C23A0, name = "C44Matrix::operator*=", size = 0x2E },
     { at = 0x004C23D0, name = "C44Matrix::Transpose", size = 0x68 },
     { at = 0x004C2440, name = "C44Matrix::Adjoint", size = 0xB4C },
-    { at = 0x004C2F90, name = "C44Matrix::Inverse", size = 0x2D },
+    { at = 0x004C2F90, name = "C44Matrix::Inverse", size = 0x2D, conv = "thiscall", ret = "void*", params = { "void* self", "void* out", "float arg1" } },
     { at = 0x004C2FC0, name = "C44Matrix::AffineInverse", size = 0xD4, conv = "thiscall", ret = "void*", params = { "void* self", "void* out" } },
     { at = 0x004C30A0, name = "C44Matrix::AffineInverse", size = 0x109 },
     { at = 0x004C31B0, name = "C44Matrix::RotationAroundX", size = 0x67 },

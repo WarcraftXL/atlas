@@ -3,7 +3,7 @@ return {
   functions = {
     { at = 0x0081F330, name = "CM2SceneRender::CM2SceneRender", size = 0x119 },
     { at = 0x0081F450, name = "CM2SceneRender::SetupTextures", size = 0x1D0, conv = "thiscall", ret = "void", params = { "void* self" } },
-    { at = 0x0081F620, name = "CM2SceneRender::SetupBillboardView", size = 0x74 },
+    { at = 0x0081F620, name = "CM2SceneRender::SetupBillboardView", size = 0x74, conv = "thiscall", ret = "void", params = { "void* self", "void* arg1" } },
     { at = 0x0081F6A0, name = "CM2SceneRender::EndFixed", size = 0x52 },
     { at = 0x0081F700, name = "CM2SceneRender::SetBatchVertices", size = 0xFC, conv = "thiscall", ret = "void", params = { "void* self", "uint32_t arg1" } },
     { at = 0x0081F800, name = "CM2SceneRender::LightingColorsMatch", size = 0xB2 },
