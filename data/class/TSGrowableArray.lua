@@ -277,7 +277,7 @@ return {
     { at = 0x00879900, name = "TSGrowableArray<SEChannelGroup>::New", size = 0x4C },
     { at = 0x0087BB70, name = "TSGrowableArray<T>::SetCount", size = 0x104 },
     { at = 0x008A1B30, name = "TSGrowableArray<Liquid::CMaterialSettings*>::GrowToFit", size = 0x73 },
-    { at = 0x008A1BB0, name = "TSGrowableArray<Liquid::IMaterial*>::GrowToFit", size = 0x73 },
+    { at = 0x008A1BB0, name = "TSGrowableArray<Liquid::IMaterial*>::GrowToFit", size = 0x73, conv = "thiscall", ret = "void", params = { "void* self", "uint32_t arg1", "int32_t arg2" } },
     { at = 0x008A1C30, name = "TSGrowableArray<Liquid::CInstance*>::New", size = 0x60 },
     { at = 0x008BFE30, name = "TSGrowableArray<T>::New", size = 0x49 },
     { at = 0x008C6DE0, name = "TSGrowableArray<T>::New", size = 0x4E },
