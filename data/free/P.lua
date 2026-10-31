@@ -32,7 +32,7 @@ return {
     { at = 0x004B2FC0, name = "per_scan_setup", size = 0x1E2 },
     { at = 0x004B31B0, name = "prepare_for_pass", size = 0x274 },
     { at = 0x004B3430, name = "pass_startup", size = 0x3B },
-    { at = 0x004B7BD0, name = "PumpBlpTextureAsync", size = 0x2AC },
+    { at = 0x004B7BD0, name = "PumpBlpTextureAsync", size = 0x2AC, conv = "regparm", regs = { "eax" }, ret = "int32_t", params = { "void* texture", "const void* data" } },
     { at = 0x004BBD40, name = "ProfileClose", size = 0x14 },
     { at = 0x004BD150, name = "ProfileCreate", size = 0x56 },
     { at = 0x004BD320, name = "ProfileGetValue", size = 0x87 },
