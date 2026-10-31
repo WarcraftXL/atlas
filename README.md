@@ -81,7 +81,7 @@ and a struct, in `data/class/AuraData.lua`:
 The atlas has to be read by people, reviewed as diffs, and read by tools. A Lua table constructor does all three
 with nothing to install:
 
-- **Readable.** Addresses are written in hex (`0x0071F5B0`), as every disassembler shows them; a comment can sit
+- **Readable.** Addresses are written in hex (`0x0071F5B0`), as a debugger shows them; a comment can sit
   next to an entry. JSON has neither hex numbers nor comments.
 - **Clean diffs.** `atlas.lua fmt` writes every file in one canonical shape: entries sorted by address, one per
   line, keys in a fixed order. Adding, renaming or correcting a function changes exactly one line.
