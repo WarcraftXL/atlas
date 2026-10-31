@@ -33,7 +33,7 @@ return {
     { at = 0x007D05F0, name = "CMapChunk::LoadDetailDoodadModels", size = 0xAA, conv = "thiscall", ret = "uint32_t", params = { "void* self" } },
     { at = 0x007D3390, name = "CMapChunk::CreateDetailDoodads", size = 0xA71, conv = "thiscall", ret = "void", params = { "void* self" } },
     { at = 0x007D3FE0, name = "CMapChunk::RenderPrep", size = 0xB1, conv = "thiscall", ret = "void", params = { "void* self" } },
-    { at = 0x007D66D0, name = "CMapChunk::CanMergeChunkLayers", size = 0x138 },
+    { at = 0x007D66D0, name = "CMapChunk::CanMergeChunkLayers", size = 0x138, conv = "regparm", regs = { "eax", "ecx" }, ret = "bool", params = { "void* chunkA", "void* chunkB" } },
     { at = 0x007D8730, name = "CMapChunk::Intersect", size = 0x10E, conv = "thiscall", ret = "uint32_t", params = { "void* self", "uint32_t arg1", "uint32_t arg2", "uint32_t arg3", "uint32_t arg4" } },
     { at = 0x007D8840, name = "CMapChunk::Intersect", size = 0x5B6, conv = "thiscall", ret = "void", params = { "void* self", "uint32_t arg1", "uint32_t arg2", "uint32_t arg3" } },
     { at = 0x007D8E00, name = "CMapChunk::Intersect", size = 0x3E5, conv = "thiscall", ret = "void", params = { "void* self", "uint32_t arg1", "uint32_t arg2", "uint32_t arg3" } },
