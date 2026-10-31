@@ -46,7 +46,7 @@ return {
     { at = 0x00793980, name = "CWorldScene::RenderEntitys", size = 0x18E },
     { at = 0x00793B10, name = "CWorldScene::RenderChunksSolid", size = 0x11D, conv = "cdecl", ret = "void", params = {} },
     { at = 0x00793C30, name = "CWorldScene::RenderChunksZoneDebug", size = 0xE1, conv = "cdecl", ret = "void", params = {} },
-    { at = 0x00793D20, name = "CWorldScene::PrepareLiquidInstances", size = 0x2A7 },
+    { at = 0x00793D20, name = "CWorldScene::PrepareLiquidInstances", size = 0x2A7, conv = "cdecl", ret = "void", params = {} },
     { at = 0x00795400, name = "CWorldScene::Update", size = 0x8F3, conv = "cdecl", ret = "uint32_t", params = { "uint32_t arg1", "uint32_t arg2" } },
     { at = 0x00795D00, name = "CWorldScene::PushExteriorPortalView", size = 0x15 },
     { at = 0x00795D20, name = "CWorldScene::PushPortalView", size = 0x15 },

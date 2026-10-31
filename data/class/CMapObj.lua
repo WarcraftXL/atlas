@@ -4,7 +4,7 @@ return {
     { at = 0x0079BBF0, name = "CMapObj::QueryLiquidSounds", size = 0xD0, conv = "thiscall", ret = "void", params = { "void* self", "uint32_t arg1", "uint32_t arg2", "uint32_t arg3", "uint32_t arg4", "uint32_t arg5", "uint32_t arg6" } },
     { at = 0x007A6B40, name = "CMapObj::SetGroupRenderCallback", size = 0x16 },
     { at = 0x007A6B60, name = "CMapObj::InvokeRenderCallback", size = 0x2E },
-    { at = 0x007A6D70, name = "CMapObj::GetLiquidMaterial", size = 0x2F },
+    { at = 0x007A6D70, name = "CMapObj::GetLiquidMaterial", size = 0x2F, conv = "thiscall", ret = "void*", params = { "void* self", "int32_t arg1" } },
     { at = 0x007A6E00, name = "CMapObj::SetupMapObjDefCull", size = 0x2CB },
     { at = 0x007A70D0, name = "CMapObj::CalcPortalFarthestDistance", size = 0x136 },
     { at = 0x007A7210, name = "CMapObj::ClassifyPortalPlane", size = 0x8B },

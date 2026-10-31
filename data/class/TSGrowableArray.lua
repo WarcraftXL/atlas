@@ -62,7 +62,7 @@ return {
     { at = 0x0052F1F0, name = "TSGrowableArray<T>::SetCount", size = 0x104 },
     { at = 0x0053F440, name = "TSGrowableArray<T>::SetCount", size = 0x104 },
     { at = 0x005462C0, name = "TSGrowableArray<WorldMapLandmarkInfo>::SetCount", size = 0x49 },
-    { at = 0x00548600, name = "TSGrowableArray<unsigned __int64>::CalcChunkSize", size = 0x39 },
+    { at = 0x00548600, name = "TSGrowableArray<unsigned __int64>::CalcChunkSize", size = 0x39, conv = "thiscall", ret = "uint32_t", params = { "void* self", "uint32_t arg1" } },
     { at = 0x00548C00, name = "TSGrowableArray<T>::SetCount", size = 0x104 },
     { at = 0x0054EFE0, name = "TSGrowableArray<C2iVector>::New", size = 0x66 },
     { at = 0x00556D70, name = "TSGrowableArray<T>::SetCount", size = 0x49 },

@@ -7,7 +7,7 @@ return {
     { at = 0x00431F00, name = "IOMpqArchiveUnit::GetBaseUnit", size = 0x7 },
     { at = 0x00431F10, name = "IOMpqArchiveUnit::GetOffset", size = 0xD },
     { at = 0x00431F20, name = "IOMpqArchiveUnit::GetFileTime", size = 0xD },
-    { at = 0x00431F30, name = "IOMpqArchiveUnit::GetCrc", size = 0x7, aka = { "CMapObjGroup::GetLiquidType" } },
+    { at = 0x00431F30, name = "IOMpqArchiveUnit::GetCrc", size = 0x7, aka = { "CMapObjGroup::GetLiquidType" }, conv = "thiscall", ret = "int32_t", params = { "void* self" } },
     { at = 0x00431F40, name = "IOMpqArchiveUnit::GetMd5", size = 0x7 },
     { at = 0x00431F50, name = "IOMpqArchiveUnit::HasMd5Check", size = 0x7 },
     { at = 0x00431F60, name = "IOMpqArchiveUnit::GetFlags", size = 0x7 },
