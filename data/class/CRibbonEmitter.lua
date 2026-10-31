@@ -17,7 +17,7 @@ return {
     { at = 0x0097FBA0, name = "CRibbonEmitter::SetAlpha", size = 0x3A, conv = "thiscall", ret = "void", params = { "void* self", "float arg1" } },
     { at = 0x0097FBE0, name = "CRibbonEmitter::ChangeFrameOfReference", size = 0x259, conv = "thiscall", ret = "void", params = { "void* self", "uint32_t arg1" } },
     { at = 0x0097FE40, name = "CRibbonEmitter::GetNumBatches", size = 0x7 },
-    { at = 0x0097FE50, name = "CRibbonEmitter::GetNumPrimitives", size = 0x23 },
+    { at = 0x0097FE50, name = "CRibbonEmitter::GetNumPrimitives", size = 0x23, conv = "thiscall", ret = "uint32_t", params = { "void* self" } },
     { at = 0x0097FEF0, name = "CRibbonEmitter::InterpEdge", size = 0x195 },
     { at = 0x00980090, name = "CRibbonEmitter::Update", size = 0x47D, conv = "thiscall", ret = "void", params = { "void* self", "uint32_t arg1", "uint32_t arg2" } },
     { at = 0x00980590, name = "CRibbonEmitter::~CRibbonEmitter", size = 0x9E },
