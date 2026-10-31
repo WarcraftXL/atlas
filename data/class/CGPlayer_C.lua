@@ -293,7 +293,7 @@ return {
     { at = 0x006E73B0, name = "CGPlayer_C::GetTradeSkillSpells", size = 0x27 },
     { at = 0x006E78D0, name = "CGPlayer_C::~CGPlayer_C", size = 0x2B },
     { at = 0x006E7B00, name = "CGPlayer_C::AddKnownSpell", size = 0x252 },
-    { at = 0x006E7F50, name = "CGPlayer_C::PostInitActivePlayer", size = 0x32B },
+    { at = 0x006E7F50, name = "CGPlayer_C::PostInitActivePlayer", size = 0x32B, conv = "thiscall", ret = "void", params = { "void* self" } },
     { at = 0x006E8280, name = "CGPlayer_C::PostInit", size = 0x125 },
     { at = 0x006E83B0, name = "CGPlayer_C::PlayerInitializeMessageHandlers", size = 0xB26 },
     { at = 0x007076F0, name = "CGPlayer_C::GetEquipBypassSkill", size = 0x21 },
