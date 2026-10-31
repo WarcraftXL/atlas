@@ -21,6 +21,7 @@ return {
     { at = 0x00650A75, name = "WowClientDB_Common<SpellRec>::Load@fileColumnsExpectedSlot", fn = 0x00650940, bytes = "EA 00 00 00" },
     { at = 0x00650AC7, name = "WowClientDB_Common<SpellRec>::Load@recordSizeCmpSlot", fn = 0x00650940, bytes = "A8 03 00 00" },
     { at = 0x00650ACE, name = "WowClientDB_Common<SpellRec>::Load@recordSizeExpectedSlot", fn = 0x00650940, bytes = "A8 03 00 00" },
+    { at = 0x006A2C42, name = "CGxDeviceD3d::ITexCreate@managedPoolStore", fn = 0x006A2C00, bytes = "89 7D FC" },
     { at = 0x006A4D94, name = "CGxDeviceD3d::IRsSendToHw@blendSrcReadDisp", fn = 0x006A4C30, bytes = "64 F9 A2 00" },
     { at = 0x006A4DBD, name = "CGxDeviceD3d::IRsSendToHw@blendDstReadDisp", fn = 0x006A4C30, bytes = "94 F9 A2 00" },
     { at = 0x00799E65, name = "CWorldScene::CullChunks@chunkFrustumCullRetB", fn = 0x00799D40, bytes = "85 C0" },
