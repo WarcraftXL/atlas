@@ -54,6 +54,8 @@ return {
     { at = 0x00AEEE58, name = "CMapObjGroup::vertexVBList" },
     { at = 0x00AEEE80, name = "CMapObjGroup::indexVBList" },
     { at = 0x00AEEEA8, name = "CMapObjGroup::s_freeVertArrays" },
+    { at = 0x00D1C39C, name = "CMapObjGroup::SetLighting::s_unlit" },
+    { at = 0x00D1C3AC, name = "CMapObjGroup::SetLighting::s_unlitGuard" },
     { at = 0x00D2DC00, name = "CMapObjGroup::QueryLighting::s_axisPairs" },
   },
   structs = {

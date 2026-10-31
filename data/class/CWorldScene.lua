@@ -72,7 +72,7 @@ return {
     { at = 0x00799F80, name = "CWorldScene::CullThroughPortal", size = 0x1D9 },
     { at = 0x0079A160, name = "CWorldScene::CullMapObjDefGroups", size = 0xF9, conv = "cdecl", ret = "void", params = { "uint32_t arg1", "uint32_t arg2", "uint32_t arg3" } },
     { at = 0x0079A260, name = "CWorldScene::CullMapObjDefGroup", size = 0xBE },
-    { at = 0x0079A790, name = "CWorldScene::CullSortTable", size = 0xD1, conv = "cdecl", ret = "void", params = { "void* rect", "int restricted" } },
+    { at = 0x0079A790, name = "CWorldScene::CullSortTable", size = 0xD1, conv = "cdecl", ret = "void", params = { "void* rect" } },
     { at = 0x0079A870, name = "CWorldScene::Render", size = 0x54B, conv = "cdecl", ret = "void", params = { "uint32_t arg1", "uint32_t arg2" } },
     { at = 0x007A6B90, name = "CWorldScene::CalcScreenRectFromVerts", size = 0x1D8 },
     { at = 0x007A72A0, name = "CWorldScene::ClipVerts", size = 0x38B },
