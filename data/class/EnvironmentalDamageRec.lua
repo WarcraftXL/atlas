@@ -2,6 +2,6 @@
 return {
   functions = {
     { at = 0x008AEEC0, name = "EnvironmentalDamageRec::GetFilename", size = 0x6 },
-    { at = 0x008B2AA0, name = "EnvironmentalDamageRec::Read", size = 0x67 },
+    { at = 0x008B2AA0, name = "EnvironmentalDamageRec::Read", size = 0x67, aka = { "LiquidMaterialRec::Read" }, conv = "thiscall", ret = "bool", params = { "void* self", "void* file", "const char* stringBuffer" } },
   },
 }

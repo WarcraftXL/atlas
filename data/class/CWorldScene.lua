@@ -11,7 +11,7 @@ return {
     { at = 0x0078F570, name = "CWorldScene::ScaleFadeDist", size = 0x130, conv = "cdecl", ret = "uint32_t", params = { "uint32_t arg1" } },
     { at = 0x0078FAE0, name = "CWorldScene::GetFrustumCorners", size = 0x18 },
     { at = 0x0078FB00, name = "CWorldScene::FrustumXform", size = 0x20 },
-    { at = 0x0078FB20, name = "CWorldScene::FrustumCull", size = 0x27 },
+    { at = 0x0078FB20, name = "CWorldScene::FrustumCull", size = 0x27, conv = "cdecl", ret = "int32_t", params = { "void* arg1" } },
     { at = 0x0078FB50, name = "CWorldScene::FrustumPop", size = 0x8 },
     { at = 0x00790620, name = "CWorldScene::DistanceToCamPlaneXY", size = 0x2C, conv = "cdecl", ret = "float", params = { "void* arg1" } },
     { at = 0x00790650, name = "CWorldScene::GetNearestCornerToCamera", size = 0x66 },

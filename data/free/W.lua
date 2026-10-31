@@ -38,7 +38,7 @@ return {
     { at = 0x0075D0A0, name = "WalkableFacetEnclosesPoint", size = 0x113 },
     { at = 0x007710B0, name = "WriteLine", size = 0x73 },
     { at = 0x00771130, name = "WriteMessageToLog", size = 0x8A },
-    { at = 0x007A7B00, name = "WriteLiquidVertex", size = 0x1BD },
+    { at = 0x007A7B00, name = "WriteLiquidVertex", size = 0x1BD, conv = "stdcall", ret = "void", params = { "void* arg1", "void* arg2", "void* arg3", "void* arg4", "void* arg5", "int32_t arg6", "float arg7", "void* arg8", "uint32_t arg9", "void* arg10", "void* arg11", "void* arg12", "void* arg13", "void* arg14" } },
     { at = 0x007DA3D0, name = "WardenClient_Process", size = 0x42 },
     { at = 0x007DA420, name = "WardenClient_Destroy", size = 0x90 },
     { at = 0x007DA8C0, name = "WardenClient_Initialize", size = 0x6C },

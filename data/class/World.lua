@@ -87,7 +87,7 @@ return {
     { at = 0x007A3E40, name = "World::AddAaBoxFacets", size = 0x42F, conv = "regparm", regs = { "ecx", "edi" }, ret = "void", params = { "void* box", "void* facets" } },
     { at = 0x007A6140, name = "World::TriData::AllocBatch", size = 0x4A },
     { at = 0x007A6190, name = "World::TriData::AllocIndices", size = 0x32 },
-    { at = 0x007C7710, name = "World::TriData::AllocBatch", size = 0x7C },
+    { at = 0x007C7710, name = "World::TriData::AllocBatch", size = 0x7C, conv = "stdcall", ret = "void*", params = { "uint32_t arg1", "uint32_t arg2" } },
   },
   globals = {
     { at = 0x00ADEEC4, name = "World::lodMax" },

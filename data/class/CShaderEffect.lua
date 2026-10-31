@@ -4,7 +4,7 @@ return {
     { at = 0x008728C0, name = "CShaderEffect::InitFixedFuncPass", size = 0x3B, conv = "thiscall", ret = "void", params = { "void* self", "void* arg1", "void* arg2", "uint32_t arg3" } },
     { at = 0x00872900, name = "CShaderEffect::ComputeLocalLights", size = 0x1C5 },
     { at = 0x00872AD0, name = "CShaderEffect::SetUsePcfFiltering", size = 0x28 },
-    { at = 0x00872B00, name = "CShaderEffect::UpdateWorldViewMatrix", size = 0x10A },
+    { at = 0x00872B00, name = "CShaderEffect::UpdateWorldViewMatrix", size = 0x10A, conv = "cdecl", ret = "void", params = {} },
     { at = 0x00872C10, name = "CShaderEffect::UpdateProjMatrix", size = 0xC5, conv = "cdecl", ret = "void", params = {} },
     { at = 0x00872CE0, name = "CShaderEffect::InitShaderSystem", size = 0x49 },
     { at = 0x00872D30, name = "CShaderEffect::InitEffect", size = 0xA9, conv = "thiscall", ret = "void", params = { "void* self", "const char* arg1", "const char* arg2" } },
@@ -25,7 +25,7 @@ return {
     { at = 0x00873BA0, name = "CShaderEffect::SetAlphaRef", size = 0x7A, conv = "cdecl", ret = "void", params = { "float ref" } },
     { at = 0x00873C20, name = "CShaderEffect::~CShaderEffect", size = 0x73 },
     { at = 0x00873CA0, name = "CShaderEffect::SetLocalLighting", size = 0x232 },
-    { at = 0x00873EE0, name = "CShaderEffect::SetAlphaRefDefault", size = 0x43 },
+    { at = 0x00873EE0, name = "CShaderEffect::SetAlphaRefDefault", size = 0x43, conv = "cdecl", ret = "void", params = {} },
     { at = 0x00873F30, name = "CShaderEffect::CShaderEffect", size = 0x14 },
   },
   globals = {

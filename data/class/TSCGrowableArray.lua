@@ -6,6 +6,6 @@ return {
     { at = 0x00728B90, name = "TSCGrowableArray<T, N>::BecomeDynamic", size = 0x74 },
     { at = 0x00728C10, name = "TSCGrowableArray<unsigned int, 16>::BecomeDynamic", size = 0x63 },
     { at = 0x007917B0, name = "TSCGrowableArray<T, N>::operator[]", size = 0x20 },
-    { at = 0x007B3B70, name = "TSCGrowableArray<CMapObjDefGroup*, 4>::BecomeDynamic", size = 0x63 },
+    { at = 0x007B3B70, name = "TSCGrowableArray<CMapObjDefGroup*, 4>::BecomeDynamic", size = 0x63, conv = "thiscall", ret = "void", params = { "void* self" } },
   },
 }

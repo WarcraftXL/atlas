@@ -179,5 +179,6 @@ return {
     { at = 0x00ADF3F4, name = "aabbCornerSelectX" },
     { at = 0x00ADF414, name = "aabbCornerSelectY" },
     { at = 0x00ADF434, name = "aabbCornerSelectZ" },
+    { at = 0x00DD0348, name = "__active_heap" },
   },
 }

@@ -8,5 +8,6 @@ return {
     { at = 0x00778180, name = "zlib_uncompress", size = 0xC2 },
     { at = 0x00778250, name = "ZlibDecompress", size = 0x37 },
     { at = 0x0077ED40, name = "ZonesInitialize", size = 0x18D },
+    { at = 0x00868320, name = "zcfree", size = 0x11 },
   },
 }

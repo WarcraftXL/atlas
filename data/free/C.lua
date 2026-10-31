@@ -31,6 +31,8 @@ return {
     { at = 0x00407710, name = "CCommand_ToggleHelm", size = 0xA9 },
     { at = 0x004077C0, name = "CCommand_ToggleCloak", size = 0xA9 },
     { at = 0x004094E0, name = "ClearDynamicData", size = 0x6D },
+    { at = 0x00411215, name = "_calloc_crt", size = 0x48 },
+    { at = 0x00416938, name = "_calloc_impl", size = 0x11E, conv = "cdecl", ret = "void*", params = { "size_t count", "size_t size", "int* error" } },
     { at = 0x00428010, name = "CheckIfStreamingAndTrial", size = 0x1B },
     { at = 0x0042CDC0, name = "ConnectServer", size = 0x7D },
     { at = 0x004310B0, name = "Compare", size = 0x170 },
@@ -436,5 +438,6 @@ return {
   globals = {
     { at = 0x00AC5CAC, name = "CONTAINER_DESCRIPTORS" },
     { at = 0x00AC78B0, name = "CORPSE_DESCRIPTORS" },
+    { at = 0x00B31684, name = "_crtheap" },
   },
 }

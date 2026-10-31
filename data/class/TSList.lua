@@ -56,7 +56,7 @@ return {
     { at = 0x0053EEB0, name = "TSList<T, TGetLink>::Clear", size = 0x69 },
     { at = 0x0053EF20, name = "TSList<T, TGetLink>::DeleteNode", size = 0x78 },
     { at = 0x0055A1D0, name = "TSList<LFGListParty, TSGetExplicitLink<LFGListParty>>::NewNode", size = 0x7A },
-    { at = 0x0055E610, name = "TSList<ProfileInternal::STRINGBLOCK, TSGetLink<ProfileInternal::STRINGBLOCK>>::LinkToHead", size = 0x87 },
+    { at = 0x0055E610, name = "TSList<ProfileInternal::STRINGBLOCK, TSGetLink<ProfileInternal::STRINGBLOCK>>::LinkToHead", size = 0x87, conv = "thiscall", ret = "void", params = { "void* self", "void* arg1" } },
     { at = 0x0055FD20, name = "TSList<OVERRIDEKEYBINDINGENTRY, TSGetLink<OVERRIDEKEYBINDINGENTRY>>::Clear", size = 0x86 },
     { at = 0x00560A00, name = "TSList<OVERRIDEKEYBINDING, TSGetExplicitLink<OVERRIDEKEYBINDING>>::NewNode", size = 0x88 },
     { at = 0x0056C9C0, name = "TSList<CGChatBubbleFrame, TSGetLink<CGChatBubbleFrame>>::Clear", size = 0x39 },

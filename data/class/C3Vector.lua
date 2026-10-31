@@ -18,7 +18,7 @@ return {
     { at = 0x00978B70, name = "C3Vector::FlushDenormals", size = 0x68 },
     { at = 0x00982950, name = "C3Vector::C3Vector", size = 0x1C },
     { at = 0x00982970, name = "C3Vector::C3Vector", size = 0x3D },
-    { at = 0x009829B0, name = "C3Vector::MajorAxis", size = 0x3D },
+    { at = 0x009829B0, name = "C3Vector::MajorAxis", size = 0x3D, conv = "thiscall", ret = "uint32_t", params = { "void* self" } },
     { at = 0x009829F0, name = "C3Vector::MinorAxis", size = 0x43 },
   },
   structs = {

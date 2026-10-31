@@ -137,8 +137,10 @@ the linker folded together) carries one as `name` and the others in `aka`.
   for the registers it uses before writing them (`ECX` alone: `thiscall`; others: `regparm`, which must be the
   `regs` declared), the stack slots it reaches and what its `ret` pops (nothing: `cdecl`; something: `stdcall` or
   `thiscall`). Its callers are read too: the pushes before each call and the stack cleanup after it. The declared
-  convention and parameter count must agree with both. A switch table after a function's code is not read as code;
-  a body that ends by jumping to another function is read through it; a `cdecl` function that ignores its last
+  convention and parameter count must agree with both. An MSVC SEH frame entry (two pushed immediates, then a call
+  to a prolog that pushes the `fs:[0]` chain) counts as an EBP frame, so its `[ebp + N]` reads are its stack
+  parameters. A switch table after a function's code is not read as code; a body that ends by jumping to another
+  function is read through it; a `cdecl` function that ignores its last
   arguments is accepted when a caller pushes and cleans exactly the declared count; a `witness` call is read the
   same way for a function only reached through a pointer.
 - **globals**: inside a data section. One that nothing addresses directly is reported as a warning (an array

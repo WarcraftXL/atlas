@@ -1,7 +1,7 @@
 -- CGxDevice in Wow.exe 3.3.5a (build 12340, x86).
 return {
   functions = {
-    { at = 0x00409670, name = "CGxDevice::RsPush", size = 0x5C },
+    { at = 0x00409670, name = "CGxDevice::RsPush", size = 0x5C, conv = "thiscall", ret = "void", params = { "void* self" } },
     { at = 0x00532AF0, name = "CGxDevice::Caps", size = 0x7, aka = { "BSN::BSNEncodedObject<Battlenet::Presence::FieldVal, Protocol>::GetEncoder" }, conv = "thiscall", ret = "void*", params = { "void* self" } },
     { at = 0x0057C3A0, name = "CGxDevice::XformPush", size = 0x54 },
     { at = 0x00616A30, name = "CGxDevice::XformPushAndSet", size = 0x76 },
@@ -115,7 +115,7 @@ return {
     { at = 0x00685D40, name = "CGxDevice::TexSetWrap", size = 0x7F },
     { at = 0x00685EB0, name = "CGxDevice::MasterEnableSet", size = 0x9C, conv = "thiscall", ret = "void", params = { "void* self", "uint32_t a0", "int32_t a1" } },
     { at = 0x00685F50, name = "CGxDevice::RsSet", size = 0x60, conv = "thiscall", ret = "void", params = { "void* gx_device", "uint32_t state_idx", "void* value" } },
-    { at = 0x00685FB0, name = "CGxDevice::RsPop", size = 0x166 },
+    { at = 0x00685FB0, name = "CGxDevice::RsPop", size = 0x166, conv = "thiscall", ret = "void", params = { "void* self" } },
     { at = 0x00686120, name = "CGxDevice::IRsInit", size = 0x48D },
     { at = 0x006865B0, name = "CGxDevice::RsInit", size = 0x10AC },
     { at = 0x00687660, name = "CGxDevice::BufCreate", size = 0x69, conv = "stdcall", ret = "uint32_t", params = { "uint32_t arg1", "uint32_t arg2", "uint32_t arg3", "uint32_t arg4" } },
