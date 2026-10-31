@@ -361,7 +361,7 @@ return {
     { at = 0x0075EC10, name = "GetGroundNormal", size = 0x18A },
     { at = 0x00763680, name = "GenerateNodeString", size = 0xAC },
     { at = 0x00763C20, name = "GetConsoleMessage", size = 0x6 },
-    { at = 0x00763C70, name = "GxRsSet", size = 0x3D },
+    { at = 0x00763C70, name = "GxRsSet", size = 0x3D, conv = "cdecl", ret = "void", params = { "uint32_t which", "float value" } },
     { at = 0x00764520, name = "GetInputLine", size = 0xB3 },
     { at = 0x00764790, name = "GetLineAtMousePosition", size = 0x65 },
     { at = 0x0076DD40, name = "GetNumNameDeclensionSets", size = 0x1F },

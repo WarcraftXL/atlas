@@ -58,7 +58,7 @@ return {
     { at = 0x007D02C0, name = "CMapRenderChunk::RenderPrepBufs", size = 0x159, conv = "thiscall", ret = "void", params = { "void* self", "uint32_t arg1", "uint32_t arg2" } },
     { at = 0x007D0420, name = "CMapRenderChunk::UseStreamingBufs", size = 0x7B, conv = "thiscall", ret = "void", params = { "void* self" } },
     { at = 0x007D04A0, name = "CMapRenderChunk::RenderSetup", size = 0x146, conv = "thiscall", ret = "void", params = { "void* self", "uint32_t arg1" } },
-    { at = 0x007D06B0, name = "CMapRenderChunk::ComputeTexMatrices", size = 0xAD },
+    { at = 0x007D06B0, name = "CMapRenderChunk::ComputeTexMatrices", size = 0xAD, conv = "cdecl", ret = "void", params = { "void* layerMatrix", "void* alphaMatrix", "const void* offset", "float scale" } },
     { at = 0x007D0760, name = "CMapRenderChunk::RenderMultiPassAdditive", size = 0x60E, conv = "cdecl", ret = "void", params = { "void* render_chunk" } },
     { at = 0x007D0D70, name = "CMapRenderChunk::RenderMultiPassAlpha", size = 0x678, conv = "cdecl", ret = "void", params = { "void* render_chunk" } },
     { at = 0x007D13F0, name = "CMapRenderChunk::RenderMultiPassPixelShaderBigAlpha", size = 0x6DC, conv = "cdecl", ret = "void", params = { "void* render_chunk" } },

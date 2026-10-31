@@ -1,7 +1,7 @@
 -- CGxShader in Wow.exe 3.3.5a (build 12340, x86).
 return {
   functions = {
-    { at = 0x00689A50, name = "CGxShader::Valid", size = 0x1F },
+    { at = 0x00689A50, name = "CGxShader::Valid", size = 0x1F, conv = "thiscall", ret = "int32_t", params = { "void* self" } },
     { at = 0x00689A70, name = "CGxShader::Load", size = 0xE5 },
     { at = 0x00689B60, name = "CGxShader::~CGxShader", size = 0x28 },
   },
