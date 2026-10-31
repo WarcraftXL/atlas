@@ -214,7 +214,7 @@ return {
     { at = 0x00788930, name = "TSGrowableArray<Mists::Mist>::SetCount", size = 0x1EA },
     { at = 0x00790400, name = "TSGrowableArray<CPortalView>::CalcChunkSize", size = 0x39 },
     { at = 0x00791EB0, name = "TSGrowableArray<CMapObjDefGroup*>::Add", size = 0x77 },
-    { at = 0x00791F30, name = "TSGrowableArray<CMapObjDefGroup*>::SetCount", size = 0x49 },
+    { at = 0x00791F30, name = "TSGrowableArray<CMapObjDefGroup*>::SetCount", size = 0x49, conv = "thiscall", ret = "void", params = { "void* self", "uint32_t arg1" } },
     { at = 0x00791F80, name = "TSGrowableArray<CGxVertexPCT0T1>::Add", size = 0x81 },
     { at = 0x00792010, name = "TSGrowableArray<CGxVertexPCT0T1>::SetCount", size = 0x87 },
     { at = 0x007920A0, name = "TSGrowableArray<T>::Add", size = 0x81 },

@@ -16,7 +16,7 @@ return {
     { at = 0x004B5430, name = "TextureSetUserData", size = 0x29 },
     { at = 0x004B5460, name = "TextureOnAtlas", size = 0x21 },
     { at = 0x004B5490, name = "TextureGetAtlasOffsetAndScale", size = 0x56 },
-    { at = 0x004B54F0, name = "TextureIsOpaque", size = 0x1E },
+    { at = 0x004B54F0, name = "TextureIsOpaque", size = 0x1E, conv = "cdecl", ret = "int32_t", params = { "void* arg1" } },
     { at = 0x004B5510, name = "TextureCalcMipCount", size = 0x39 },
     { at = 0x004B5550, name = "TextureGenerateMips", size = 0x87 },
     { at = 0x004B55E0, name = "TextureFreeMippedImg", size = 0x1E },

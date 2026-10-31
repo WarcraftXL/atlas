@@ -103,7 +103,7 @@ return {
     { at = 0x005F3560, name = "OpenCacheFile", size = 0xCF },
     { at = 0x005FED20, name = "operator*", size = 0x54 },
     { at = 0x0061BF80, name = "ObjHealthUpdateHandler", size = 0x6E },
-    { at = 0x006839F0, name = "operator<", size = 0x22 },
+    { at = 0x006839F0, name = "operator<", size = 0x22, conv = "cdecl", ret = "bool", params = { "void* arg1", "void* arg2" } },
     { at = 0x00683A20, name = "operator&", size = 0x58 },
     { at = 0x006B8B90, name = "OpenAccountFile", size = 0x109 },
     { at = 0x006CBCF0, name = "OnSummonCancel", size = 0x15 },

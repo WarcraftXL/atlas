@@ -17,7 +17,7 @@ return {
     { at = 0x00874240, name = "CShadowCache::Destroy", size = 0x98 },
     { at = 0x008742E0, name = "CShadowCache::InitPcfOffsets", size = 0x1FF },
     { at = 0x008744E0, name = "CShadowCache::SetShadowMapGenericGlobal", size = 0xEE },
-    { at = 0x008745D0, name = "CShadowCache::SetShadowMapGenericInterior", size = 0x88 },
+    { at = 0x008745D0, name = "CShadowCache::SetShadowMapGenericInterior", size = 0x88, conv = "cdecl", ret = "void", params = { "int32_t arg1" } },
     { at = 0x00874660, name = "CShadowCache::SetShadowMapTerrain", size = 0xF7, conv = "cdecl", ret = "void", params = {} },
     { at = 0x00874760, name = "CShadowCache::SetShadowMapDetailDoodad", size = 0x12D },
     { at = 0x00874890, name = "CShadowCache::GatherBands", size = 0x720 },
