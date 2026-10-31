@@ -65,7 +65,7 @@ return {
     { at = 0x007F1010, name = "DayNight::DNClouds::Update", size = 0xA },
     { at = 0x007F1020, name = "DayNight::DNSunGlare::GetCloudDensityFade", size = 0x19 },
     { at = 0x007F1040, name = "DayNight::DNMoonGlare::GetCloudDensityFade", size = 0x23 },
-    { at = 0x007F1070, name = "DayNight::ResetFogAccumulators", size = 0x25 },
+    { at = 0x007F1070, name = "DayNight::ResetFogAccumulators", size = 0x25, conv = "cdecl", ret = "void", params = { "bool arg1" } },
     { at = 0x007F10A0, name = "DayNight::AddLightOverride", size = 0xFF },
     { at = 0x007F11A0, name = "DayNight::RemoveLightOverride", size = 0x74 },
     { at = 0x007F1280, name = "DayNight::LightQueue::Pop", size = 0xD9 },
