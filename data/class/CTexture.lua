@@ -1,7 +1,7 @@
 -- CTexture in Wow.exe 3.3.5a (build 12340, x86).
 return {
   functions = {
-    { at = 0x004B8770, name = "CTexture::CTexture", size = 0xAF },
+    { at = 0x004B8770, name = "CTexture::CTexture", size = 0xAF, conv = "thiscall", ret = "void*", params = { "void* self" } },
     { at = 0x004B8820, name = "CTexture::GetObjectName", size = 0x4 },
     { at = 0x004B8830, name = "CTexture::~CTexture", size = 0xD9 },
     { at = 0x004B91D0, name = "CTexture::~CTexture", size = 0x2B },

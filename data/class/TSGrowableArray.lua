@@ -110,7 +110,7 @@ return {
     { at = 0x005C8420, name = "TSGrowableArray<T>::SetCount", size = 0x104 },
     { at = 0x005CC510, name = "TSGrowableArray<GuildMemberInfo*>::SetCount", size = 0x49 },
     { at = 0x005CF530, name = "TSGrowableArray<PetitionSignerInfo>::SetCount", size = 0x49 },
-    { at = 0x005D0040, name = "TSGrowableArray<FFX::Pass*>::CalcChunkSize", size = 0x39 },
+    { at = 0x005D0040, name = "TSGrowableArray<FFX::Pass*>::CalcChunkSize", size = 0x39, conv = "thiscall", ret = "uint32_t", params = { "void* self", "uint32_t count" } },
     { at = 0x005D1490, name = "TSGrowableArray<T>::New", size = 0x60 },
     { at = 0x005D2570, name = "TSGrowableArray<T>::SetCount", size = 0x104 },
     { at = 0x005D5A60, name = "TSGrowableArray<T>::SetCount", size = 0x67 },

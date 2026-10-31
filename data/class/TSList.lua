@@ -98,7 +98,7 @@ return {
     { at = 0x00670070, name = "TSList<DBCACHECALLBACK, TSGetLink<DBCACHECALLBACK>>::Clear", size = 0x62 },
     { at = 0x006705D0, name = "TSList<T, TGetLink>::NewNode", size = 0x7D },
     { at = 0x00671030, name = "TSList<T, TGetLink>::NewNode", size = 0x87 },
-    { at = 0x006714A0, name = "TSList<T, TGetLink>::LinkNode", size = 0xB7 },
+    { at = 0x006714A0, name = "TSList<T, TGetLink>::LinkNode", size = 0xB7, conv = "thiscall", ret = "void", params = { "void* self", "void* node", "uint32_t link_type", "void* existing" } },
     { at = 0x00687FD0, name = "TSList<CGxBuf, TSGetLink<CGxBuf>>::Clear", size = 0x62 },
     { at = 0x006883B0, name = "TSList<CGxShader, TSGetExplicitLink<CGxShader>>::NewNode", size = 0x7F },
     { at = 0x006BBDB0, name = "TSList<CGxuLight, TSGetLink<CGxuLight>>::NewNode", size = 0x80 },

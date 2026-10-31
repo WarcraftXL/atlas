@@ -47,7 +47,7 @@ return {
     { at = 0x007AE070, name = "CMapObj::InitPtrs", size = 0x99, conv = "thiscall", ret = "void", params = { "void* self" } },
     { at = 0x007AE110, name = "CMapObj::AsyncFailedCallback", size = 0x28 },
     { at = 0x007AE140, name = "CMapObj::CreateWmoIgnoreFlags", size = 0x59, conv = "cdecl", ret = "uint32_t", params = { "uint32_t arg1" } },
-    { at = 0x007AE1A0, name = "CMapObj::ReadGroup", size = 0x12 },
+    { at = 0x007AE1A0, name = "CMapObj::ReadGroup", size = 0x12, conv = "thiscall", ret = "void", params = { "void* self", "uint32_t index" } },
     { at = 0x007AE1C0, name = "CMapObj::WaitLoad", size = 0x25, conv = "thiscall", ret = "void", params = { "void* root" } },
     { at = 0x007AE300, name = "CMapObj::Init", size = 0xA6, conv = "thiscall", ret = "void", params = { "void* self" } },
     { at = 0x007AE3B0, name = "CMapObj::Clear", size = 0x101, conv = "thiscall", ret = "void", params = { "void* self" } },

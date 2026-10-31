@@ -420,7 +420,7 @@ return {
     { at = 0x007C0B40, name = "TSFixedArray<T>::~TSFixedArray", size = 0x85 },
     { at = 0x007C0BD0, name = "TSFixedArray<CMapObjDef*>::~TSFixedArray", size = 0x85 },
     { at = 0x007C30B0, name = "TSFixedArray<CMapAreaTexture>::ReallocData", size = 0x9A, conv = "thiscall", ret = "void", params = { "void* self", "uint32_t count" } },
-    { at = 0x007CC020, name = "TSFixedArray<T>::ReallocData", size = 0x90 },
+    { at = 0x007CC020, name = "TSFixedArray<T>::ReallocData", size = 0x90, conv = "thiscall", ret = "void", params = { "void* self", "uint32_t count" } },
     { at = 0x007CCBE0, name = "TSFixedArray<C4Plane>::ReallocData", size = 0x92 },
     { at = 0x007CCC80, name = "TSFixedArray<CClipVolume>::ReallocData", size = 0x9A },
     { at = 0x007CDEC0, name = "TSFixedArray<CChunkLiquid*>::ReallocData", size = 0x90 },
