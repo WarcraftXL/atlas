@@ -23,7 +23,7 @@ return {
     { at = 0x004B5300, name = "AsyncTextureFailureCallback", size = 0x34, conv = "cdecl", ret = "void", params = { "void* object" } },
     { at = 0x004B64E0, name = "AsyncTextureProcess", size = 0x6D, conv = "regparm", regs = { "edi" }, ret = "void", params = { "void* object", "int32_t immediate" } },
     { at = 0x004B6550, name = "AsyncTextureWait", size = 0x26 },
-    { at = 0x004B69E0, name = "AsyncTextureHandler", size = 0xFC },
+    { at = 0x004B69E0, name = "AsyncTextureHandler", size = 0xFC, conv = "cdecl", ret = "void", params = {} },
     { at = 0x004B7E80, name = "AsyncTextureSuccessCallback", size = 0x8E, conv = "cdecl", ret = "void", params = { "void* texture" }, witness = { 0x004B9B9E } },
     { at = 0x004B7F10, name = "AsyncTextureStatus", size = 0x63 },
     { at = 0x004B9910, name = "AsyncFileReadSetProgressCallback", size = 0x16 },

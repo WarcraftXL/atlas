@@ -19,7 +19,7 @@ return {
     { at = 0x007C5440, name = "CMapChunk::Batch", size = 0x75 },
     { at = 0x007C54C0, name = "CMapChunk::CreateVertices", size = 0x6B, conv = "stdcall", ret = "void", params = { "uint32_t arg1", "uint32_t arg2", "uint32_t arg3" } },
     { at = 0x007C5530, name = "CMapChunk::GetLiquidBounds", size = 0xA0 },
-    { at = 0x007C55D0, name = "CMapChunk::GetLiquidHeight", size = 0xBE },
+    { at = 0x007C55D0, name = "CMapChunk::GetLiquidHeight", size = 0xBE, conv = "thiscall", ret = "bool", params = { "void* self", "const void* pos", "float* height" } },
     { at = 0x007C5690, name = "CMapChunk::CreateLiquids", size = 0x48E, conv = "thiscall", ret = "void", params = { "void* self", "uint32_t arg1" } },
     { at = 0x007C5B20, name = "CMapChunk::CullAndBucketChunk", size = 0x12A },
     { at = 0x007C5C50, name = "CMapChunk::CMapChunk", size = 0x1FB, conv = "thiscall", ret = "void", params = { "void* self" } },

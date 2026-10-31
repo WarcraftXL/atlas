@@ -56,7 +56,7 @@ return {
     { at = 0x004B17A0, name = "create_context_buffer", size = 0x116 },
     { at = 0x004B2530, name = "cmyk_ycck_convert", size = 0x145 },
     { at = 0x004B8910, name = "CreateBlpSync", size = 0x13B },
-    { at = 0x004B8A50, name = "CreateBlpAsync", size = 0x184 },
+    { at = 0x004B8A50, name = "CreateBlpAsync", size = 0x184, conv = "regparm", regs = { "eax" }, ret = "void*", params = { "char* extension", "const char* file_name", "uint32_t flags", "uint32_t tex_flags" } },
     { at = 0x004B8BE0, name = "CreateBlpTexture", size = 0x93 },
     { at = 0x004B95B0, name = "CreateTgaTexture", size = 0x1AB },
     { at = 0x004BD870, name = "ConvertStringFlags", size = 0x8E },
