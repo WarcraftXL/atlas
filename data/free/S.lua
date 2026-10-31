@@ -352,7 +352,7 @@ return {
     { at = 0x00771D10, name = "SErrDisplayError", size = 0x95C, conv = "stdcall", ret = "int32_t", params = { "uint32_t errorcode", "const char* filename", "int32_t linenumber", "const char* description", "int32_t recoverable", "uint32_t exitcode", "uint32_t unknown" } },
     { at = 0x00772670, name = "SErrReportNamedResourceLeak", size = 0xE8 },
     { at = 0x007729B0, name = "SErrDisplayAppFatalCustomV", size = 0xCD },
-    { at = 0x00772A80, name = "SErrDisplayAppFatalCustom", size = 0x19 },
+    { at = 0x00772A80, name = "SErrDisplayAppFatalCustom", size = 0x19, conv = "cdecl", ret = "void", params = { "uint32_t errorcode", "const char* format", "..." } },
     { at = 0x00772AA0, name = "SErrDisplayAppFatal", size = 0x1A, conv = "cdecl", ret = "void", params = { "const char* format", "..." } },
     { at = 0x00772AC0, name = "SErrDisplayErrorFmt", size = 0x52 },
     { at = 0x00772B20, name = "SErrCatchUnhandledExceptions", size = 0xC },
