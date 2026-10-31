@@ -120,6 +120,15 @@ local function effects(insns, position, saved)
     reads = (#ops == 3) and (registers(ops[2])) or {}
     writes = (registers(ops[1]))
   end
+  -- The one-operand multiply and divide work on EDX:EAX: the operand is only read, EAX (and EDX for a divide)
+  -- read, both written; cdq reads EAX and writes EDX.
+  if (mn == "mul" or mn == "imul" or mn == "div" or mn == "idiv") and #ops == 1 then
+    reads, writes = (registers(first)), { eax = true, edx = true }
+    reads.eax = true
+    if mn == "div" or mn == "idiv" then reads.edx = true end
+  elseif mn == "cdq" then
+    reads, writes = { eax = true }, { edx = true }
+  end
   if mn == "push" and saved[first] then reads[first] = nil end
   if mn == "push" and VOLATILE[first] and fills_pushed_slot(insns, position) then reads[first] = nil end
   return reads, writes
