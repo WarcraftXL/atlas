@@ -65,7 +65,7 @@ return {
     { at = 0x004B9420, name = "TextureCacheNewTexture", size = 0x5D },
     { at = 0x004B9480, name = "TextureCacheNewTexture", size = 0x57 },
     { at = 0x004B94E0, name = "TextureCacheNewTexture", size = 0x6C },
-    { at = 0x004B9550, name = "TextureCreateSolid", size = 0x60 },
+    { at = 0x004B9550, name = "TextureCreateSolid", size = 0x60, conv = "cdecl", ret = "void*", params = { "const void* color" } },
     { at = 0x004B9760, name = "TextureCreate", size = 0x1A3, conv = "cdecl", ret = "void*", params = { "const char* file_name", "uint32_t tex_flags", "void* status", "uint32_t flags" } },
     { at = 0x004BD900, name = "TextBlockSetGradient", size = 0x1C },
     { at = 0x004BD960, name = "TextBlockGetFontName", size = 0x23 },

@@ -287,7 +287,7 @@ return {
     { at = 0x0076E5D0, name = "SMemIsValidPointer", size = 0x8 },
     { at = 0x0076E5E0, name = "SMemReAlloc", size = 0xF6, conv = "stdcall", ret = "void*", params = { "void* ptr", "size_t bytes", "const char* filename", "int32_t line", "uint32_t flags" } },
     { at = 0x0076E6E0, name = "SStrChr", size = 0x32 },
-    { at = 0x0076E720, name = "SStrChrR", size = 0x36 },
+    { at = 0x0076E720, name = "SStrChrR", size = 0x36, conv = "cdecl", ret = "char*", params = { "const char* str", "char ch" } },
     { at = 0x0076E760, name = "SStrCmp", size = 0x1B },
     { at = 0x0076E780, name = "SStrCmpI", size = 0x1B },
     { at = 0x0076E8D0, name = "SStrCmpGetNextTextUpper", size = 0x164 },
