@@ -2,7 +2,7 @@
 return {
   functions = {
     { at = 0x00979110, name = "C4Vector::NormalizeSafe", size = 0x54 },
-    { at = 0x00984C90, name = "C4Vector::C4Vector", size = 0x4C },
+    { at = 0x00984C90, name = "C4Vector::C4Vector", size = 0x4C, conv = "thiscall", ret = "void*", params = { "void* self", "const void* color" } },
   },
   structs = {
     { name = "C4Vector", size = 0x10,
