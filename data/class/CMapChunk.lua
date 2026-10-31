@@ -44,6 +44,12 @@ return {
     { at = 0x00CD8F3C, name = "CMapChunk::nearCornerIndex" },
     { at = 0x00D25488, name = "CMapChunk::s_geoToTex" },
     { at = 0x00D25498, name = "CMapChunk::vertexList" },
+    { at = 0x00D2DD48, name = "CMapChunk::s_colorEdgeB" },
+    { at = 0x00D2E948, name = "CMapChunk::s_colorEdgeA" },
+    { at = 0x00D2F548, name = "CMapChunk::s_colorBase" },
+    { at = 0x00D30148, name = "CMapChunk::s_cells" },
+    { at = 0x00D30948, name = "CMapChunk::s_planes" },
+    { at = 0x00D31948, name = "CMapChunk::s_detailStaticsBuilt" },
   },
   structs = {
     { name = "CMapChunk", size = 0x158,
