@@ -121,7 +121,7 @@ return {
     { at = 0x007C0430, name = "CMap::FreeMapObjDef", size = 0x6F, conv = "cdecl", ret = "void", params = { "uint32_t arg1" } },
     { at = 0x007C04A0, name = "CMap::FreeChunkLiquid", size = 0x60, conv = "cdecl", ret = "void", params = { "uint32_t arg1" } },
     { at = 0x007C0500, name = "CMap::AllocRenderChunk", size = 0x10E },
-    { at = 0x007C0610, name = "CMap::FreeRenderChunk", size = 0x51 },
+    { at = 0x007C0610, name = "CMap::FreeRenderChunk", size = 0x51, conv = "cdecl", ret = "void", params = { "void* render_chunk" } },
     { at = 0x007C0670, name = "CMap::AllocEntity", size = 0x69 },
     { at = 0x007C0750, name = "CMap::AllocBaseObjLink", size = 0x6C, conv = "cdecl", ret = "void*", params = { "void* object" } },
     { at = 0x007C07C0, name = "CMap::AllocArea", size = 0x67, conv = "cdecl", ret = "uint32_t", params = {} },
