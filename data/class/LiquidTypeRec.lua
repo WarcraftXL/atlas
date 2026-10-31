@@ -1,8 +1,8 @@
 -- LiquidTypeRec in Wow.exe 3.3.5a (build 12340, x86).
 return {
   functions = {
-    { at = 0x008B2710, name = "LiquidTypeRec::GetFilename", size = 0x6 },
-    { at = 0x008B2720, name = "LiquidTypeRec::Read", size = 0x36A },
+    { at = 0x008B2710, name = "LiquidTypeRec::GetFilename", size = 0x6, conv = "cdecl", ret = "const char*", params = {} },
+    { at = 0x008B2720, name = "LiquidTypeRec::Read", size = 0x36A, conv = "thiscall", ret = "bool", params = { "void* self", "void* file", "const char* stringBuffer" } },
   },
   structs = {
     { name = "LiquidTypeRec", size = 0xB4,
