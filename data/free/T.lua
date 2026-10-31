@@ -159,7 +159,7 @@ return {
     { at = 0x0075B560, name = "TSSwap", size = 0x48, aka = { "Swap" } },
     { at = 0x00766320, name = "TryCreateDirectory", size = 0xC2 },
     { at = 0x0077B910, name = "ToBinaryAppend", size = 0xCC },
-    { at = 0x007C7A00, name = "TriangleOutsideAaBox", size = 0xD3 },
+    { at = 0x007C7A00, name = "TriangleOutsideAaBox", size = 0xD3, conv = "cdecl", ret = "bool", params = { "void* arg1", "void* arg2", "void* arg3", "void* arg4" } },
     { at = 0x007E1130, name = "ToUpper", size = 0x44 },
     { at = 0x007E1180, name = "ToLower", size = 0x44 },
     { at = 0x007E1640, name = "TruncateNewLines", size = 0x3B },

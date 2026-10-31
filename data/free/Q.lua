@@ -54,7 +54,7 @@ return {
     { at = 0x006D7D70, name = "QuestLootQuestQueryCallback", size = 0x64 },
     { at = 0x006DF2B0, name = "QuestAcceptCallback", size = 0xBB },
     { at = 0x0074FF20, name = "QueueCombatLogEntry", size = 0x4C },
-    { at = 0x007C71E0, name = "QueryCull", size = 0x46 },
+    { at = 0x007C71E0, name = "QueryCull", size = 0x46, conv = "cdecl", ret = "bool", params = { "void* arg1", "void* arg2", "void* arg3", "void* arg4" } },
     { at = 0x007DBA00, name = "QueryPushToTalkKey", size = 0xAD },
   },
 }
