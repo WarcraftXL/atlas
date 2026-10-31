@@ -77,7 +77,7 @@ return {
     { at = 0x007A6B90, name = "CWorldScene::CalcScreenRectFromVerts", size = 0x1D8 },
     { at = 0x007A72A0, name = "CWorldScene::ClipVerts", size = 0x38B },
     { at = 0x007A8320, name = "CWorldScene::SetWorldProjection", size = 0x110 },
-    { at = 0x007A9160, name = "CWorldScene::SetupLighting", size = 0x97 },
+    { at = 0x007A9160, name = "CWorldScene::SetupLighting", size = 0x97, conv = "cdecl", ret = "void", params = { "void* arg1", "void* arg2" } },
     { at = 0x007BABC0, name = "CWorldScene::IsBeyondFadeDistance", size = 0x4A },
     { at = 0x007BB670, name = "CWorldScene::BuildViewMatrices", size = 0x1C0 },
     { at = 0x007C3E70, name = "CWorldScene::AddMapChunk", size = 0xB8 },
