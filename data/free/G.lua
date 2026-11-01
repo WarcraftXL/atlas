@@ -255,7 +255,7 @@ return {
     { at = 0x00681D90, name = "GxTexCreate", size = 0x148 },
     { at = 0x00681EE0, name = "GxTexCreate", size = 0x3C },
     { at = 0x00681F20, name = "GxTexUpdate", size = 0x39, conv = "cdecl", ret = "void", params = { "void* device_tex", "int x", "int y", "int x2", "int y2", "int flag" } },
-    { at = 0x00681F60, name = "GxXformSetViewport", size = 0x1C4 },
+    { at = 0x00681F60, name = "GxXformSetViewport", size = 0x1C4, conv = "cdecl", ret = "void", params = { "float minX", "float maxX", "float minY", "float maxY", "float minZ", "float maxZ" } },
     { at = 0x00682130, name = "GxXformViewProj", size = 0xC1 },
     { at = 0x00682200, name = "GxLogCrashInfo", size = 0xAC },
     { at = 0x00682340, name = "GxDrawLockedElements", size = 0x5E },

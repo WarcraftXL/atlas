@@ -155,7 +155,7 @@ return {
     { at = 0x007D5150, name = "CMap::BuildLowDetailGridVertices", size = 0xEF },
     { at = 0x007D5240, name = "CMap::BuildLowDetailGridIndices", size = 0x2F8 },
     { at = 0x007D59B0, name = "CMap::LocateViewerMapObjs", size = 0x319, conv = "cdecl", ret = "char", params = { "const float* cam_a", "const float* cam_b", "float radius", "void** instance_out", "void** group_out" } },
-    { at = 0x007D5E70, name = "CMap::RenderLowDetail", size = 0x387 },
+    { at = 0x007D5E70, name = "CMap::RenderLowDetail", size = 0x387, conv = "cdecl", ret = "void", params = { "void* area" } },
     { at = 0x007D9990, name = "CMap::LoadTexture", size = 0x8C, conv = "cdecl", ret = "void*", params = { "const char* filename" } },
     { at = 0x007D9A20, name = "CMap::LoadArea", size = 0x4B, conv = "cdecl", ret = "void", params = { "void* area" } },
     { at = 0x007D9A70, name = "CMap::PrepareArea", size = 0x9E, conv = "cdecl", ret = "uint32_t", params = { "uint32_t arg1", "uint32_t arg2" } },
