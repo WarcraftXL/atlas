@@ -129,7 +129,7 @@ return {
     { at = 0x007C08A0, name = "CMap::AllocLight", size = 0x67 },
     { at = 0x007C0910, name = "CMap::AllocMapObjDefGroup", size = 0x67, conv = "cdecl", ret = "uint32_t", params = {} },
     { at = 0x007C0980, name = "CMap::AllocChunkLiquid", size = 0x66, conv = "cdecl", ret = "uint32_t", params = {} },
-    { at = 0x007C09F0, name = "CMap::FreeBaseObjLink", size = 0x9B },
+    { at = 0x007C09F0, name = "CMap::FreeBaseObjLink", size = 0x9B, conv = "cdecl", ret = "void", params = { "void* link" } },
     { at = 0x007C0A90, name = "CMap::AllocAreaLow", size = 0x4B, conv = "cdecl", ret = "void*", params = {} },
     { at = 0x007C0C60, name = "CMap::FreeAreaLow", size = 0x14, conv = "cdecl", ret = "void", params = { "uint32_t arg1" } },
     { at = 0x007C15F0, name = "CMap::ClassifyStaticEntityLink", size = 0x65 },
