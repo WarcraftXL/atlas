@@ -29,7 +29,7 @@ return {
     { at = 0x00791950, name = "CWorldScene::FrustumPush", size = 0x26 },
     { at = 0x00791980, name = "CWorldScene::CullHorizon", size = 0x326, conv = "cdecl", ret = "void", params = { "uint32_t arg1" } },
     { at = 0x00791CB0, name = "CWorldScene::AddDoodadDefModelToModelScene", size = 0x1F5 },
-    { at = 0x00792AD0, name = "CWorldScene::AddMapObjDefGroup", size = 0xF4 },
+    { at = 0x00792AD0, name = "CWorldScene::AddMapObjDefGroup", size = 0xF4, conv = "cdecl", ret = "void", params = { "void* def", "void* def_group" } },
     { at = 0x00792BD0, name = "CWorldScene::ComputeExteriorSortDistances", size = 0x1A3 },
     { at = 0x00792D80, name = "CWorldScene::AddMapChunkToRenderList", size = 0x6F },
     { at = 0x00792DF0, name = "CWorldScene::AddToDistanceBucket", size = 0x6F },

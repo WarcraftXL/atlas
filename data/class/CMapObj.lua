@@ -96,7 +96,7 @@ return {
     { at = 0x007B0560, name = "CMapObj::FreeOccluder", size = 0x14, conv = "cdecl", ret = "void", params = { "void* arg1" } },
     { at = 0x007B0580, name = "CMapObj::CMapObj", size = 0x79 },
     { at = 0x007B0CC0, name = "CMapObj::Create", size = 0x77, conv = "cdecl", ret = "uint32_t", params = { "uint32_t arg1" } },
-    { at = 0x007BDD70, name = "CMapObj::InitDefGroup", size = 0xC },
+    { at = 0x007BDD70, name = "CMapObj::InitDefGroup", size = 0xC, conv = "cdecl", ret = "void", params = { "void* map_obj", "void* group", "void* def", "void* def_group" } },
     { at = 0x007BF740, name = "CMapObj::CreateRefs", size = 0x168, conv = "cdecl", ret = "void", params = { "uint32_t arg1", "uint32_t arg2", "uint32_t arg3", "uint32_t arg4" } },
     { at = 0x007D72D0, name = "CMapObj::CreateMaterials", size = 0x3C, conv = "thiscall", ret = "void", params = { "void* self" } },
     { at = 0x007D7470, name = "CMapObj::Load", size = 0x291, conv = "thiscall", ret = "void", params = { "void* self" } },

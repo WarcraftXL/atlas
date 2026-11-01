@@ -3,7 +3,7 @@ return {
   functions = {
     { at = 0x0078F3E0, name = "NTempest::Distance", size = 0x99 },
     { at = 0x007B4830, name = "NTempest::DistanceSquared", size = 0x87 },
-    { at = 0x007B48C0, name = "NTempest::DistanceSquared", size = 0x99 },
+    { at = 0x007B48C0, name = "NTempest::DistanceSquared", size = 0x99, conv = "cdecl", ret = "float", params = { "const void* box", "const void* point" } },
     { at = 0x00982A40, name = "NTempest::HitBoundingBox", size = 0x1CB },
     { at = 0x00982C10, name = "NTempest::Intersect2dBoxSphere", size = 0x320 },
     { at = 0x00982F30, name = "NTempest::Intersect", size = 0x43 },

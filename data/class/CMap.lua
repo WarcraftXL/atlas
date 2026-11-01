@@ -135,7 +135,7 @@ return {
     { at = 0x007C15F0, name = "CMap::ClassifyStaticEntityLink", size = 0x65 },
     { at = 0x007C1660, name = "CMap::LinkStaticEntityGetChunk", size = 0xC6, conv = "cdecl", ret = "uint32_t", params = { "uint32_t arg1", "uint32_t arg2", "uint32_t arg3" } },
     { at = 0x007C1DC0, name = "CMap::LinkIntersectMapObjDefGroup", size = 0x159, conv = "cdecl", ret = "void", params = { "uint32_t arg1", "uint32_t arg2", "uint32_t arg3", "uint32_t arg4", "uint32_t arg5", "uint32_t arg6" } },
-    { at = 0x007C1F20, name = "CMap::FreeBaseObjLinksInBounds", size = 0xC1 },
+    { at = 0x007C1F20, name = "CMap::FreeBaseObjLinksInBounds", size = 0xC1, conv = "cdecl", ret = "void", params = { "const void* box" } },
     { at = 0x007C1FF0, name = "CMap::LinkObjectToMapObjDefGroup", size = 0x45, conv = "cdecl", ret = "void", params = { "uint32_t arg1", "uint32_t arg2" } },
     { at = 0x007C2040, name = "CMap::LinkObjectToMapExterior", size = 0x19D },
     { at = 0x007C25D0, name = "CMap::LinkIntersectMapObjDef", size = 0x12B, conv = "cdecl", ret = "void", params = { "uint32_t arg1", "uint32_t arg2", "uint32_t arg3", "uint32_t arg4", "uint32_t arg5", "uint32_t arg6" } },
