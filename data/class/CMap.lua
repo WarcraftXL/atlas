@@ -113,7 +113,7 @@ return {
     { at = 0x007C0110, name = "CMap::FreeAreaMed", size = 0x64 },
     { at = 0x007C0180, name = "CMap::FreeChunk", size = 0x64, conv = "cdecl", ret = "void", params = { "uint32_t arg1" } },
     { at = 0x007C01F0, name = "CMap::AllocDoodadDef", size = 0x4C, conv = "cdecl", ret = "void*", params = {} },
-    { at = 0x007C0240, name = "CMap::FreeDoodadDef", size = 0x8C },
+    { at = 0x007C0240, name = "CMap::FreeDoodadDef", size = 0x8C, conv = "cdecl", ret = "void", params = { "void* doodad" } },
     { at = 0x007C02D0, name = "CMap::FreeEntity", size = 0x64 },
     { at = 0x007C0340, name = "CMap::FreeLight", size = 0x2B },
     { at = 0x007C0370, name = "CMap::FreeMapObjDefGroup", size = 0x64, conv = "cdecl", ret = "void", params = { "uint32_t arg1" } },
