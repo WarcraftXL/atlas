@@ -331,7 +331,7 @@ return {
     { at = 0x006D1AE0, name = "GuildRankUpdateHandler", size = 0x31 },
     { at = 0x006D3010, name = "GetWeaponSubClassCount", size = 0x70 },
     { at = 0x006D5C30, name = "GetDisplayIdFromRaceAndGender", size = 0x5B },
-    { at = 0x006D71E0, name = "GetModalNextSpell", size = 0x13 },
+    { at = 0x006D71E0, name = "GetModalNextSpell", size = 0x13, conv = "cdecl", ret = "int32_t", params = {} },
     { at = 0x006DC810, name = "GetModelDataRec", size = 0xB0 },
     { at = 0x006DD360, name = "GuildCharterTurnInCallback", size = 0x32 },
     { at = 0x006E1B40, name = "GuildUpdateHandler", size = 0x4F },

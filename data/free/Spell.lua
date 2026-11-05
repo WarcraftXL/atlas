@@ -139,7 +139,7 @@ return {
     { at = 0x0080C5F0, name = "Spell_C_TargetTradeItem", size = 0x5E },
     { at = 0x0080C790, name = "Spell_C_BeginCast", size = 0x542 },
     { at = 0x0080CCE0, name = "Spell_C_CastSpell", size = 0xD52, conv = "cdecl", ret = "uint8_t", params = { "void* caster", "int32_t spell_id", "const void* item", "uint64_t target", "void* cast", "uint8_t confirmed" } },
-    { at = 0x0080DA80, name = "Spell_C_ClickSpell", size = 0x141 },
+    { at = 0x0080DA80, name = "Spell_C_ClickSpell", size = 0x141, conv = "cdecl", ret = "void", params = { "int32_t spell_id", "const void* item", "uint64_t target" } },
     { at = 0x0080DBD0, name = "Spell_C_TargetUnitByGuid", size = 0x2E },
     { at = 0x0080DCF0, name = "Spell_C_HandleItemDrop", size = 0xDD },
     { at = 0x0080DDD0, name = "Spell_C_Idle", size = 0x8B },
