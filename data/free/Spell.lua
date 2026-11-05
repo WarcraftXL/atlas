@@ -48,7 +48,7 @@ return {
     { at = 0x007FEF60, name = "Spell_C_ModifyCategoryRecovery", size = 0x101 },
     { at = 0x007FF070, name = "Spell_C_GetSpellLevel", size = 0x85 },
     { at = 0x007FF100, name = "Spell_C_GetPowerCostPerSecond", size = 0x7E },
-    { at = 0x007FF480, name = "Spell_C_GetMinMaxRange", size = 0x2E6 },
+    { at = 0x007FF480, name = "Spell_C_GetMinMaxRange", size = 0x2E6, conv = "cdecl", ret = "void", params = { "void* caster", "const void* spell", "float* min_range", "float* max_range", "int friendly", "void* target" } },
     { at = 0x007FF770, name = "Spell_C_GetMinMaxPoints", size = 0x2C0 },
     { at = 0x007FFA30, name = "Spell_C_GetSpellReagentUses", size = 0x8F },
     { at = 0x007FFC40, name = "Spell_C_TargetImpliedTarget", size = 0x11E },
