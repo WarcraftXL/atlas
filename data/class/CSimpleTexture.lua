@@ -50,4 +50,13 @@ return {
     { at = 0x00B4793C, name = "CSimpleTexture::s_objectType" },
     { at = 0x00B4794C, name = "CSimpleTexture::s_allocator" },
   },
+  structs = {
+    { name = "CSimpleTexture", size = 0x164,
+      fields = {
+        { off = 0xD4, name = "m_texture" },
+        { off = 0x140, name = "m_texCoords" },
+        { off = 0x160, name = "m_textureFlags" },
+      },
+    },
+  },
 }
