@@ -18,6 +18,11 @@ return {
   structs = {
     { name = "SpellRec", size = 0x2A8,
       fields = {
+        { off = 0x0, name = "m_id", type = "i32", size = 0x4 },
+        { off = 0x10, name = "m_attributes", type = "u32", size = 0x4, witness = 0x007FF480 },
+        { off = 0xB8, name = "m_rangeIndex", type = "i32", size = 0x4, witness = 0x007FF3C0 },
+        { off = 0x110, name = "m_equippedItemClass", type = "i32", size = 0x4, witness = 0x008093D0 },
+        { off = 0x114, name = "m_equippedItemSubclass", type = "i32", size = 0x4, witness = 0x008093D0 },
         { off = 0x220, name = "m_name" },
         { off = 0x224, name = "m_nameSubtext" },
         { off = 0x228, name = "m_description" },
