@@ -4,7 +4,7 @@ return {
     { at = 0x004FD200, name = "ItemStats_C::GetName", size = 0x20 },
     { at = 0x00668020, name = "ItemStats_C::~ItemStats_C", size = 0x50 },
     { at = 0x00668860, name = "ItemStats_C::~ItemStats_C", size = 0x2B },
-    { at = 0x0098D910, name = "ItemStats_C::Unpack", size = 0x49A },
+    { at = 0x0098D910, name = "ItemStats_C::Unpack", size = 0x49A, conv = "thiscall", ret = "void", params = { "void* self", "void* msg" } },
     { at = 0x0098DDB0, name = "ItemStats_C::Pack", size = 0x43A },
   },
   structs = {

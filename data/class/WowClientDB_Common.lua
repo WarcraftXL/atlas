@@ -93,7 +93,7 @@ return {
     { at = 0x00643A90, name = "WowClientDB_Common<HolidayDescriptionsRec>::Load", size = 0x24D },
     { at = 0x00643CE0, name = "WowClientDB_Common<HolidayNamesRec>::Load", size = 0x24D },
     { at = 0x00643F30, name = "WowClientDB_Common<HolidaysRec>::Load", size = 0x252 },
-    { at = 0x00644190, name = "WowClientDB_Common<ItemRec>::Load", size = 0x24D },
+    { at = 0x00644190, name = "WowClientDB_Common<ItemRec>::Load", size = 0x24D, conv = "thiscall", ret = "void", params = { "void* self", "const char* file", "int32_t line" } },
     { at = 0x006443E0, name = "WowClientDB_Common<ItemBagFamilyRec>::Load", size = 0x24D },
     { at = 0x00644630, name = "WowClientDB_Common<ItemClassRec>::Load", size = 0x24D },
     { at = 0x00644880, name = "WowClientDB_Common<ItemCondExtCostsRec>::Load", size = 0x24D },
