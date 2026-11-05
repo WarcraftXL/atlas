@@ -2230,7 +2230,7 @@ return {
     { at = 0x0060A490, name = "Script_GetPlayerFacing", size = 0x7A },
     { at = 0x0060A510, name = "Script_FillLocalizedClassList", size = 0xBE },
     { at = 0x0060A630, name = "Script_GetGUIDFromString", size = 0x462 },
-    { at = 0x0060ABF0, name = "Script_GetGUIDFromToken", size = 0x461 },
+    { at = 0x0060ABF0, name = "Script_GetGUIDFromToken", size = 0x461, conv = "cdecl", ret = "bool", params = { "const char* token", "uint64_t* guid", "bool default_to_target" } },
     { at = 0x0060B0B0, name = "Script_GetTokenFromGUID", size = 0x361 },
     { at = 0x0060B420, name = "Script_GetAuraTokenFromGUID", size = 0x74D },
     { at = 0x0060BB70, name = "Script_GetTokenIDsFromGUID", size = 0x396 },
