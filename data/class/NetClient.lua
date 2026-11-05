@@ -41,4 +41,15 @@ return {
   globals = {
     { at = 0x00C5D654, name = "NetClient::s_clientCount" },
   },
+  structs = {
+    { name = "NetClient", size = 0x2EE0,
+      fields = {
+        { off = 0x534, name = "m_netState", type = "u32", size = 0x4, witness = 0x00632510 },
+        { off = 0x538, name = "m_suspended", type = "u8", size = 0x1, witness = 0x00632B50 },
+        { off = 0x53C, name = "m_handlers", type = "ptr[1311]", size = 0x147C, witness = 0x00631FA0 },
+        { off = 0x19B8, name = "m_handlerParams", type = "ptr[1311]", size = 0x147C, witness = 0x00631FA0 },
+        { off = 0x2E38, name = "m_serverConnection", type = "ptr", size = 0x4, witness = 0x00632B50 },
+      },
+    },
+  },
 }

@@ -16,6 +16,7 @@ return {
     { at = 0x004E222A, name = "CCharacterCreation::SetSelectedRace@preferenceBaseSites7", fn = 0x004E20B0, bytes = "D0 B0 B6 00" },
     { at = 0x004FB074, name = "CGWorldFrame::RenderWorld@worldRenderEpilogueAnchor", fn = 0x004FAF90, bytes = "5E" },
     { at = 0x0052AEB4, name = "CGGameUI::InitializeFrameXML@signatureStatusJumpTable", fn = 0x0052A980, bytes = "E5 AB" },
+    { at = 0x0063200D, name = "NetClient::ProcessMessage@handlerCountImm", fn = 0x00631FE0, bytes = "1F 05 00 00" },
     { at = 0x00634E2B, name = "ClientDBInitialize@loadDispatchSlot", fn = 0x00634E00, bytes = "B0 48 63 00" },
     { at = 0x00650A6E, name = "WowClientDB_Common<SpellRec>::Load@fileColumnsCmpSlot", fn = 0x00650940, bytes = "EA 00 00 00" },
     { at = 0x00650A75, name = "WowClientDB_Common<SpellRec>::Load@fileColumnsExpectedSlot", fn = 0x00650940, bytes = "EA 00 00 00" },
