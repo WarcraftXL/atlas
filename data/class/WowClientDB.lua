@@ -465,6 +465,17 @@ return {
     { at = 0x007ECAE0, name = "WowClientDB<LightRec>::~WowClientDB", size = 0x47 },
   },
   structs = {
+    { name = "WowClientDB<ItemRec>", size = 0x24,
+      fields = {
+        { off = 0x4, name = "m_loaded" },
+        { off = 0x8, name = "m_numRecords", witness = 0x0065C760 },
+        { off = 0xC, name = "m_maxID", witness = 0x0065C760 },
+        { off = 0x10, name = "m_minID" },
+        { off = 0x14, name = "m_strings" },
+        { off = 0x1C, name = "m_records", witness = 0x0065C760 },
+        { off = 0x20, name = "m_recordsById" },
+      },
+    },
     { name = "WowClientDB<SpellRec>", size = 0x24,
       fields = {
         { off = 0x4, name = "m_loaded" },

@@ -233,4 +233,18 @@ return {
     { at = 0x00680C60, name = "DBCache<NameCache, uint64_t, CHashKeyGUID>::AddItem", size = 0x106 },
     { at = 0x00680D70, name = "DBCache<T, TKey, THashKey>::Load", size = 0x320 },
   },
+  structs = {
+    { name = "DBCache<ItemStats_C, int, HASHKEY_INT>::DBCACHEHASH", size = 0x23C,
+      fields = {
+        { off = 0x0, name = "m_hashval", type = "u32", size = 0x4 },
+        { off = 0x18, name = "m_record", type = "rec:ItemStats_C", size = 0x204, witness = 0x0067CBD0 },
+        { off = 0x21C, name = "m_id", type = "i32", size = 0x4, witness = 0x0067CBD0 },
+        { off = 0x220, name = "m_loaded", type = "u8", size = 0x1, witness = 0x0067CBD0 },
+        { off = 0x224, name = "m_callbacks", type = "bytes", size = 0xC, witness = 0x0067CBD0 },
+        { off = 0x230, name = "m_noSave", type = "u8", size = 0x1, witness = 0x0066A980 },
+        { off = 0x231, name = "m_dispatching", type = "u8", size = 0x1, witness = 0x0067CBD0 },
+        { off = 0x232, name = "m_invalidatePending", type = "u8", size = 0x1, witness = 0x0067CBD0 },
+      },
+    },
+  },
 }
