@@ -14,7 +14,7 @@ return {
     { at = 0x00487B00, name = "CSimpleRegion::SetVertexGradient", size = 0xE2 },
     { at = 0x00487BF0, name = "CSimpleRegion::HideThis", size = 0x49 },
     { at = 0x00487C40, name = "CSimpleRegion::ShowThis", size = 0x59 },
-    { at = 0x00487CA0, name = "CSimpleRegion::OnRegionChanged", size = 0x1F },
+    { at = 0x00487CA0, name = "CSimpleRegion::OnRegionChanged", size = 0x1F, conv = "thiscall", ret = "void", params = { "void* region" } },
     { at = 0x00487CC0, name = "CSimpleRegion::NotifyDelayedLoad", size = 0x19 },
     { at = 0x00487CE0, name = "CSimpleRegion::AddAnimAlpha", size = 0x86 },
     { at = 0x00487D70, name = "CSimpleRegion::OnColorChanged", size = 0x152 },
