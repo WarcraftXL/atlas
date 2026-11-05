@@ -1,10 +1,14 @@
--- ComSat in Wow.exe 3.3.5a (build 12340, x86).
+-- ComSat and Comsat in Wow.exe 3.3.5a (build 12340, x86).
 return {
   functions = {
     { at = 0x00437720, name = "ComSat::Sound::Manager::IsRemoteTalkerTalkingInSession", size = 0x5 },
     { at = 0x0047ADD0, name = "ComSat::Sound::CODECIPMR6000::ApplyVoiceEffects", size = 0x3, aka = { "CScriptRegion::AddAnimRotation", "CScriptRegion::AddAnimScale", "CScriptRegion::AnimActivated", "CCharacterComponent::UpdateItemHL", "CCharacterComponent::UpdateItemHU", "ComSatClientCallback::NotifyLocalTalkerVoiceLevel", "CGGameObject_C_TypeBase::ShouldRender", "BattlenetApplication::WCMessageReady" } },
     { at = 0x00635DD0, name = "ComSat::Sound::IOCallback::~IOCallback", size = 0x28, aka = { "SteelseriesMouse::~SteelseriesMouse", "IDatabase<T>::~IDatabase" } },
     { at = 0x007DC350, name = "ComSat::Interface::Callback::~Callback", size = 0x28 },
+    { at = 0x007DE2B0, name = "Comsat::VoiceStop", size = 0x5E },
+    { at = 0x007DE310, name = "Comsat::VoicePlateStop", size = 0x12C },
+    { at = 0x007DF580, name = "Comsat::VoiceStart", size = 0x67 },
+    { at = 0x007DF5F0, name = "Comsat::VoicePlateStart", size = 0xF2 },
     { at = 0x0087F900, name = "ComSat::Interface::~Interface", size = 0x22 },
     { at = 0x0087F930, name = "ComSat::Sound::Manager::Callback::~Callback", size = 0x22 },
     { at = 0x0087F960, name = "ComSat::SessionCallback::~SessionCallback", size = 0x22 },
