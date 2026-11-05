@@ -39,6 +39,7 @@ return {
         { off = 0x14, name = "m_key.m_str" },
         { off = 0x1C, name = "m_flags" },
         { off = 0x28, name = "m_stringValue.m_str" },
+        { off = 0x30, name = "m_intValue", type = "i32", size = 0x4, witness = 0x006277F0 },
         { off = 0x40, name = "m_defaultValue.m_str" },
         { off = 0x58, name = "m_latchedValue.m_str" },
       },

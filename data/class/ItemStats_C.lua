@@ -15,6 +15,7 @@ return {
         { off = 0xC, name = "m_soundOverrideSubclass", type = "i32", size = 0x4, witness = 0x00758FD0 },
         { off = 0x10, name = "m_displayId", type = "u32", size = 0x4, witness = 0x00758E50 },
         { off = 0x14, name = "m_quality" },
+        { off = 0x18, name = "m_flags", type = "u32[2]", size = 0x8, witness = 0x006277F0 },
         { off = 0x24, name = "m_sellPrice" },
         { off = 0x28, name = "m_inventoryType" },
         { off = 0x34, name = "m_itemLevel" },
