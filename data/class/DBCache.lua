@@ -195,7 +195,7 @@ return {
     { at = 0x0067C3E0, name = "DBCache<T, TKey, THashKey>::GetRecord", size = 0x185 },
     { at = 0x0067C570, name = "DBCache<ItemNameCache_C, int, HASHKEY_INT>::AddItems", size = 0x1CF },
     { at = 0x0067C740, name = "DBCache<T, TKey, THashKey>::Load", size = 0x2EB },
-    { at = 0x0067CA30, name = "DBCache<ItemStats_C, int, HASHKEY_INT>::GetRecord", size = 0x19C },
+    { at = 0x0067CA30, name = "DBCache<ItemStats_C, int, HASHKEY_INT>::GetRecord", size = 0x19C, conv = "thiscall", ret = "void*", params = { "void* self", "int32_t key", "const void* guid", "void* callback", "void* param", "bool unique" } },
     { at = 0x0067CBD0, name = "DBCache<ItemStats_C, int, HASHKEY_INT>::AddItems", size = 0x1F4 },
     { at = 0x0067CDD0, name = "DBCache<ItemStats_C, int, HASHKEY_INT>::Load", size = 0x2F1, conv = "thiscall", ret = "void", params = { "void* self" } },
     { at = 0x0067D0D0, name = "DBCache<NPCText, int, HASHKEY_INT>::GetRecord", size = 0x19C },
