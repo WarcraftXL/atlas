@@ -103,6 +103,7 @@ return {
         { off = 0x10, name = "m_mapChunks[0]" },
         { off = 0x14, name = "m_mapChunks[1]" },
         { off = 0x18, name = "m_vec1" },
+        { off = 0x24, name = "m_sphere" },
         { off = 0x34, name = "m_layers" },
         { off = 0x84, name = "m_terrainBlendTexture" },
         { off = 0x8C, name = "m_chunkBuf" },
