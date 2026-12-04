@@ -60,6 +60,7 @@ local function field_line(f)
   local parts = { string.format("off = 0x%X", f.off), "name = " .. quote(f.name) }
   if f.type then parts[#parts + 1] = "type = " .. quote(f.type) end
   if f.size then parts[#parts + 1] = string.format("size = 0x%X", f.size) end
+  if f.bits then parts[#parts + 1] = string.format("bits = { %d, %d }", f.bits[1], f.bits[2]) end
   if f.witness then parts[#parts + 1] = string.format("witness = 0x%08X", f.witness) end
   return "{ " .. table.concat(parts, ", ") .. " },"
 end
@@ -123,6 +124,7 @@ function M.file(head, t)
         for i, f in ipairs(s.fields) do fields[i] = f end
         table.sort(fields, function(a, b)
           if a.off ~= b.off then return a.off < b.off end
+          if a.bits and b.bits and a.bits[1] ~= b.bits[1] then return a.bits[1] < b.bits[1] end
           return a.name < b.name
         end)
         for _, f in ipairs(fields) do out[#out + 1] = "        " .. field_line(f) end

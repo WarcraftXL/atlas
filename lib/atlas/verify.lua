@@ -12,7 +12,8 @@
 --                is a stub whose `ret` pops what its parameters fill; the constructor's code
 --                stores the vtable
 --   structs      the fields lie inside the size, in order, without overlapping; an embedded
---                struct's size is its own entry's; a field's witness function addresses it
+--                struct's size is its own entry's; a field's witness function addresses it; bit
+--                fields fit their integer, share no bit, and their witness masks their width
 --   inlined      the functions it is inlined into are entries
 --   call_sites   a five-byte call to the callee, inside the caller
 --   sites        a place inside a function (an instruction, or an operand inside one) whose
@@ -22,6 +23,7 @@
 --   update_fields every descriptor record, the dword counts, and the mirror lists the watch
 --                ranges come from
 
+local bit = require("bit")
 local x86 = require("atlas.x86")
 local conventions = require("atlas.conventions")
 local load = require("atlas.load")
@@ -433,14 +435,36 @@ function Verifier:check_structs()
     if not s.size or s.size <= 0 then problem("its size is not positive") end
     local last_off, last_end, last_name = -1, 0, nil
     local names = {}
+    local unit = nil -- the bit fields sharing the storage unit before this field: off, size, taken bits
     for _, f in ipairs(s.fields or {}) do
       if names[f.name] then problem("two fields named %s", f.name) end
       names[f.name] = true
       if f.off < last_off then problem("%s at 0x%X comes after %s at 0x%X", f.name, f.off, last_name, last_off) end
       if f.off >= s.size then problem("%s at 0x%X is past its size 0x%X", f.name, f.off, s.size) end
+      local shares = false
+      if f.bits then
+        local first, count = f.bits[1], f.bits[2]
+        local width = f.size and f.size * 8 or 0
+        if not (f.size and f.type and PRIMITIVE[f.type] and f.type:match("^[ui]%d+$")) then
+          problem("%s has bits but is not an integer field with its size", f.name)
+        elseif type(first) ~= "number" or type(count) ~= "number" or first < 0 or count < 1 or first + count > width then
+          problem("%s: bits { %s, %s } do not fit its %d bits", f.name, tostring(first), tostring(count), width)
+        else
+          local mask = (2 ^ count - 1) * 2 ^ first
+          if unit and unit.off == f.off and unit.size == f.size then
+            shares = true
+            if bit.band(unit.taken, mask) ~= 0 then problem("%s's bits overlap another field's in the same 0x%X bytes", f.name, f.size) end
+            unit.taken = bit.bor(unit.taken, mask)
+          else
+            unit = { off = f.off, size = f.size, taken = mask }
+          end
+        end
+      else
+        unit = nil
+      end
       if f.size then
         if f.off + f.size > s.size then problem("%s (0x%X bytes at 0x%X) runs past its size 0x%X", f.name, f.size, f.off, s.size) end
-        if f.off < last_end and not f.name:find("[%.%[]") then
+        if f.off < last_end and not shares and not f.name:find("[%.%[]") then
           problem("%s at 0x%X overlaps the field before it, which ends at 0x%X", f.name, f.off, last_end)
         end
         if f.type then
@@ -466,6 +490,18 @@ function Verifier:check_structs()
           end
         end
         if not hit then problem("no instruction of 0x%08X addresses %s at +0x%X", f.witness, f.name, f.off) end
+        if ok and f.bits and f.size then
+          local width = 2 ^ f.bits[2] - 1
+          local placed = width * 2 ^ f.bits[1]
+          local all = 2 ^ (f.size * 8) - 1
+          local masked = false
+          for _, i in ipairs(insns) do
+            local imm = i.mn == "and" and i.ops:match(", (0x%x+)$")
+            imm = imm and tonumber(imm) or (i.mn == "and" and tonumber(i.ops:match(", (%d+)$") or "")) or nil
+            if imm and (imm == width or imm == placed or imm == all - placed) then masked = true; break end
+          end
+          if not masked then problem("no `and` of 0x%08X masks %s's %d bits", f.witness, f.name, f.bits[2]) end
+        end
       end
     end
     self:record("structs", s._where, problems)

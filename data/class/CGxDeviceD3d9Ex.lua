@@ -55,7 +55,7 @@ return {
     { at = 0x006A1950, name = "CGxDeviceD3d9Ex::DeviceReadDepths", size = 0x74, aka = { "CGxDeviceD3d::DeviceReadDepths" }, conv = "thiscall", ret = "void", params = { "void* self", "void* a0", "void* a1" } },
     { at = 0x006A19D0, name = "CGxDeviceD3d9Ex::~CGxDeviceD3d9Ex", size = 0xB6 },
     { at = 0x006A1A90, name = "CGxDeviceD3d9Ex::CGxDeviceD3d9Ex", size = 0x194, conv = "thiscall", ret = "void", params = { "void* self" } },
-    { at = 0x006A1C30, name = "CGxDeviceD3d9Ex::~CGxDeviceD3d9Ex", size = 0x2B },
+    { at = 0x006A1C30, name = "CGxDeviceD3d9Ex::~CGxDeviceD3d9Ex", size = 0x2B, conv = "thiscall", ret = "void*", params = { "void* self", "uint32_t flags" } },
     { at = 0x006A1C60, name = "CGxDeviceD3d9Ex::IReleaseD3dPools", size = 0x7C, aka = { "CGxDeviceD3d::IReleaseD3dPools" } },
     { at = 0x006A1CE0, name = "CGxDeviceD3d9Ex::IReleaseD3dResources", size = 0xD3 },
     { at = 0x006A1DC0, name = "CGxDeviceD3d9Ex::DeviceWM", size = 0x174, conv = "thiscall", ret = "int32_t", params = { "void* self", "uint32_t a0", "uint32_t a1", "uint32_t a2" } },

@@ -114,7 +114,8 @@ A function has `conv` only when its signature has been established; the others a
 object), and `slots`: `{ index, name, address }`, with `ret` and `params` for a slot whose function has no entry
 (an empty body). **structs**: `name`, `size`, `fields`: `{ off, name, type, size, witness }`, where `type`
 is `u8`...`u64`, `i8`...`i64`, `f32`, `ptr`, `rec:<Struct>` for an embedded struct, `tmpl:<Template>`, `bytes`, or
-an array of one (`u32[4]`), and `witness` a function whose code addresses the field.
+an array of one (`u32[4]`), `bits` (`{ first, count }`) for a bit field of an integer field, which shares its
+bytes with the bit fields beside it, and `witness` a function whose code addresses the field.
 
 **sites**: `at`, `name` (`Function@what`), `fn` (the function holding it) and `bytes`, the bytes found there, in
 hex: an instruction, or the operand inside one a patch rewrites.
@@ -149,7 +150,8 @@ the linker folded together) carries one as `name` and the others in `aka`.
   pops what its parameters fill; a slot's function is `thiscall`; the factory, or a function it calls or jumps to,
   stores the vtable.
 - **structs**: fields in order, inside the size, not overlapping; an array's or embedded struct's size matches its
-  type; an embedded struct has its own entry; a field's witness function addresses it at its offset.
+  type; an embedded struct has its own entry; a field's witness function addresses it at its offset. Bit fields fit
+  their integer, do not share a bit, and their witness masks their width with an `and`.
 - **client_dbs**: the global is loaded by `mov ecx, <global>`; the `.dbc` name is a string that a
   `GetFilename` (`mov eax, <string>; ret`) answers; a function calling that getter compares the declared row size.
 - **update_fields**: every field matches its descriptor record in `Wow.exe` (name, index, size, type, flags); the

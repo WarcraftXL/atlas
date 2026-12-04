@@ -366,6 +366,13 @@ if binary and binary ~= "" and io.open(binary, "rb") then
     'name = "OBJECT_FIELD_TYPE", index = 0x2, size = 1, type = 1, value = "u32", flags = 0x1',
     'name = "OBJECT_FIELD_TYPE", index = 0x2, size = 1, type = 1, value = "u32", flags = 0x2',
     "flags 0x1, the entry 0x2")
+  mutated("the real atlas: a bit field over another's bits", "class/CGxTexFlags.lua",
+    'name = "m_wrapV", type = "u32", size = 0x4, bits = { 4, 1 }', 'name = "m_wrapV", type = "u32", size = 0x4, bits = { 3, 1 }',
+    "m_wrapV's bits overlap another field's")
+  mutated("the real atlas: a bit field past its integer", "class/CGxTexFlags.lua",
+    'bits = { 15, 1 }', 'bits = { 31, 2 }', "do not fit its 32 bits")
+  mutated("the real atlas: a bit field width its witness does not mask", "class/CGxTexFlags.lua",
+    'bits = { 9, 5 }', 'bits = { 9, 4 }', "masks m_maxAnisotropy's 4 bits")
 else
   print("skip the real atlas half: $WXL_WOW_EXE names no Wow.exe")
 end
