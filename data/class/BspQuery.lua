@@ -1,7 +1,7 @@
 -- BspQuery in Wow.exe 3.3.5a (build 12340, x86).
 return {
   functions = {
-    { at = 0x007C7610, name = "BspQuery::~BspQuery", size = 0x41 },
+    { at = 0x007C7610, name = "BspQuery::~BspQuery", size = 0x41, conv = "thiscall", ret = "void", params = { "void* self" } },
   },
   globals = {
     { at = 0x00D25BF8, name = "BspQuery::testFaces" },
