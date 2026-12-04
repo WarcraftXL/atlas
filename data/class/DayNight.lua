@@ -141,6 +141,7 @@ return {
         { off = 0x144, name = "m_bands.m_waterDeepAlpha" },
         { off = 0x148, name = "m_bands.m_oceanShallowAlpha" },
         { off = 0x14C, name = "m_bands.m_oceanDeepAlpha" },
+        { off = 0x170, name = "m_light0.m_dir" },
       },
     },
   },
