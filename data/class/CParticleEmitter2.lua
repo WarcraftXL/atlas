@@ -46,7 +46,7 @@ return {
     { at = 0x0097BA30, name = "CParticleEmitter2::GetNumParticleModels", size = 0x37, conv = "thiscall", ret = "uint32_t", params = { "void* self" } },
     { at = 0x0097BA70, name = "CParticleEmitter2::GetParticleModelInternal", size = 0x62, conv = "thiscall", ret = "void*", params = { "void* self", "void* arg1" } },
     { at = 0x0097BAE0, name = "CParticleEmitter2::GetNumBatches", size = 0x4F },
-    { at = 0x0097BB30, name = "CParticleEmitter2::GetNumPrimitives", size = 0x4F },
+    { at = 0x0097BB30, name = "CParticleEmitter2::GetNumPrimitives", size = 0x4F, conv = "thiscall", ret = "uint32_t", params = { "void* self" } },
     { at = 0x0097BCC0, name = "CParticleEmitter2::~CParticleEmitter2", size = 0xBD },
     { at = 0x0097BD80, name = "CParticleEmitter2::SetEmissionRate", size = 0x29 },
     { at = 0x0097BDB0, name = "CParticleEmitter2::MoveParticle", size = 0xC3 },

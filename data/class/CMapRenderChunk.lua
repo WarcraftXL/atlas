@@ -47,7 +47,7 @@ return {
     { at = 0x007B9D60, name = "CMapRenderChunk::~CMapRenderChunk", size = 0x7F, conv = "thiscall", ret = "void", params = { "void* self" } },
     { at = 0x007B9DE0, name = "CMapRenderChunk::AllocLayerTexture", size = 0xFB, conv = "thiscall", ret = "void", params = { "void* self", "uint32_t arg1" } },
     { at = 0x007B9EE0, name = "CMapRenderChunk::AllocShadowTexture", size = 0xA5, conv = "thiscall", ret = "void", params = { "void* self" } },
-    { at = 0x007B9F90, name = "CMapRenderChunk::AllocShaderTexture", size = 0xB6, conv = "fastcall", ret = "void", params = { "void* self", "uint32_t arg1" } },
+    { at = 0x007B9F90, name = "CMapRenderChunk::AllocShaderTexture", size = 0xB6, conv = "thiscall", ret = "void", params = { "void* self" } },
     { at = 0x007BA050, name = "CMapRenderChunk::AllocLayerTextures", size = 0x90, conv = "thiscall", ret = "void", params = { "void* self" } },
     { at = 0x007BA340, name = "CMapRenderChunk::Initialize", size = 0x87, conv = "cdecl", ret = "void", params = {} },
     { at = 0x007BA3D0, name = "CMapRenderChunk::DestroyBufs", size = 0x1D0 },
