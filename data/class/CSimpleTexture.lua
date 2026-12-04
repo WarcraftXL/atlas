@@ -1,12 +1,12 @@
 -- CSimpleTexture in Wow.exe 3.3.5a (build 12340, x86).
 return {
   functions = {
-    { at = 0x00481520, name = "CSimpleTexture::SetTexture", size = 0x64 },
-    { at = 0x00481590, name = "CSimpleTexture::SetTexture", size = 0x42 },
+    { at = 0x00481520, name = "CSimpleTexture::SetTexture", size = 0x64, conv = "thiscall", ret = "int", params = { "void* object", "void* texture" } },
+    { at = 0x00481590, name = "CSimpleTexture::SetTexture", size = 0x42, conv = "thiscall", ret = "int", params = { "void* object", "const void* color" } },
     { at = 0x004815E0, name = "CSimpleTexture::GetTexture", size = 0x3C },
     { at = 0x00481620, name = "CSimpleTexture::SetBlendMode", size = 0x1D },
     { at = 0x00481640, name = "CSimpleTexture::SetTexCoord", size = 0x51, conv = "thiscall", ret = "void", params = { "void* object", "const float* corners" } },
-    { at = 0x004816A0, name = "CSimpleTexture::GetTexCoord", size = 0x51 },
+    { at = 0x004816A0, name = "CSimpleTexture::GetTexCoord", size = 0x51, conv = "thiscall", ret = "void", params = { "void* object", "float* corners" } },
     { at = 0x00481700, name = "CSimpleTexture::SetShader", size = 0x1D },
     { at = 0x00481720, name = "CSimpleTexture::GetGxTex", size = 0x1B },
     { at = 0x00481740, name = "CSimpleTexture::AddAnimTranslation", size = 0x25 },
@@ -36,7 +36,7 @@ return {
     { at = 0x00485140, name = "CSimpleTexture::Draw", size = 0x19 },
     { at = 0x004859E0, name = "CSimpleTexture::SetTexture", size = 0x10E, conv = "thiscall", ret = "int", params = { "void* object", "const char* file", "int horiz_tile", "int vert_tile", "int filter_mode", "int image_mode" } },
     { at = 0x00485F40, name = "CSimpleTexture::LoadXML", size = 0xBD1, conv = "thiscall", ret = "void", params = { "void* region", "void* node", "void* status" } },
-    { at = 0x0048BC20, name = "CSimpleTexture::RegisterScriptMethods", size = 0x20 },
+    { at = 0x0048BC20, name = "CSimpleTexture::RegisterScriptMethods", size = 0x20, conv = "cdecl", ret = "void", params = { "void* state" } },
     { at = 0x0048BC40, name = "CSimpleTexture::DestroyScriptMetaTable", size = 0x25 },
     { at = 0x0048CD00, name = "CSimpleTexture::CreateScriptMetaTable", size = 0x19 },
   },
@@ -49,5 +49,14 @@ return {
     { at = 0x00B47934, name = "CSimpleTexture::s_imageModePixelShaders" },
     { at = 0x00B4793C, name = "CSimpleTexture::s_objectType" },
     { at = 0x00B4794C, name = "CSimpleTexture::s_allocator" },
+  },
+  structs = {
+    { name = "CSimpleTexture", size = 0x164,
+      fields = {
+        { off = 0xD4, name = "m_texture" },
+        { off = 0x140, name = "m_texCoords" },
+        { off = 0x160, name = "m_textureFlags" },
+      },
+    },
   },
 }

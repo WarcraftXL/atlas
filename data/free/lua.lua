@@ -41,7 +41,7 @@ return {
     { at = 0x0084E350, name = "lua_pushstring", size = 0x4C, conv = "cdecl", ret = "void", params = { "void* state", "const char* value" } },
     { at = 0x0084E3A0, name = "lua_pushvfstring", size = 0x2F },
     { at = 0x0084E3D0, name = "lua_pushfstring", size = 0x2F },
-    { at = 0x0084E400, name = "lua_pushcclosure", size = 0xC9 },
+    { at = 0x0084E400, name = "lua_pushcclosure", size = 0xC9, conv = "cdecl", ret = "void", params = { "void* state", "void* fn", "int upvalues" } },
     { at = 0x0084E4D0, name = "lua_pushboolean", size = 0x29, conv = "cdecl", ret = "void", params = { "void* state", "int value" } },
     { at = 0x0084E500, name = "lua_pushlightuserdata", size = 0x24 },
     { at = 0x0084E530, name = "lua_pushthread", size = 0x2E },

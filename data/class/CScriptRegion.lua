@@ -1,7 +1,7 @@
 -- CScriptRegion in Wow.exe 3.3.5a (build 12340, x86).
 return {
   functions = {
-    { at = 0x00482B40, name = "CScriptRegion::GetScriptObjectParent", size = 0x7 },
+    { at = 0x00482B40, name = "CScriptRegion::GetScriptObjectParent", size = 0x7, conv = "thiscall", ret = "void*", params = { "void* object" } },
     { at = 0x00482B50, name = "CScriptRegion::IsA", size = 0x25 },
     { at = 0x00482B80, name = "CScriptRegion::IsA", size = 0x43 },
     { at = 0x004881C0, name = "CScriptRegion::GetObjectTypeName", size = 0x6 },
