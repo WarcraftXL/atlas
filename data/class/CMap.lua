@@ -258,6 +258,8 @@ return {
     { at = 0x00D2542C, name = "CMap::mapObjDefHeap" },
     { at = 0x00D25430, name = "CMap::chunkLiquidHeap" },
     { at = 0x00D25434, name = "CMap::mapObjDefHash" },
+    { at = 0x00D25438, name = "CMap::mapObjDefFullListLinkOffset" },
+    { at = 0x00D25440, name = "CMap::mapObjDefFullListHead" },
     { at = 0x00D2545C, name = "CMap::doodadDefHash" },
   },
 }

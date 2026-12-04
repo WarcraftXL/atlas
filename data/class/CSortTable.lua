@@ -5,4 +5,11 @@ return {
     { at = 0x00794250, name = "CSortTable::Clear", size = 0x266 },
     { at = 0x0079A320, name = "CSortTable::CSortTable", size = 0x1A2 },
   },
+  structs = {
+    { name = "CSortTable", size = 0x208C,
+      fields = {
+        { off = 0x2080, name = "visLowDetailMapObjDefList", type = "tmpl:TSExplicitList<CMapObjDef,268>", size = 0xC, witness = 0x0079A320 },
+      },
+    },
+  },
 }

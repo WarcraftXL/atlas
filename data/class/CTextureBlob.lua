@@ -13,4 +13,16 @@ return {
     { at = 0x004C1030, name = "CTextureBlob::RebuildHashTable", size = 0x86 },
     { at = 0x004C10C0, name = "CTextureBlob::Unload", size = 0x79 },
   },
+  structs = {
+    { name = "CTextureBlob", size = 0x120,
+      fields = {
+        { off = 0x0, name = "m_filename", type = "i8[260]", size = 0x104, witness = 0x004BFF30 },
+        { off = 0x104, name = "m_fileData", type = "ptr", size = 0x4, witness = 0x004C0F50 },
+        { off = 0x108, name = "m_textures", type = "ptr", size = 0x4, witness = 0x004C0F50 },
+        { off = 0x10C, name = "m_textureCount", type = "u32", size = 0x4, witness = 0x004C0F50 },
+        { off = 0x110, name = "m_names", type = "ptr", size = 0x4, witness = 0x004C0F50 },
+        { off = 0x114, name = "m_levelData", type = "ptr", size = 0x4, witness = 0x004C0F50 },
+      },
+    },
+  },
 }

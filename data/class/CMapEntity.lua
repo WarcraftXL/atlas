@@ -18,4 +18,12 @@ return {
     { at = 0x007A1B10, name = "CMapEntity::QueryLiquidSounds", size = 0xA3 },
     { at = 0x007A1E90, name = "CMapEntity::Tick", size = 0x1D4 },
   },
+  structs = {
+    { name = "CMapEntity", size = 0xD0,
+      fields = {
+        { off = 0x7C, name = "m_staticFlags", type = "u32", size = 0x4, witness = 0x0077F1E0 },
+        { off = 0xBC, name = "m_liquidType", type = "u16", size = 0x2, witness = 0x0077F1E0 },
+      },
+    },
+  },
 }

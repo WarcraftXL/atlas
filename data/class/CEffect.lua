@@ -48,4 +48,11 @@ return {
     { at = 0x006FA450, name = "CEffect::CleanUpStaticLists", size = 0x160 },
     { at = 0x006FA5B0, name = "CEffect::AddLootEffect", size = 0xDB },
   },
+  structs = {
+    { name = "CEffect", size = 0x110,
+      fields = {
+        { off = 0xF4, name = "m_refCount", type = "i32", size = 0x4, witness = 0x006FA390 },
+      },
+    },
+  },
 }

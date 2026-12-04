@@ -150,6 +150,8 @@ return {
     { at = 0x00D411A0, name = "CM2Model::s_collisionPositions" },
     { at = 0x00D411B0, name = "CM2Model::s_collisionCodes" },
     { at = 0x00D411C0, name = "CM2Model::s_sequenceCallbacks" },
+    { at = 0x00D411D0, name = "CM2Model::s_textureTransformPivot" },
+    { at = 0x00D411DC, name = "CM2Model::s_textureTransformPivotGuard" },
     { at = 0x00D411E0, name = "CM2Model::s_emitterRotation" },
     { at = 0x00D41220, name = "CM2Model::s_emitterRotationBuilt" },
     { at = 0x00D41224, name = "CM2Model::s_ribbonTextureTypes" },
