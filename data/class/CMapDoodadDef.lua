@@ -23,6 +23,7 @@ return {
         { off = 0x38, name = "m_sphere.c.x" },
         { off = 0x3C, name = "m_sphere.c.y" },
         { off = 0x40, name = "m_sphere.c.z" },
+        { off = 0x44, name = "m_sphere.r" },
         { off = 0x48, name = "m_bbox.b.x" },
         { off = 0x4C, name = "m_bbox.b.y" },
         { off = 0x50, name = "m_bbox.b.z" },

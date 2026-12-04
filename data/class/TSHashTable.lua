@@ -1188,5 +1188,11 @@ return {
         { off = 0xC, name = "m_fulllist.m_terminator.m_next" },
       },
     },
+    { name = "TSHashTable<CMapObjDef, HASHKEY_NONE>", size = 0x28,
+      fields = {
+        { off = 0x4, name = "m_fulllist.m_linkoffset" },
+        { off = 0xC, name = "m_fulllist.m_terminator.m_next" },
+      },
+    },
   },
 }

@@ -139,6 +139,8 @@ return {
     { at = 0x00CD8FB0, name = "CWorldScene::viewPort" },
     { at = 0x00CD8FC8, name = "CWorldScene::s_viewProjW" },
     { at = 0x00CD9048, name = "CWorldScene::sortTable" },
+    { at = 0x00CDAF48, name = "CWorldScene::s_exteriorMapObjDefGroups" },
+    { at = 0x00CDB080, name = "CWorldScene::s_sortedMapObjDefGroups" },
     { at = 0x00CDB0D4, name = "CWorldScene::s_viewerMapObjGroups" },
     { at = 0x00CDB0E4, name = "CWorldScene::s_viewerMovedMapObjGroups" },
     { at = 0x00CDB0F4, name = "CWorldScene::s_frustumChunkRect" },

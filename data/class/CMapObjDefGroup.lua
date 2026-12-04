@@ -16,6 +16,7 @@ return {
     { name = "CMapObjDefGroup", size = 0xC0,
       fields = {
         { off = 0x20, name = "m_parentLinkList.m_terminator.m_next" },
+        { off = 0x24, name = "m_bbox", type = "rec:CAaBox", size = 0x18 },
         { off = 0x50, name = "m_groupNum" },
       },
     },

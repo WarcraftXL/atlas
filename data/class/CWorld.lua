@@ -24,7 +24,7 @@ return {
   },
   globals = {
     { at = 0x00ADEEB8, name = "CWorld::detailDoodadDist" },
-    { at = 0x00ADEEE4, name = "CWorld::s_unk_ADEEE4" },
+    { at = 0x00ADEEE4, name = "CWorld::s_viewportMaxZ" },
     { at = 0x00ADF7F0, name = "CWorld::s_waterRipples" },
     { at = 0x00CB753C, name = "CWorld::bShowSimpleDoodads" },
     { at = 0x00CD7540, name = "CWorld::bLoadSimpleDoodads" },

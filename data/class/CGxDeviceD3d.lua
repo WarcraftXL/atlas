@@ -1,4 +1,9 @@
 -- CGxDeviceD3d in Wow.exe 3.3.5a (build 12340, x86).
+-- m_deviceStates caches one dword per EDeviceState; DsSet writes to the device only when the
+-- value differs from the cached one. Each per-sampler state is a run of 16 dwords, one per
+-- sampler: the field m_deviceStates[Ds_TssMagFilter0] is sampler 0's entry, and sampler n's
+-- is 4 * n bytes after it. The constructor fills the cache with 0xFF bytes, so 0xFFFFFFFF
+-- means the device's value is unknown and the next DsSet always writes it.
 return {
   functions = {
     { at = 0x0068E250, name = "CGxDeviceD3d::ISetPresentParms", size = 0x1F8 },
@@ -193,7 +198,13 @@ return {
         { off = 0x3B64, name = "m_d3dVertexStreamBuf", size = 0x20 },
         { off = 0x3B84, name = "m_d3dVertexStreamOfs" },
         { off = 0x3BA4, name = "m_d3dVertexStreamStride" },
-        { off = 0x3BC4, name = "m_deviceStates", size = 0x2D8 },
+        { off = 0x3BC4, name = "m_deviceStates", type = "u32[182]", size = 0x2D8 },
+        { off = 0x3BCC, name = "m_deviceStates[Ds_TssMagFilter0]" },
+        { off = 0x3C0C, name = "m_deviceStates[Ds_TssMinFilter0]" },
+        { off = 0x3C4C, name = "m_deviceStates[Ds_TssMipFilter0]" },
+        { off = 0x3C8C, name = "m_deviceStates[Ds_TssWrapU0]" },
+        { off = 0x3CCC, name = "m_deviceStates[Ds_TssWrapV0]" },
+        { off = 0x3D2C, name = "m_deviceStates[Ds_TssMaxAnisotropy0]" },
       },
     },
   },

@@ -11,4 +11,7 @@ return {
     { at = 0x0047C500, name = "CStatus::~CStatus", size = 0x5E },
     { at = 0x0055F830, name = "CStatus::~CStatus", size = 0x2B },
   },
+  globals = {
+    { at = 0x009E2F6C, name = "CStatus::vftable" },
+  },
 }
