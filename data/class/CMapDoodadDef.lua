@@ -5,7 +5,7 @@ return {
     { at = 0x007B55E0, name = "CMapDoodadDef::ExtendChunkBounds", size = 0x42 },
     { at = 0x007BDA70, name = "CMapDoodadDef::CreateModel", size = 0x9D, conv = "cdecl", ret = "void", params = { "const char* arg1", "void* arg2", "int32_t arg3", "int32_t arg4" } },
     { at = 0x007BDB10, name = "CMapDoodadDef::UpdateBounds", size = 0x25F },
-    { at = 0x007C1150, name = "CMapDoodadDef::SelectLights", size = 0x221 },
+    { at = 0x007C1150, name = "CMapDoodadDef::SelectLights", size = 0x221, conv = "thiscall", ret = "void", params = { "void* self", "void* lighting" } },
     { at = 0x007C1380, name = "CMapDoodadDef::UpdateMatrixOnly", size = 0x26D },
     { at = 0x007C1C40, name = "CMapDoodadDef::QueryInteriorLighting", size = 0x178 },
     { at = 0x007C21E0, name = "CMapDoodadDef::CMapDoodadDef", size = 0x16A },
