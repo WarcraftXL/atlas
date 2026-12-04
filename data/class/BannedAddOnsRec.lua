@@ -2,6 +2,6 @@
 return {
   functions = {
     { at = 0x008AA130, name = "BannedAddOnsRec::GetFilename", size = 0x6 },
-    { at = 0x008AFED0, name = "BannedAddOnsRec::Read", size = 0xAA },
+    { at = 0x008AFED0, name = "BannedAddOnsRec::Read", size = 0xAA, aka = { "GroundEffectTextureRec::Read" } },
   },
 }

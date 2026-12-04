@@ -2,6 +2,6 @@
 return {
   functions = {
     { at = 0x008AA0F0, name = "AttackAnimKitsRec::GetFilename", size = 0x6 },
-    { at = 0x008B8BA0, name = "AttackAnimKitsRec::Read", size = 0xAA },
+    { at = 0x008B8BA0, name = "AttackAnimKitsRec::Read", size = 0xAA, aka = { "FootstepTerrainLookupRec::Read" } },
   },
 }

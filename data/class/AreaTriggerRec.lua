@@ -2,6 +2,6 @@
 return {
   functions = {
     { at = 0x008AA0E0, name = "AreaTriggerRec::GetFilename", size = 0x6 },
-    { at = 0x008BBDA0, name = "AreaTriggerRec::Read", size = 0x145 },
+    { at = 0x008BBDA0, name = "AreaTriggerRec::Read", size = 0x145, aka = { "SpellVisualKitModelAttachRec::Read" } },
   },
 }
