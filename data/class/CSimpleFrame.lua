@@ -116,4 +116,12 @@ return {
     { at = 0x00B49984, name = "CSimpleFrame::s_objectType" },
     { at = 0x00B49988, name = "CSimpleFrame::s_allocator" },
   },
+  structs = {
+    { name = "CSimpleFrame", size = 0x29C,
+      fields = {
+        { off = 0xBC, name = "m_alpha", type = "u8", size = 0x1 },
+        { off = 0xBD, name = "m_parentAlpha", type = "u8", size = 0x1 },
+      },
+    },
+  },
 }

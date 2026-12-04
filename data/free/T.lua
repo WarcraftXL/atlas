@@ -164,7 +164,7 @@ return {
     { at = 0x007E1180, name = "ToLower", size = 0x44 },
     { at = 0x007E1640, name = "TruncateNewLines", size = 0x3B },
     { at = 0x007EAF60, name = "TransformMapCoord", size = 0xAF },
-    { at = 0x007EB010, name = "TransformLights", size = 0x47 },
+    { at = 0x007EB010, name = "TransformLights", size = 0x47, conv = "cdecl", ret = "void", params = { "bool transform" } },
     { at = 0x008519E0, name = "tinsert", size = 0xAD },
     { at = 0x00851A90, name = "tremove", size = 0x90 },
     { at = 0x00851B20, name = "tremovemulti", size = 0x10A },

@@ -63,7 +63,7 @@ return {
     { at = 0x007987A0, name = "CWorldScene::CullDoodads", size = 0x215 },
     { at = 0x007989C0, name = "CWorldScene::RenderChunksSinglePass", size = 0x3DF, conv = "cdecl", ret = "void", params = {} },
     { at = 0x00798DA0, name = "CWorldScene::RenderChunks", size = 0x563, conv = "cdecl", ret = "void", params = {} },
-    { at = 0x00799310, name = "CWorldScene::AddMapObjDefGroupToSortTable", size = 0x119 },
+    { at = 0x00799310, name = "CWorldScene::AddMapObjDefGroupToSortTable", size = 0x119, conv = "cdecl", ret = "void", params = { "uint32_t index", "void* def" } },
     { at = 0x007997D0, name = "CWorldScene::Initialize", size = 0xC1, conv = "cdecl", ret = "void", params = {} },
     { at = 0x007998A0, name = "CWorldScene::AddDoodadDefs", size = 0xD7 },
     { at = 0x00799980, name = "CWorldScene::CullDoodadsExterior", size = 0x1E2, conv = "cdecl", ret = "void", params = { "void* arg1", "uint8_t arg2" } },

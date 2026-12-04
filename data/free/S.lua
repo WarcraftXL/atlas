@@ -2110,7 +2110,7 @@ return {
     { at = 0x00BEBA7C, name = "s_hoverParty" },
     { at = 0x00BEBA80, name = "s_hoverRaid" },
     { at = 0x00BEBAB0, name = "s_quads" },
-    { at = 0x00BEBB10, name = "s_tiles" },
+    { at = 0x00BEBB10, name = "s_tiles", size = 0xA400 },
     { at = 0x00BF5F10, name = "s_indoor" },
     { at = 0x00BF5FB8, name = "s_poiInfo" },
     { at = 0x00BF5FC8, name = "s_poiArrowPositions" },
