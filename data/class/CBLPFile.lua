@@ -2,7 +2,7 @@
 return {
   functions = {
     { at = 0x004B58D0, name = "CBLPFile::CBLPFile", size = 0x55 },
-    { at = 0x006AE8B0, name = "CBLPFile::Close", size = 0x2A },
+    { at = 0x006AE8B0, name = "CBLPFile::Close", size = 0x2A, conv = "thiscall", ret = "void", params = { "void* self" } },
     { at = 0x006AE8E0, name = "CBLPFile::ValidateHeader", size = 0x1F },
     { at = 0x006AE900, name = "CBLPFile::Source", size = 0x90, conv = "thiscall", ret = "int32_t", params = { "void* self", "const void* data" } },
     { at = 0x006AE990, name = "CBLPFile::DecompPalFastPath", size = 0x46 },
@@ -21,7 +21,7 @@ return {
     { at = 0x006AFB70, name = "CBLPFile::LockChain", size = 0x165 },
     { at = 0x006AFCE0, name = "CBLPFile::Lock2", size = 0x226 },
     { at = 0x006AFF10, name = "CBLPFile::Open", size = 0xBF, conv = "thiscall", ret = "int32_t", params = { "void* self", "const char* file_name", "int32_t flags" } },
-    { at = 0x006AFFD0, name = "CBLPFile::LockChain2", size = 0x15E },
+    { at = 0x006AFFD0, name = "CBLPFile::LockChain2", size = 0x15E, conv = "thiscall", ret = "int32_t", params = { "void* self", "const char* file_name", "uint32_t format", "void** images", "uint32_t mip_level", "int32_t in_place" } },
   },
   globals = {
     { at = 0x00AD90B0, name = "CBLPFile::s_eightBitAlphaLookup" },
